@@ -1,0 +1,400 @@
+{
+ "meta": {
+  "theme": "questions-du-soir",
+  "description": "Questions pour mieux se connaître",
+  "total": 42
+ },
+ "items": [
+  {
+   "id": "qs-001",
+   "texte": "Quel est ton plus ancien souvenir heureux ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "qs-002",
+   "texte": "Quelle chanson te donne instantanément le sourire ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "musique"
+   ]
+  },
+  {
+   "id": "qs-003",
+   "texte": "Quel est ton petit plaisir secret du dimanche ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "soiree"
+   ]
+  },
+  {
+   "id": "qs-004",
+   "texte": "Si on partait demain sans rien prévoir, où irais-tu ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "voyage"
+   ]
+  },
+  {
+   "id": "qs-005",
+   "texte": "Quel plat te rappelle ton enfance ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "cuisine",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "qs-006",
+   "texte": "Quelle est la première chose que tu as remarquée chez moi ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "souvenirs",
+    "regard"
+   ]
+  },
+  {
+   "id": "qs-007",
+   "texte": "Quel moment de notre histoire rejouerais-tu volontiers ?",
+   "niveau": 1,
+   "profondeur": "moyenne",
+   "tags": [
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "qs-008",
+   "texte": "Quelle petite attention te touche le plus ?",
+   "niveau": 1,
+   "profondeur": "moyenne",
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-009",
+   "texte": "Quel est ton endroit préféré pour te sentir bien, chez nous ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "soiree"
+   ]
+  },
+  {
+   "id": "qs-010",
+   "texte": "Quel film pourrait raconter notre histoire, et pourquoi ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "humour",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "qs-011",
+   "texte": "Qu'est-ce qui te fait rire aux éclats, que je ne soupçonne pas ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "humour"
+   ]
+  },
+  {
+   "id": "qs-012",
+   "texte": "Quel est le plus beau compliment qu'on t'ait fait ?",
+   "niveau": 1,
+   "profondeur": "moyenne",
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-013",
+   "texte": "De quoi es-tu le plus fier ou fière cette année ?",
+   "niveau": 1,
+   "profondeur": "moyenne",
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-014",
+   "texte": "Quelle odeur te rend heureux ou heureuse immédiatement ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "qs-015",
+   "texte": "Quel rituel du soir aimerais-tu qu'on instaure ?",
+   "niveau": 1,
+   "profondeur": "moyenne",
+   "tags": [
+    "soiree"
+   ]
+  },
+  {
+   "id": "qs-016",
+   "texte": "Quel souvenir de nous deux te fait encore sourire seul(e) ?",
+   "niveau": 1,
+   "profondeur": "moyenne",
+   "tags": [
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "qs-017",
+   "texte": "Si je devais te surprendre, qu'est-ce qui te ferait le plus plaisir ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "surprise",
+    "cadeau"
+   ]
+  },
+  {
+   "id": "qs-018",
+   "texte": "Qu'aimerais-tu apprendre à faire ensemble ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "defi"
+   ]
+  },
+  {
+   "id": "qs-019",
+   "texte": "Quel mot te décrit le mieux quand tu es heureux ou heureuse ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-020",
+   "texte": "Quel est ton meilleur souvenir de vacances ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "voyage",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "qs-021",
+   "texte": "Qu'est-ce qui te fait te sentir aimé(e) au quotidien ?",
+   "niveau": 1,
+   "profondeur": "moyenne",
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-022",
+   "texte": "Quelle habitude de moi te fait fondre ?",
+   "niveau": 1,
+   "profondeur": "legere",
+   "tags": [
+    "regard"
+   ]
+  },
+  {
+   "id": "qs-023",
+   "texte": "Quel est le geste tendre que tu aimerais recevoir plus souvent ?",
+   "niveau": 2,
+   "profondeur": "moyenne",
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "qs-024",
+   "texte": "Quelle est la plus belle soirée que tu aies passée avec moi ?",
+   "niveau": 2,
+   "profondeur": "moyenne",
+   "tags": [
+    "soiree",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "qs-025",
+   "texte": "Qu'est-ce qui t'attire le plus chez moi, physiquement ?",
+   "niveau": 2,
+   "profondeur": "moyenne",
+   "tags": [
+    "regard"
+   ]
+  },
+  {
+   "id": "qs-026",
+   "texte": "Quel moment de la journée préfères-tu pour nous retrouver ?",
+   "niveau": 2,
+   "profondeur": "legere",
+   "tags": [
+    "soiree"
+   ]
+  },
+  {
+   "id": "qs-027",
+   "texte": "Quelle ambiance te met le plus à l'aise pour un moment à deux ?",
+   "niveau": 2,
+   "profondeur": "moyenne",
+   "tags": [
+    "sensoriel",
+    "musique"
+   ]
+  },
+  {
+   "id": "qs-028",
+   "texte": "Qu'est-ce qui te donne envie de te rapprocher de moi ?",
+   "niveau": 2,
+   "profondeur": "moyenne",
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "qs-029",
+   "texte": "Quelle tenue de moi te fait le plus d'effet ?",
+   "niveau": 2,
+   "profondeur": "legere",
+   "tags": [
+    "tenue"
+   ]
+  },
+  {
+   "id": "qs-030",
+   "texte": "Quel baiser garde une place à part dans ta mémoire ?",
+   "niveau": 2,
+   "profondeur": "moyenne",
+   "tags": [
+    "souvenirs",
+    "toucher"
+   ]
+  },
+  {
+   "id": "qs-031",
+   "texte": "Qu'est-ce que tu aimerais que je te dise plus souvent ?",
+   "niveau": 2,
+   "profondeur": "profonde",
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-032",
+   "texte": "Quel endroit de la maison trouves-tu le plus romantique ?",
+   "niveau": 2,
+   "profondeur": "legere",
+   "tags": [
+    "lit",
+    "soiree"
+   ]
+  },
+  {
+   "id": "qs-033",
+   "texte": "Quel serait ton rendez-vous romantique idéal ?",
+   "niveau": 2,
+   "profondeur": "moyenne",
+   "tags": [
+    "soiree",
+    "surprise"
+   ]
+  },
+  {
+   "id": "qs-034",
+   "texte": "Qu'est-ce qui te rassure quand tu doutes de toi ?",
+   "niveau": 1,
+   "profondeur": "profonde",
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-035",
+   "texte": "Y a-t-il quelque chose que tu n'oses pas me demander, mais qui te ferait plaisir ?",
+   "niveau": 2,
+   "profondeur": "profonde",
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-036",
+   "texte": "Quelle est ta plus grande peur dans le couple, et comment puis-je t'aider ?",
+   "niveau": 1,
+   "profondeur": "profonde",
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-037",
+   "texte": "Quel rêve n'as-tu jamais confié à personne ?",
+   "niveau": 1,
+   "profondeur": "profonde",
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-038",
+   "texte": "Qu'est-ce qui te manque le plus quand on est loin l'un de l'autre ?",
+   "niveau": 2,
+   "profondeur": "moyenne",
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-039",
+   "texte": "Dans quels moments te sens-tu le plus proche de moi ?",
+   "niveau": 2,
+   "profondeur": "profonde",
+   "tags": [
+    "regard",
+    "toucher"
+   ]
+  },
+  {
+   "id": "qs-040",
+   "texte": "Quel changement dans notre quotidien nous rapprocherait ?",
+   "niveau": 1,
+   "profondeur": "profonde",
+   "tags": [
+    "soiree"
+   ]
+  },
+  {
+   "id": "qs-041",
+   "texte": "Quelle promesse aimerais-tu qu'on se fasse pour l'année qui vient ?",
+   "niveau": 1,
+   "profondeur": "profonde",
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "qs-042",
+   "texte": "Qu'est-ce qu'on pourrait faire pour que chaque semaine ait son moment à nous ?",
+   "niveau": 2,
+   "profondeur": "moyenne",
+   "tags": [
+    "soiree",
+    "defi"
+   ]
+  }
+ ]
+}

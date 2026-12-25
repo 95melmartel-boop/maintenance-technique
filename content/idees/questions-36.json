@@ -1,0 +1,224 @@
+{
+ "meta": {
+  "theme": "36 questions + 4 minutes de regard",
+  "description": "Trois séries de 12 questions réécrites pour un couple déjà formé (rituel inspiré d'une expérience de psychologie, textes originaux)."
+ },
+ "items": [
+  {
+   "id": "q36-001",
+   "texte": "Quel moment récent de notre vie à deux aimerais-tu pouvoir rejouer, et pourquoi celui-là ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-002",
+   "texte": "Quelle petite habitude de moi te fait sourire sans que je le sache ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-003",
+   "texte": "Si nous avions une journée entière sans rien d'obligatoire, comment la composerais-tu ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-004",
+   "texte": "Quel souvenir de notre début te fait encore battre le cœur ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-005",
+   "texte": "Qu'est-ce que tu n'as jamais osé me demander, et que tu aimerais savoir ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-006",
+   "texte": "Quel est le plus beau compliment que tu aies reçu, et de qui ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-007",
+   "texte": "Quelle chanson te fait penser à nous, et qu'est-ce qu'elle raconte ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-008",
+   "texte": "Quel endroit du monde aimerais-tu me montrer ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-009",
+   "texte": "Qu'est-ce qui te rassure le plus quand tu doutes ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-010",
+   "texte": "Quel geste de ma part te fait te sentir vraiment aimé(e) ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-011",
+   "texte": "De quelle qualité en toi es-tu le plus fier(ère), et laquelle voudrais-tu que je remarque davantage ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-012",
+   "texte": "Quel rêve d'enfant garde encore une place dans ta vie d'adulte ?",
+   "serie": 1,
+   "niveau": 1
+  },
+  {
+   "id": "q36-013",
+   "texte": "Quand t'es-tu senti(e) le plus proche de moi cette année ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-014",
+   "texte": "Qu'est-ce que j'ai changé dans ta façon de voir la vie ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-015",
+   "texte": "Quelle peur aimerais-tu me confier, sans que j'essaie de la résoudre ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-016",
+   "texte": "Quel moment de tendresse voudrais-tu qu'on s'offre plus souvent ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-017",
+   "texte": "Qu'est-ce que tu admires le plus dans la manière dont je traverse les moments difficiles ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-018",
+   "texte": "Y a-t-il une chose que tu as longtemps gardée pour toi et dont tu aimerais me parler ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-019",
+   "texte": "Quelle est ta plus belle image de nous deux ensemble ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-020",
+   "texte": "Qu'est-ce qui, chez moi, t'a surpris(e) en bien au fil du temps ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-021",
+   "texte": "Dans quelle situation te sens-tu le plus toi-même avec moi ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-022",
+   "texte": "Quel petit rituel à deux voudrais-tu inventer ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-023",
+   "texte": "Qu'aimerais-tu qu'on n'oublie jamais de se dire ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-024",
+   "texte": "Quel défi aimerais-tu qu'on relève ensemble cette année ?",
+   "serie": 2,
+   "niveau": 1
+  },
+  {
+   "id": "q36-025",
+   "texte": "Quelle ambiance te donne envie de te rapprocher de moi : lumière, musique, parfum ?",
+   "serie": 3,
+   "niveau": 2
+  },
+  {
+   "id": "q36-026",
+   "texte": "Quel souvenir de nous deux te fait sourire quand tu y penses seul(e) ?",
+   "serie": 3,
+   "niveau": 2
+  },
+  {
+   "id": "q36-027",
+   "texte": "Quelle attention, toute simple, te ferait fondre ?",
+   "serie": 3,
+   "niveau": 2
+  },
+  {
+   "id": "q36-028",
+   "texte": "Qu'est-ce qui, dans mon regard, te fait le plus d'effet ?",
+   "serie": 3,
+   "niveau": 2
+  },
+  {
+   "id": "q36-029",
+   "texte": "Quel mot doux voudrais-tu entendre ce soir ?",
+   "serie": 3,
+   "niveau": 2
+  },
+  {
+   "id": "q36-030",
+   "texte": "Quelle tenue ou quelle ambiance te donne le plus confiance en toi ?",
+   "serie": 3,
+   "niveau": 2
+  },
+  {
+   "id": "q36-031",
+   "texte": "Quel moment de la journée préfères-tu pour qu'on se retrouve rien que tous les deux ?",
+   "serie": 3,
+   "niveau": 2
+  },
+  {
+   "id": "q36-032",
+   "texte": "Qu'aimerais-tu que je te murmure à l'oreille ?",
+   "serie": 3,
+   "niveau": 2
+  },
+  {
+   "id": "q36-033",
+   "texte": "Quelle surprise aimerais-tu que je te prépare un jour ?",
+   "serie": 3,
+   "niveau": 2
+  },
+  {
+   "id": "q36-034",
+   "texte": "Quelle soirée à deux, sans écran, imagines-tu ?",
+   "serie": 3,
+   "niveau": 2
+  },
+  {
+   "id": "q36-035",
+   "texte": "Qu'est-ce qui te donne envie de me séduire encore ?",
+   "serie": 3,
+   "niveau": 2
+  },
+  {
+   "id": "q36-036",
+   "texte": "Si tu devais résumer ce que je représente pour toi en une phrase, laquelle choisirais-tu ?",
+   "serie": 3,
+   "niveau": 2
+  }
+ ]
+}

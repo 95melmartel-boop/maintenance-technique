@@ -1,0 +1,1946 @@
+{
+ "meta": {
+  "theme": "question-ou-action",
+  "ambiances": [
+   "romantique",
+   "love"
+  ],
+  "niveaux": [
+   1,
+   2
+  ],
+  "prefixe": "qoa-rl",
+  "total": 200
+ },
+ "items": [
+  {
+   "id": "qoa-rl-001",
+   "texte": "Quel est ton premier souvenir de moi qui te fait encore sourire ?",
+   "niveau": 1,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-002",
+   "texte": "Quel geste tout simple de ma part te fait fondre à chaque fois ?",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-003",
+   "texte": "Quelle chanson te fait penser à nous, et pourquoi ?",
+   "niveau": 1,
+   "tags": [
+    "musique",
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-004",
+   "texte": "Où aimerais-tu qu'on se retrouve pour un rendez-vous rien qu'à nous deux ?",
+   "niveau": 1,
+   "tags": [
+    "voyage"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-005",
+   "texte": "Quel détail de mon visage préfères-tu regarder quand je ne m'en rends pas compte ?",
+   "niveau": 1,
+   "tags": [
+    "regard"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-006",
+   "texte": "Quelle est la plus belle surprise que je t'aie faite ?",
+   "niveau": 1,
+   "tags": [
+    "surprise",
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-007",
+   "texte": "Quel moment de la journée te fait te sentir le plus proche de moi ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-008",
+   "texte": "Quel mot doux aimerais-tu m'entendre dire plus souvent ?",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-009",
+   "texte": "À quoi pensais-tu la première fois que nous nous sommes embrassés ?",
+   "niveau": 1,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-010",
+   "texte": "Quelle balade avec moi gardes-tu précieusement en mémoire ?",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "exterieur"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-011",
+   "texte": "Quel plat partagé à deux te rappelle un bon souvenir ?",
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-012",
+   "texte": "Quelle petite attention te donne le plus l'impression d'être aimé(e) ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-013",
+   "texte": "Si on devait raconter notre histoire en trois mots, lesquels choisirais-tu ?",
+   "niveau": 1,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-014",
+   "texte": "Quel lieu de notre histoire a une magie particulière pour toi ?",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "voyage"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-015",
+   "texte": "Quelle tenue que je porte te fait toujours un petit effet ?",
+   "niveau": 1,
+   "tags": [
+    "tenue"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-016",
+   "texte": "Quel souvenir de vacances à deux te donne envie d'y retourner ?",
+   "niveau": 1,
+   "tags": [
+    "voyage",
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-017",
+   "texte": "Qu'est-ce qui t'a fait comprendre que je comptais vraiment pour toi ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-018",
+   "texte": "Quel moment de calme à deux t'apaise le plus ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-019",
+   "texte": "Quel message de moi as-tu aimé relire plusieurs fois ?",
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "mots-doux"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-020",
+   "texte": "Quelle odeur te ramène directement à moi ?",
+   "niveau": 1,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-021",
+   "texte": "Quelle soirée à la maison reste ton meilleur souvenir de nous ?",
+   "niveau": 1,
+   "tags": [
+    "soiree",
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-022",
+   "texte": "Qu'aimerais-tu que je te dise en te regardant dans les yeux ?",
+   "niveau": 1,
+   "tags": [
+    "regard",
+    "mots-doux"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-023",
+   "texte": "Quel compliment aurais-tu envie de me faire aujourd'hui ?",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-024",
+   "texte": "Quel petit rituel du matin ou du soir aimes-tu partager avec moi ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-025",
+   "texte": "Quelle danse improvisée avec moi t'a fait rire ou rêver ?",
+   "niveau": 1,
+   "tags": [
+    "danse",
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-026",
+   "texte": "Quel endroit de ton cou aimes-tu que j'embrasse en premier ?",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-027",
+   "texte": "Quel baiser de nous reste le plus brûlant dans ta mémoire ?",
+   "niveau": 2,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-028",
+   "texte": "Quelle caresse t'apaise et te trouble à la fois ?",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-029",
+   "texte": "Quelle ambiance (bougies, musique, lumière) te donne envie de te rapprocher de moi ?",
+   "niveau": 2,
+   "tags": [
+    "musique",
+    "sensoriel"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-030",
+   "texte": "Quel regard de moi te fait rougir un peu ?",
+   "niveau": 2,
+   "tags": [
+    "regard"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-031",
+   "texte": "Quel massage rêverais-tu de recevoir un soir de pluie ?",
+   "niveau": 2,
+   "tags": [
+    "massage"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-032",
+   "texte": "Quelle tenue aimerais-tu me voir porter pour un dîner rien qu'à nous ?",
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "soiree"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-033",
+   "texte": "Quel jeu de séduction te plaît le plus entre nous ?",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-034",
+   "texte": "Quelle chanson choisirais-tu pour un slow très serré avec moi ?",
+   "niveau": 2,
+   "tags": [
+    "danse",
+    "musique"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-035",
+   "texte": "À quel moment de la journée as-tu le plus envie de câlins qui durent ?",
+   "niveau": 2,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-036",
+   "texte": "Quel mot murmuré à l'oreille te fait frissonner ?",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "sensoriel"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-037",
+   "texte": "Quel souvenir de nous deux sous la couette te donne un sourire en coin ?",
+   "niveau": 2,
+   "tags": [
+    "lit",
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-038",
+   "texte": "Quelle odeur de ma peau préfères-tu ?",
+   "niveau": 2,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-039",
+   "texte": "Quel petit défi coquin aimerais-tu me lancer ?",
+   "niveau": 2,
+   "tags": [
+    "defi"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-040",
+   "texte": "Quel bain à deux imagines-tu comme parfait ?",
+   "niveau": 2,
+   "tags": [
+    "bain"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-041",
+   "texte": "Quelle partie de ton corps aimerais-tu que je masse plus longtemps ?",
+   "niveau": 2,
+   "tags": [
+    "massage"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-042",
+   "texte": "Quel scénario de rencontre « pour de faux » aimerais-tu jouer avec moi ?",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-043",
+   "texte": "Quel geste discret en balade te fait battre le cœur plus fort ?",
+   "niveau": 2,
+   "tags": [
+    "exterieur",
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-044",
+   "texte": "Quel dessert aimerais-tu me faire goûter les yeux fermés ?",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "cuisine"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-045",
+   "texte": "Quel baiser volé te fait encore sourire quand tu y repenses ?",
+   "niveau": 2,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-046",
+   "texte": "Qu'est-ce qui te donne envie de me séduire comme au premier jour ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-047",
+   "texte": "Quel vêtement à moi aimerais-tu porter, juste pour sentir mon parfum ?",
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "sensoriel"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-048",
+   "texte": "Quelle soirée à la maison transformerais-tu en rendez-vous coquin ?",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-049",
+   "texte": "Quel endroit de la maison est le plus propice à un câlin langoureux, selon toi ?",
+   "niveau": 2,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-050",
+   "texte": "Que ferions-nous d'une nuit entière rien que pour nous, sans écran ?",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "ambiance": "romantique",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-051",
+   "texte": "Trace doucement un cœur dans la paume de ton partenaire avec ton doigt.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-052",
+   "texte": "Dis à ton partenaire trois choses que tu as remarquées chez lui/elle aujourd'hui, avec un sourire.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-053",
+   "texte": "Dépose un baiser sur son front, les yeux fermés, en comptant jusqu'à dix.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-054",
+   "texte": "Dansez un slow sur une chanson de votre choix, front contre front.",
+   "niveau": 1,
+   "tags": [
+    "danse",
+    "musique"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-055",
+   "texte": "Chuchote à son oreille le souvenir de votre premier rendez-vous.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "mots-doux"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-056",
+   "texte": "Écris un mot doux de trois lignes et glisse-le dans sa poche ou son sac.",
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-057",
+   "texte": "Préparez deux boissons chaudes et partagez-les sur le canapé, enlacés.",
+   "niveau": 1,
+   "tags": [
+    "boisson"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-058",
+   "texte": "Regardez-vous dans les yeux en silence pendant une minute, sans rire si possible.",
+   "niveau": 1,
+   "tags": [
+    "regard"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-059",
+   "texte": "Offre un câlin de trente secondes, sans un mot, en respirant au même rythme.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-060",
+   "texte": "En balade, prenez-vous la main et choisis un coin où vous ferez une pause pour vous embrasser.",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-061",
+   "texte": "Raconte le moment où tu as su que tu tenais à ton partenaire.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-062",
+   "texte": "Passe doucement tes doigts dans ses cheveux pendant une minute.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-063",
+   "texte": "Pendant une sortie, ramasse une fleur, une feuille ou un caillou et offre-le avec une phrase tendre.",
+   "niveau": 1,
+   "tags": [
+    "exterieur",
+    "cadeau"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-064",
+   "texte": "Mettez une chanson qui évoque vos débuts et chantonnez-la ensemble.",
+   "niveau": 1,
+   "tags": [
+    "musique",
+    "souvenirs"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-065",
+   "texte": "Prends ses mains dans les tiennes et dis ce que tu aimes dans leur douceur.",
+   "niveau": 1,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-066",
+   "texte": "Dessinez vos deux initiales dans un cœur sur une buée de vitre ou sur du papier.",
+   "niveau": 1,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-067",
+   "texte": "Préparez une tartine ou un fruit à partager, et donnez-vous la première bouchée à tour de rôle.",
+   "niveau": 1,
+   "tags": [
+    "cuisine"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-068",
+   "texte": "Allongez-vous côte à côte et nommez chacun un rêve à deux en regardant le plafond ou le ciel.",
+   "niveau": 1,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-069",
+   "texte": "Pose ta tête sur son épaule et reste ainsi une minute pour sentir sa chaleur.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-070",
+   "texte": "Fais un compliment sincère sur son sourire, puis écoute sa réponse.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-071",
+   "texte": "Remets une mèche, un col ou une écharpe en place avec délicatesse, en le/la regardant.",
+   "niveau": 1,
+   "tags": [
+    "tenue",
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-072",
+   "texte": "Entrelacez vos doigts et marchez dix pas au même rythme, en silence.",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-073",
+   "texte": "Notez chacun trois mots qui décrivent votre histoire sur un papier, puis échangez-les.",
+   "niveau": 1,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-074",
+   "texte": "Embrasse le dos de sa main comme dans un vieux film romantique.",
+   "niveau": 1,
+   "tags": [
+    "jeu-de-role",
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-075",
+   "texte": "Allume une bougie ou une lumière douce et invite ton partenaire à s'asseoir près de toi.",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-076",
+   "texte": "Masse ses épaules deux minutes, lentement, avec une crème ou une huile.",
+   "niveau": 2,
+   "tags": [
+    "massage"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-077",
+   "texte": "Embrasse son cou doucement, en remontant jusqu'à l'oreille.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-078",
+   "texte": "Offre un baiser de cinéma, long et tendre, une main dans ses cheveux.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-079",
+   "texte": "Fermez les yeux et devinez chacun le parfum ou le goût que l'autre vous évoque.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-080",
+   "texte": "Murmure-lui à l'oreille ce que tu imagines pour votre soirée, en restant mystérieux/mystérieuse.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "soiree"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-081",
+   "texte": "Dansez un slow joue contre joue, sans dire un mot.",
+   "niveau": 2,
+   "tags": [
+    "danse"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-082",
+   "texte": "Effleure sa nuque du bout des doigts pendant une minute, les yeux dans les siens.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "regard"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-083",
+   "texte": "Donne-lui une bouchée sucrée les yeux bandés : il/elle doit deviner de quoi il s'agit.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "cuisine"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-084",
+   "texte": "Jouez deux inconnus qui flirtent à leur première rencontre, le temps de trois répliques.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-085",
+   "texte": "Caresse le creux de sa main puis remonte jusqu'au poignet en le/la regardant.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-086",
+   "texte": "Allongez-vous, sa tête sur tes genoux, et caresse son visage deux minutes.",
+   "niveau": 2,
+   "tags": [
+    "lit",
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-087",
+   "texte": "Embrasse trois endroits différents de son visage, sans dire lesquels à l'avance.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-088",
+   "texte": "En balade, glisse-lui à l'oreille un mot doux coquin puis reprends la marche comme si de rien n'était.",
+   "niveau": 2,
+   "tags": [
+    "exterieur",
+    "mots-doux"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-089",
+   "texte": "Souffle doucement sur sa nuque, puis dépose-y un baiser.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-090",
+   "texte": "Enlacez-vous debout, cœur contre cœur, et respirez ensemble une minute.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-091",
+   "texte": "Choisis une chanson sensuelle et danse pour ton partenaire trois minutes dans le salon.",
+   "niveau": 2,
+   "tags": [
+    "danse",
+    "musique"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-092",
+   "texte": "Fais couler un bain tiède pour les pieds et trempez-les ensemble, côte à côte.",
+   "niveau": 2,
+   "tags": [
+    "bain"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-093",
+   "texte": "Écris un mot doux du bout du doigt sur son dos : il/elle doit le deviner.",
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-094",
+   "texte": "Retire doucement ses chaussettes et masse ses pieds pendant une minute.",
+   "niveau": 2,
+   "tags": [
+    "massage"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-095",
+   "texte": "Défi : arriveras-tu à faire sourire ton partenaire rien qu'avec un regard complice ?",
+   "niveau": 2,
+   "tags": [
+    "defi",
+    "regard"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-096",
+   "texte": "Offre un baiser qui dure le temps de cinq respirations.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-097",
+   "texte": "Mets un détail qui lui plaît (parfum, chemise, bijou) et laisse-le/la le remarquer.",
+   "niveau": 2,
+   "tags": [
+    "tenue"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-098",
+   "texte": "Effleure ses lèvres du bout du doigt avant de les embrasser.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-099",
+   "texte": "Installez-vous sous une couverture et chuchotez-vous chacun une envie douce pour la soirée.",
+   "niveau": 2,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-100",
+   "texte": "Faites un câlin « cuillère » deux minutes sur le canapé ou au lit, en silence.",
+   "niveau": 2,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "romantique",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-101",
+   "texte": "Pour quelle petite chose que je fais au quotidien te sens-tu reconnaissant(e) ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-102",
+   "texte": "Quel projet à deux te fait le plus rêver pour les cinq prochaines années ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-103",
+   "texte": "Quel rituel entre nous aimerais-tu créer ou garder à tout prix ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-104",
+   "texte": "Qu'est-ce que j'ai changé de positif dans ta vie ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-105",
+   "texte": "Quel endroit rêverais-tu de découvrir avec moi ?",
+   "niveau": 1,
+   "tags": [
+    "voyage"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-106",
+   "texte": "Quelle qualité en moi t'inspire le plus ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-107",
+   "texte": "Quel moment de la semaine attends-tu le plus avec moi ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-108",
+   "texte": "De quoi es-tu le/la plus fier/fière dans notre couple ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-109",
+   "texte": "Quelle tradition de couple aimerais-tu inventer pour les fêtes ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-110",
+   "texte": "Qu'est-ce qui te donne un sentiment de sécurité à mes côtés ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-111",
+   "texte": "Quel mot décrit le mieux ce que tu ressens quand on est ensemble à la maison ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-112",
+   "texte": "Quelle journée idéale à deux imagines-tu, du réveil au coucher ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-113",
+   "texte": "Quel conseil donnerais-tu à notre couple d'il y a cinq ans ?",
+   "niveau": 1,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-114",
+   "texte": "Quelle habitude de couple te fait sourire quand tu y penses ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-115",
+   "texte": "Qu'aimerais-tu apprendre ou découvrir ensemble cette année ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-116",
+   "texte": "Quel geste de ma part t'a le plus touché(e) dans une journée difficile ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-117",
+   "texte": "Quelle recette aimerais-tu qu'on fasse devenir « la nôtre » ?",
+   "niveau": 1,
+   "tags": [
+    "cuisine"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-118",
+   "texte": "Quelle chose simple te rend heureux/heureuse avec moi, sans rien de spécial ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-119",
+   "texte": "Quelle promesse douce aimerais-tu qu'on se refasse ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-120",
+   "texte": "Quel objet de notre histoire garderais-tu en priorité ?",
+   "niveau": 1,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-121",
+   "texte": "Comment aimes-tu qu'on se retrouve après une longue journée ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-122",
+   "texte": "Quel moment avec moi te donne l'impression que le temps s'arrête ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-123",
+   "texte": "Quelle lettre d'amour aimerais-tu recevoir un jour ?",
+   "niveau": 1,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-124",
+   "texte": "Quel coin de la maison voudrais-tu transformer en refuge rien qu'à nous ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-125",
+   "texte": "Qu'est-ce qui te rend serein(e) quand on traverse une période compliquée ?",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-126",
+   "texte": "Quelle peur n'as-tu jamais osé me confier entièrement ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-127",
+   "texte": "Dans quelles situations as-tu besoin que je sois plus présent(e) auprès de toi ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-128",
+   "texte": "Qu'est-ce que tu aimerais que je comprenne mieux de toi ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-129",
+   "texte": "Quelle blessure du passé t'a appris à aimer autrement ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-130",
+   "texte": "Qu'est-ce qui te donne parfois le trac dans notre relation ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-131",
+   "texte": "Quel défaut de toi acceptes-tu mieux grâce à moi ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-132",
+   "texte": "Comment aimes-tu être consolé(e) quand tout va mal ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-133",
+   "texte": "Quelle partie de toi aimerais-tu que je découvre encore ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-134",
+   "texte": "Quelle épreuve traversée ensemble nous a rapprochés, selon toi ?",
+   "niveau": 2,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-135",
+   "texte": "Qu'est-ce que tu n'oses pas toujours demander, mais qui te ferait du bien ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-136",
+   "texte": "À quel moment t'es-tu senti(e) le plus aimé(e) par moi ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-137",
+   "texte": "Quel rêve secret as-tu mis de côté et aimerais-tu me confier ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-138",
+   "texte": "Quelle est ta plus grande envie de tendresse en ce moment ?",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-139",
+   "texte": "Comment puis-je mieux t'aider quand tu doutes de toi ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-140",
+   "texte": "Qu'est-ce qui te fait te sentir désiré(e) et choisi(e) par moi ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-141",
+   "texte": "Quel geste d'intimité te manque quand le quotidien nous prend trop de temps ?",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-142",
+   "texte": "Qu'est-ce qui a changé en toi depuis que nous sommes ensemble ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-143",
+   "texte": "Quelle phrase aimerais-tu m'entendre dire les jours où tu doutes ?",
+   "niveau": 2,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-144",
+   "texte": "Quel petit pardon aimerais-tu offrir ou recevoir en douceur ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-145",
+   "texte": "De quoi as-tu besoin pour te sentir pleinement toi-même avec moi ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-146",
+   "texte": "Qu'est-ce qui te donne envie de te blottir contre moi quand tu es fatigué(e) ?",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-147",
+   "texte": "Quelle part de notre intimité aimerais-tu célébrer davantage ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-148",
+   "texte": "Quel moment de nous deux revivrais-tu les yeux fermés, tant il était fort ?",
+   "niveau": 2,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-149",
+   "texte": "Qu'est-ce que tu voudrais qu'on se dise plus souvent, même si c'est un peu gênant ?",
+   "niveau": 2,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-150",
+   "texte": "Si tu pouvais me dire une chose sans craindre ma réaction, laquelle serait-ce ?",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "question"
+  },
+  {
+   "id": "qoa-rl-151",
+   "texte": "Écris trois mercis sincères sur trois papiers et offre-les à ton partenaire.",
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "mots-doux"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-152",
+   "texte": "Choisissez ensemble un rituel de deux minutes pour le matin ou le soir et testez-le maintenant.",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-153",
+   "texte": "Notez chacun un projet pour l'an prochain, puis lisez-les à voix haute.",
+   "niveau": 1,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-154",
+   "texte": "Prends ton partenaire dans tes bras et dis « merci d'être là » en détaillant pourquoi.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-155",
+   "texte": "Marchez dehors cinq minutes en nommant chacun une chose qui vous rend heureux ensemble.",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-156",
+   "texte": "Offre un objet du quotidien (une tasse, un stylo) avec une phrase qui lui donne un sens à deux.",
+   "niveau": 1,
+   "tags": [
+    "cadeau"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-157",
+   "texte": "Écrivez à tour de rôle une phrase d'une lettre commune qui sera lue dans dix ans.",
+   "niveau": 1,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-158",
+   "texte": "Prépare sa boisson préférée et sers-la avec un mot tendre.",
+   "niveau": 1,
+   "tags": [
+    "boisson"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-159",
+   "texte": "Posez front contre front et dites à tour de rôle « je suis fier/fière de toi parce que… ».",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-160",
+   "texte": "Dressez ensemble une liste de trois sorties ou escapades à planifier.",
+   "niveau": 1,
+   "tags": [
+    "voyage"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-161",
+   "texte": "Racontez-vous chacun le meilleur moment passé avec l'autre cette semaine.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-162",
+   "texte": "Posez chacun une main sur le cœur de l'autre et respirez ensemble pendant une minute.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-163",
+   "texte": "Inventez un geste secret ou un petit mot de code qui n'appartient qu'à vous deux.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-164",
+   "texte": "Offre un massage des mains avec une crème, en disant ce que tu admires chez ton partenaire.",
+   "niveau": 1,
+   "tags": [
+    "massage"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-165",
+   "texte": "Dessinez à main levée la maison ou le lieu de vos rêves, en trois minutes.",
+   "niveau": 1,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-166",
+   "texte": "Relisez un vieux message ou un ticket souvenir et racontez ce qu'il évoque pour chacun.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-167",
+   "texte": "Écris une phrase d'encouragement sur un post-it et colle-le sur son miroir ou son sac.",
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-168",
+   "texte": "Choisissez ensemble « votre chanson de couple » et écoutez-la enlacés.",
+   "niveau": 1,
+   "tags": [
+    "musique"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-169",
+   "texte": "Marchez main dans la main et fixez un petit but commun pour la semaine.",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-170",
+   "texte": "Regarde ton partenaire dans les yeux et dis ce que tu espères pour votre avenir, en une phrase.",
+   "niveau": 1,
+   "tags": [
+    "regard"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-171",
+   "texte": "Cuisinez à deux une petite collation, chacun avec une tâche précise.",
+   "niveau": 1,
+   "tags": [
+    "cuisine"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-172",
+   "texte": "Dites-vous à tour de rôle une qualité que vous avez apprise de l'autre.",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-173",
+   "texte": "Offre cinq minutes d'écoute totale, sans interrompre, sur ce qui l'a marqué(e) aujourd'hui.",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-174",
+   "texte": "Allumez une bougie et prenez ensemble une minute de gratitude silencieuse.",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-175",
+   "texte": "Enveloppe ton partenaire dans une couverture et dis-lui qu'il/elle est chez lui/elle avec toi.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-176",
+   "texte": "Confie une peur ou un doute à ton partenaire, qui écoute sans donner de conseil.",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-177",
+   "texte": "Écris une courte lettre « ce que je n'ose pas toujours dire » et lis-la à voix haute.",
+   "niveau": 2,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-178",
+   "texte": "Dis trois choses que tu aimes chez ton partenaire, physiquement et intérieurement, avec douceur.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-179",
+   "texte": "Nez à nez, demande « de quoi as-tu besoin ce soir ? » et exauce la réponse si possible.",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-180",
+   "texte": "Offre un câlin de cinq minutes, sans téléphone, en caressant son dos.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-181",
+   "texte": "Créez un rituel de retrouvailles (mot, geste, baiser) et répétez-le trois fois.",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-182",
+   "texte": "Masse son dos trois minutes en le/la remerciant pour une chose précise.",
+   "niveau": 2,
+   "tags": [
+    "massage"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-183",
+   "texte": "Raconte un souvenir où tu t'es senti(e) très amoureux/amoureuse, avec tous les détails.",
+   "niveau": 2,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-184",
+   "texte": "Écrivez chacun sur un papier une promesse qui vous engage, pliez-la et échangez.",
+   "niveau": 2,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-185",
+   "texte": "Dansez lentement dans la cuisine ou le salon en vous disant à l'oreille ce que vous aimez.",
+   "niveau": 2,
+   "tags": [
+    "danse"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-186",
+   "texte": "Pose ta main sur son cœur et dis ce qu'il représente pour toi.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-187",
+   "texte": "Complétez chacun à tour de rôle « j'ai besoin de… » puis « j'aime quand… », sincèrement.",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-188",
+   "texte": "Prépare un coin cocon (coussins, lumière douce) et invite ton partenaire à s'y blottir.",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-189",
+   "texte": "Embrassez-vous longuement en formulant mentalement un vœu pour l'autre, puis révélez-le.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-190",
+   "texte": "Pardonne à voix haute une petite chose du passé, simplement, et reçois son câlin.",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-191",
+   "texte": "Choisissez un geste de tendresse quotidien (bisou, main sur la nuque) et promettez-le pour la semaine.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-192",
+   "texte": "Lis à voix basse un poème ou un passage de livre d'amour que tu aimes.",
+   "niveau": 2,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-193",
+   "texte": "Allongés face à face, dites « ce que je ressens là, maintenant » pendant trente secondes chacun.",
+   "niveau": 2,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-194",
+   "texte": "Offre un bain de pieds ou une couverture chaude et reste à ses côtés.",
+   "niveau": 2,
+   "tags": [
+    "bain"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-195",
+   "texte": "Dis ce que tu aimerais encore découvrir de ton partenaire et propose une première étape.",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-196",
+   "texte": "Choisissez un objet du quotidien qui deviendra le symbole de votre amour.",
+   "niveau": 2,
+   "tags": [
+    "cadeau"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-197",
+   "texte": "Murmure à son oreille « je te choisis » et explique pourquoi.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-198",
+   "texte": "Dessinez votre « carte de couple » : trois valeurs et trois envies, en trois minutes.",
+   "niveau": 2,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-199",
+   "texte": "Serre-le/la fort, desserre doucement, regardez-vous et dites un mot qui résume ce moment.",
+   "niveau": 2,
+   "tags": [
+    "regard"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  },
+  {
+   "id": "qoa-rl-200",
+   "texte": "Front contre front, sur le canapé ou sous les draps, partagez un souhait intime pour demain.",
+   "niveau": 2,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "love",
+   "type": "action"
+  }
+ ]
+}

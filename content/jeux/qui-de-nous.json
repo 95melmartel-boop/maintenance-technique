@@ -1,0 +1,1489 @@
+{
+  "meta": {
+    "theme": "Qui de nous deux est le plus susceptible de…",
+    "prefixe": "qui",
+    "description": "Chaque texte complète la phrase « Qui de nous deux est le plus susceptible de… »"
+  },
+  "items": [
+    {
+      "id": "qui-001",
+      "texte": "pleurer devant un film",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-002",
+      "texte": "oublier un anniversaire d'amis",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-003",
+      "texte": "faire une déclaration au milieu d'un restaurant",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-004",
+      "texte": "planifier une escapade surprise",
+      "niveau": 1,
+      "tags": [
+        "voyage",
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-005",
+      "texte": "s'endormir le premier sur le canapé",
+      "niveau": 1,
+      "tags": [
+        "humour",
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-006",
+      "texte": "écrire une lettre d'amour",
+      "niveau": 1,
+      "tags": [
+        "ecriture",
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-007",
+      "texte": "chanter faux sous la douche",
+      "niveau": 1,
+      "tags": [
+        "musique",
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-008",
+      "texte": "se perdre sans GPS",
+      "niveau": 1,
+      "tags": [
+        "voyage",
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-009",
+      "texte": "garder tous les tickets de nos sorties",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-010",
+      "texte": "dire « je t'aime » en premier chaque jour",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-011",
+      "texte": "rentrer avec des fleurs sans raison",
+      "niveau": 1,
+      "tags": [
+        "cadeau",
+        "surprise"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-012",
+      "texte": "rire pendant une scène triste",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-013",
+      "texte": "cuisiner un plat raté mais attendrissant",
+      "niveau": 1,
+      "tags": [
+        "cuisine",
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-014",
+      "texte": "proposer de tout plaquer pour un voyage",
+      "niveau": 1,
+      "tags": [
+        "voyage",
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-015",
+      "texte": "lancer un regard qui fait fondre l'autre",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-016",
+      "texte": "séduire l'autre au milieu d'une soirée entre amis",
+      "niveau": 2,
+      "tags": [
+        "regard",
+        "humour"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-017",
+      "texte": "improviser une danse sensuelle dans le salon",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-018",
+      "texte": "proposer un massage avec un air innocent",
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-019",
+      "texte": "envoyer un message plein de sous-entendus au travail",
+      "niveau": 2,
+      "tags": [
+        "mots-doux",
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-020",
+      "texte": "préparer une surprise romantique avec un plan machiavélique",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-021",
+      "texte": "faire durer un baiser plus que prévu",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-022",
+      "texte": "se glisser dans la douche en douce",
+      "niveau": 2,
+      "tags": [
+        "bain",
+        "humour"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-023",
+      "texte": "jouer un personnage dans un jeu de rôle sans rire",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-024",
+      "texte": "choisir une tenue pour faire de l'effet",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-025",
+      "texte": "allumer toutes les bougies de la maison",
+      "niveau": 2,
+      "tags": [
+        "soiree",
+        "sensoriel"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-026",
+      "texte": "chuchoter des mots doux pendant un film",
+      "niveau": 2,
+      "tags": [
+        "mots-doux",
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-027",
+      "texte": "proposer un bain à deux",
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-028",
+      "texte": "parier un gage coquin pour un jeu",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-029",
+      "texte": "réveiller l'autre avec des baisers dans le cou",
+      "niveau": 3,
+      "tags": [
+        "lit",
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-030",
+      "texte": "proposer une soirée qui ne finit pas au salon",
+      "niveau": 3,
+      "tags": [
+        "lit",
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-031",
+      "texte": "lancer un défi ardent juste avant de sortir",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-032",
+      "texte": "improviser un strip-tease",
+      "niveau": 3,
+      "tags": [
+        "danse",
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-033",
+      "texte": "donner des ordres tendres en jeu de rôle",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-034",
+      "texte": "prolonger un massage vers autre chose",
+      "niveau": 3,
+      "tags": [
+        "massage",
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-035",
+      "texte": "murmurer des mots très audacieux à l'oreille",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-036",
+      "texte": "sortir une tenue secrète du placard",
+      "niveau": 3,
+      "tags": [
+        "tenue",
+        "surprise"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-037",
+      "texte": "tout oublier une fois la porte de la chambre fermée",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-038",
+      "texte": "imaginer un scénario brûlant pour la soirée",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role",
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-039",
+      "texte": "prendre la main de l'autre pour rentrer plus vite",
+      "niveau": 3,
+      "tags": [
+        "toucher",
+        "humour"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-040",
+      "texte": "proposer de se retrouver à l'hôtel comme des inconnus",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role",
+        "voyage"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-041",
+      "texte": "rester au lit jusqu'à midi sans culpabilité",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-042",
+      "texte": "oser un massage au chocolat",
+      "niveau": 3,
+      "tags": [
+        "massage",
+        "cuisine"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-043",
+      "texte": "oublier les clés",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-044",
+      "texte": "être en retard à un rendez-vous",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-045",
+      "texte": "tout planifier à la dernière minute",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-046",
+      "texte": "dire « je t'aime » en premier",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-047",
+      "texte": "perdre son téléphone",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-048",
+      "texte": "faire une surprise à l'autre",
+      "niveau": 1,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-049",
+      "texte": "rater un plat",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-050",
+      "texte": "râler contre la météo",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-051",
+      "texte": "rire pour un rien",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-052",
+      "texte": "offrir trop de cadeaux",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-053",
+      "texte": "envoyer trop de messages",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-054",
+      "texte": "vouloir gagner à tous les jeux",
+      "niveau": 1,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-055",
+      "texte": "inventer un surnom ridicule",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-056",
+      "texte": "pleurer à un mariage",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-057",
+      "texte": "parler tout seul",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-058",
+      "texte": "faire les courses sans liste",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-059",
+      "texte": "proposer un voyage au dernier moment",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-060",
+      "texte": "garder tous nos souvenirs",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-061",
+      "texte": "danser dans la cuisine",
+      "niveau": 1,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-062",
+      "texte": "raconter plusieurs fois la même histoire",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-063",
+      "texte": "tricher aux jeux",
+      "niveau": 1,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-064",
+      "texte": "se déguiser pour une soirée",
+      "niveau": 1,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-065",
+      "texte": "commander le plus gros dessert",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-066",
+      "texte": "sourire bêtement en lisant un message",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-067",
+      "texte": "organiser un pique-nique improvisé",
+      "niveau": 1,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-068",
+      "texte": "remarquer un nouveau parfum",
+      "niveau": 1,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-069",
+      "texte": "faire un compliment inattendu",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-070",
+      "texte": "faire un câlin surprise",
+      "niveau": 1,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-071",
+      "texte": "mettre de la musique à fond le samedi matin",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-072",
+      "texte": "proposer une soirée film à la dernière minute",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-073",
+      "texte": "envoyer un message coquin pendant le travail",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-074",
+      "texte": "rougir le premier",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-075",
+      "texte": "prendre l'initiative d'un baiser",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-076",
+      "texte": "choisir une tenue pour séduire",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-077",
+      "texte": "organiser un week-end coquin",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-078",
+      "texte": "murmurer un mot osé à l'oreille",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-079",
+      "texte": "tenter un nouveau jeu de rôle",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-080",
+      "texte": "préparer une soirée aux chandelles",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-081",
+      "texte": "masser l'autre sans qu'on le demande",
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-082",
+      "texte": "glisser un mot doux sous l'oreiller",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-083",
+      "texte": "séduire du regard à table",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-084",
+      "texte": "danser de façon suggestive",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-085",
+      "texte": "proposer un jeu de cartes coquin",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-086",
+      "texte": "rester au lit toute la matinée",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-087",
+      "texte": "inventer un défi coquin",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-088",
+      "texte": "acheter un cadeau osé",
+      "niveau": 2,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-089",
+      "texte": "faire monter la tension avec un simple regard pendant un dîner",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-090",
+      "texte": "faire le premier pas après une dispute",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-091",
+      "texte": "écrire un petit poème sensuel",
+      "niveau": 2,
+      "tags": [
+        "ecriture"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-092",
+      "texte": "choisir la playlist de la soirée",
+      "niveau": 2,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-093",
+      "texte": "proposer une soirée spa à la maison",
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-094",
+      "texte": "faire durer les baisers",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-095",
+      "texte": "chuchoter des mots doux pendant une soirée",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-096",
+      "texte": "rougir en repensant à une nuit",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-097",
+      "texte": "mener la danse au lit",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-098",
+      "texte": "taquiner l'autre sans arrêt",
+      "niveau": 2,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-099",
+      "texte": "attendre l'autre dans une tenue en surprise",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-100",
+      "texte": "proposer un baiser dans le cou",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-101",
+      "texte": "lancer « on rentre tôt ? » avec un grand sourire",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-102",
+      "texte": "être le plus câlin au réveil",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-103",
+      "texte": "être le plus joueur sous la couette",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-104",
+      "texte": "proposer une nuit sans interruption",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-105",
+      "texte": "imaginer un scénario torride",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-106",
+      "texte": "oser dire ses envies à voix haute",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-107",
+      "texte": "prendre les commandes",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-108",
+      "texte": "se laisser faire avec plaisir",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-109",
+      "texte": "trouver l'idée la plus audacieuse",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-110",
+      "texte": "choisir la tenue la plus osée",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-111",
+      "texte": "rendre l'autre fou de désir avec un simple regard",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-112",
+      "texte": "proposer un massage sensuel",
+      "niveau": 3,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-113",
+      "texte": "embrasser l'autre partout",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-114",
+      "texte": "réveiller l'autre avec des baisers",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-115",
+      "texte": "dire des mots très coquins",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-116",
+      "texte": "organiser une soirée sensuelle surprise",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-117",
+      "texte": "préparer une ambiance torride",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-118",
+      "texte": "oser un nouveau jeu sensuel",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-119",
+      "texte": "vouloir prolonger la nuit",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-120",
+      "texte": "mettre l'autre au défi de tenir sans bouger",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-121",
+      "texte": "parler en détail de ses envies",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-122",
+      "texte": "utiliser des huiles parfumées",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-123",
+      "texte": "rougir en avouant un fantasme",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-124",
+      "texte": "proposer une douche à deux en pleine soirée",
+      "niveau": 3,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-125",
+      "texte": "préférer les préliminaires interminables",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-126",
+      "texte": "avoir envie de l'autre au milieu d'une journée très chargée",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-127",
+      "texte": "laisser un indice coquin dans la journée",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-128",
+      "texte": "séduire l'autre avec une chanson",
+      "niveau": 3,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-129",
+      "texte": "faire patienter l'autre pour mieux le surprendre",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-130",
+      "texte": "être le plus sensible aux caresses",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-131",
+      "texte": "vouloir rester au lit tout le week-end",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-132",
+      "texte": "proposer un petit jeu de rôle torride",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-133",
+      "texte": "trouver le meilleur moment pour un câlin brûlant",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-134",
+      "texte": "terminer la soirée sur un baiser fougueux",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-135",
+      "texte": "craquer le premier",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-136",
+      "texte": "lancer un regard qui en dit long",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-137",
+      "texte": "souffler un secret coquin à l'oreille",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-138",
+      "texte": "se tromper de jour de rendez-vous",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-139",
+      "texte": "goûter dans la casserole avant tout le monde",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-140",
+      "texte": "se souvenir de toutes nos dates",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-141",
+      "texte": "oser un compliment très direct",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-142",
+      "texte": "voler un baiser sans prévenir",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-143",
+      "texte": "proposer un massage des mains en regardant un film",
+      "niveau": 1,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-144",
+      "texte": "jouer à se retrouver comme la première fois",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-145",
+      "texte": "cuisiner un dessert un peu coquin",
+      "niveau": 2,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-146",
+      "texte": "partager un verre en se regardant dans les yeux",
+      "niveau": 2,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-147",
+      "texte": "danser collé à l'autre sur une chanson lente",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-148",
+      "texte": "faire tourner l'autre lentement au milieu du salon",
+      "niveau": 1,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-149",
+      "texte": "préparer un bain à deux avec des huiles douces",
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-150",
+      "texte": "choisir une tenue légère juste pour les yeux de l'autre",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-151",
+      "texte": "surprendre l'autre avec un massage inattendu",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-152",
+      "texte": "murmurer à l'autre ce qu'on aime le plus chez lui",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-153",
+      "texte": "rejouer notre plus beau souvenir à deux",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-154",
+      "texte": "imaginer une nuit dans un endroit secret",
+      "niveau": 2,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-155",
+      "texte": "faire rougir l'autre avec une remarque légère",
+      "niveau": 2,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-156",
+      "texte": "soutenir le regard de l'autre un peu plus longtemps que d'habitude",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-157",
+      "texte": "glisser une main le long du bras de l'autre",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "qui-158",
+      "texte": "écrire un mot sur la peau de l'autre du bout du doigt",
+      "niveau": 2,
+      "tags": [
+        "ecriture"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-159",
+      "texte": "relever le défi de faire frissonner l'autre sans le toucher",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "qui-160",
+      "texte": "attirer l'autre tout contre soi sous la couette",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "qui-161",
+      "texte": "transformer une soirée calme en moment complice",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "qui-162",
+      "texte": "offrir à l'autre un petit vêtement à porter rien que pour vous deux",
+      "niveau": 2,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "love"
+    }
+  ]
+}

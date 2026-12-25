@@ -1,0 +1,452 @@
+{
+ "meta": {
+  "theme": "jeux en exterieur",
+  "regle": "séduction discrète, légale et sans contenu sexuel en public",
+  "champs_specifiques": [
+   "lieu"
+  ]
+ },
+ "items": [
+  {
+   "id": "ext-001",
+   "texte": "Au restaurant, choisis le dessert de ton partenaire sans lui demander. Il a la même mission pour toi. On compare ensuite.",
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "defi"
+   ],
+   "lieu": "restaurant"
+  },
+  {
+   "id": "ext-002",
+   "texte": "Échange un long regard sans parler pendant tout l'apéritif, jusqu'à ce que l'un des deux sourie.",
+   "niveau": 1,
+   "tags": [
+    "regard"
+   ],
+   "lieu": "restaurant"
+  },
+  {
+   "id": "ext-003",
+   "texte": "Glisse un compliment à l'oreille quand le serveur s'éloigne, puis reprends la conversation comme si de rien n'était.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ],
+   "lieu": "restaurant"
+  },
+  {
+   "id": "ext-004",
+   "texte": "Sous la table, pose ton pied contre le sien juste le temps d'un plat : un clin d'œil discret.",
+   "niveau": 1,
+   "tags": [
+    "toucher",
+    "humour"
+   ],
+   "lieu": "restaurant"
+  },
+  {
+   "id": "ext-005",
+   "texte": "Écris un mot doux sur la serviette en papier et glisse-la dans sa poche pour plus tard.",
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ],
+   "lieu": "restaurant"
+  },
+  {
+   "id": "ext-006",
+   "texte": "Fais goûter ta fourchette à ton partenaire, comme au premier rendez-vous, avec un petit sourire complice.",
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "regard"
+   ],
+   "lieu": "restaurant"
+  },
+  {
+   "id": "ext-007",
+   "texte": "Devine le plat que ton partenaire va commander avant qu'il ne le dise. Le gage du perdant : un baiser à la sortie.",
+   "niveau": 1,
+   "tags": [
+    "defi",
+    "humour",
+    "cuisine"
+   ],
+   "lieu": "restaurant"
+  },
+  {
+   "id": "ext-008",
+   "texte": "Choisis un mot secret à prononcer trois fois pendant le repas ; l'autre doit le repérer sans que tu le dises.",
+   "niveau": 1,
+   "tags": [
+    "defi",
+    "humour"
+   ],
+   "lieu": "restaurant"
+  },
+  {
+   "id": "ext-009",
+   "texte": "Trinque d'un regard plutôt que d'un geste, en y mettant toute ton affection, et dis tout bas ce que tu fêtes.",
+   "niveau": 1,
+   "tags": [
+    "boisson",
+    "regard",
+    "mots-doux"
+   ],
+   "lieu": "restaurant"
+  },
+  {
+   "id": "ext-010",
+   "texte": "Photo souvenir à l'endroit de votre premier baiser, avec la même posture qu'à l'époque, si vous vous en souvenez.",
+   "niveau": 1,
+   "tags": [
+    "photo",
+    "souvenirs"
+   ],
+   "lieu": "ville",
+   "media": "photo"
+  },
+  {
+   "id": "ext-011",
+   "texte": "Rendez-vous comme au premier jour : retrouvez-vous à un endroit précis, chacun arrivant séparément avec un petit cadeau.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "surprise",
+    "cadeau"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-012",
+   "texte": "Jeu de piste romantique : cache trois mots doux dans votre quartier, et envoie-lui des indices pour les retrouver.",
+   "niveau": 1,
+   "tags": [
+    "surprise",
+    "ecriture",
+    "defi"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-013",
+   "texte": "Marche main dans la main, mais celui qui mène doit fermer les yeux trois fois dix secondes ; l'autre le guide avec douceur.",
+   "niveau": 1,
+   "tags": [
+    "defi",
+    "toucher"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-014",
+   "texte": "Dans un café, propose-lui de deviner ce que tu penses de lui à cet instant précis, en trois mots chuchotés.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-015",
+   "texte": "Visitez une librairie : choisis pour lui un livre qui te rappelle un moment partagé, et offre-le avec une dédicace.",
+   "niveau": 1,
+   "tags": [
+    "cadeau",
+    "ecriture",
+    "souvenirs"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-016",
+   "texte": "Prenez un banc, observez les passants et inventez ensemble leur histoire d'amour, puis la vôtre.",
+   "niveau": 1,
+   "tags": [
+    "humour",
+    "souvenirs"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-017",
+   "texte": "Dans un magasin, choisis un parfum ou un objet qui lui ressemble et dis-lui pourquoi à l'oreille.",
+   "niveau": 1,
+   "tags": [
+    "cadeau",
+    "mots-doux"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-018",
+   "texte": "Offre-lui une fleur ramassée ou achetée au hasard de la promenade, avec une phrase improvisée.",
+   "niveau": 1,
+   "tags": [
+    "cadeau",
+    "surprise",
+    "mots-doux"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-019",
+   "texte": "Marche en rythme : synchronisez vos pas pendant tout un trottoir, sourire en coin à chaque bon accord.",
+   "niveau": 1,
+   "tags": [
+    "defi",
+    "humour"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-020",
+   "texte": "Prenez un selfie à deux sur un banc avec la même grimace, puis recommencez avec un air sérieux.",
+   "niveau": 1,
+   "tags": [
+    "photo",
+    "humour"
+   ],
+   "lieu": "ville",
+   "media": "photo"
+  },
+  {
+   "id": "ext-021",
+   "texte": "Au bord d'un lac ou d'une rivière, lance un caillou en formulant un souhait pour vous deux, sans le dire.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "mots-doux"
+   ],
+   "lieu": "nature"
+  },
+  {
+   "id": "ext-022",
+   "texte": "Allongez-vous dans l'herbe, regardez les nuages et dites à tour de rôle ce que chaque forme vous rappelle de vous.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "humour"
+   ],
+   "lieu": "nature"
+  },
+  {
+   "id": "ext-023",
+   "texte": "Pique-nique des souvenirs : chaque bouchée se partage avec une anecdote de votre histoire.",
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "souvenirs"
+   ],
+   "lieu": "nature"
+  },
+  {
+   "id": "ext-024",
+   "texte": "Marche en forêt : un cache-cache d'un arbre à l'autre, et le retrouvé offre un baiser sur la joue.",
+   "niveau": 1,
+   "tags": [
+    "defi",
+    "humour"
+   ],
+   "lieu": "nature"
+  },
+  {
+   "id": "ext-025",
+   "texte": "Regardez le coucher de soleil sans écran, et dis-lui ce que tu espères pour la prochaine année à deux.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "lieu": "nature"
+  },
+  {
+   "id": "ext-026",
+   "texte": "Cueillez ensemble trois éléments de la nature et faites-en un petit bouquet à offrir à l'autre.",
+   "niveau": 1,
+   "tags": [
+    "cadeau",
+    "surprise"
+   ],
+   "lieu": "nature"
+  },
+  {
+   "id": "ext-027",
+   "texte": "Choisis un chemin au hasard et laisse l'autre dire « gauche » ou « droite » jusqu'à vous perdre un peu.",
+   "niveau": 1,
+   "tags": [
+    "defi",
+    "humour"
+   ],
+   "lieu": "balade"
+  },
+  {
+   "id": "ext-028",
+   "texte": "Sur une promenade, offre-lui un compliment à chaque banc que vous croisez.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "humour"
+   ],
+   "lieu": "balade"
+  },
+  {
+   "id": "ext-029",
+   "texte": "Le jeu des trois questions : à chaque coin de rue, pose une question que tu ne lui as jamais posée.",
+   "niveau": 1,
+   "tags": [
+    "defi",
+    "mots-doux"
+   ],
+   "lieu": "balade"
+  },
+  {
+   "id": "ext-030",
+   "texte": "Prends sa main dans ta poche pendant la marche et réchauffe-la en silence, comme un secret partagé.",
+   "niveau": 1,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "lieu": "balade"
+  },
+  {
+   "id": "ext-031",
+   "texte": "Photo souvenir à l'endroit de votre première promenade, avec la même pose, et sauvegardez-la dans un dossier à vous.",
+   "niveau": 1,
+   "tags": [
+    "photo",
+    "souvenirs"
+   ],
+   "lieu": "balade",
+   "media": "photo"
+  },
+  {
+   "id": "ext-032",
+   "texte": "Balade au crépuscule : chacun propose un endroit pour s'arrêter dix minutes et contempler, sans téléphone.",
+   "niveau": 1,
+   "tags": [
+    "regard",
+    "souvenirs"
+   ],
+   "lieu": "balade"
+  },
+  {
+   "id": "ext-033",
+   "texte": "Lors d'un voyage, écrivez chacun une carte postale à l'autre et postez-la pour la recevoir à la maison.",
+   "niveau": 1,
+   "tags": [
+    "voyage",
+    "ecriture",
+    "cadeau"
+   ],
+   "lieu": "voyage"
+  },
+  {
+   "id": "ext-034",
+   "texte": "Dans un nouveau lieu, choisis un souvenir à rapporter pour l'autre, et offre-le au dernier moment du séjour.",
+   "niveau": 1,
+   "tags": [
+    "voyage",
+    "cadeau",
+    "surprise"
+   ],
+   "lieu": "voyage"
+  },
+  {
+   "id": "ext-035",
+   "texte": "À l'aéroport ou à la gare, imagine à voix basse votre prochain voyage idéal et décidez d'une première date.",
+   "niveau": 1,
+   "tags": [
+    "voyage",
+    "souvenirs"
+   ],
+   "lieu": "voyage"
+  },
+  {
+   "id": "ext-036",
+   "texte": "Dans une chambre d'hôtel, échange un mot doux écrit sur un papier glissé sous l'oreiller de l'autre.",
+   "niveau": 2,
+   "tags": [
+    "voyage",
+    "ecriture",
+    "surprise"
+   ],
+   "lieu": "voyage"
+  },
+  {
+   "id": "ext-037",
+   "texte": "Au restaurant, murmure-lui une promesse pour plus tard dans la soirée, d'une voix à peine audible, et ne dis rien de plus.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "lieu": "restaurant"
+  },
+  {
+   "id": "ext-038",
+   "texte": "Choisis une chanson qui vous rappelle votre histoire et demande à un musicien de rue de la jouer, ou fredonne-la à son oreille.",
+   "niveau": 2,
+   "tags": [
+    "musique",
+    "souvenirs"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-039",
+   "texte": "Sur un trottoir désert, tiens-le par la taille et dansez trois pas sans musique, juste pour le plaisir.",
+   "niveau": 2,
+   "tags": [
+    "danse",
+    "toucher"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-040",
+   "texte": "Dans une galerie ou un musée, chuchote ce que chaque œuvre te fait ressentir à son sujet, avec un clin d'œil.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "lieu": "ville"
+  },
+  {
+   "id": "ext-041",
+   "texte": "Sur un belvédère, lancez ensemble un « je t'aime » à voix haute vers l'horizon, et riez de l'écho.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "humour"
+   ],
+   "lieu": "nature"
+  },
+  {
+   "id": "ext-042",
+   "texte": "Sous les étoiles, partagez une couverture et dis-lui en chuchotant la première chose que tu as aimée chez lui.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "souvenirs"
+   ],
+   "lieu": "nature"
+  },
+  {
+   "id": "ext-043",
+   "texte": "Jeu de piste de la soirée : une série d'indices de plus en plus tendres mène à une surprise en tête-à-tête à la maison.",
+   "niveau": 2,
+   "tags": [
+    "surprise",
+    "defi",
+    "soiree"
+   ],
+   "lieu": "ville"
+  }
+ ]
+}

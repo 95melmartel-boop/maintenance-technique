@@ -1,0 +1,265 @@
+{
+ "meta": {
+  "theme": "jeux de rôle courts à la maison"
+ },
+ "items": [
+  {
+   "id": "role-001",
+   "titre": "Le premier rendez-vous",
+   "texte": "Le premier rendez-vous : Excusez-moi, vous attendez quelqu'un de précis, ou quelqu'un de bien ?",
+   "roles": {
+    "monsieur": "Il arrive en avance, impatient et un peu nerveux, avec un petit bouquet.",
+    "madame": "Elle joue la belle inconnue qui se fait désirer, curieuse et amusée."
+   },
+   "premiere_replique": "Excusez-moi, vous attendez quelqu'un de précis, ou quelqu'un de bien ?",
+   "niveau": 1,
+   "tags": [
+    "jeu-de-role",
+    "soiree"
+   ]
+  },
+  {
+   "id": "role-002",
+   "titre": "Le serveur et la cliente",
+   "texte": "Le serveur et la cliente : Madame, ce soir la maison vous recommande quelque chose qui n'est pas sur la carte.",
+   "roles": {
+    "monsieur": "Il joue le serveur prévenant qui a une attention pour chaque détail.",
+    "madame": "Elle joue la cliente exigeante qui cache un sourire."
+   },
+   "premiere_replique": "Madame, ce soir la maison vous recommande quelque chose qui n'est pas sur la carte.",
+   "niveau": 1,
+   "tags": [
+    "jeu-de-role",
+    "cuisine"
+   ]
+  },
+  {
+   "id": "role-003",
+   "titre": "L'hôtel de rêve",
+   "texte": "L'hôtel de rêve : Bienvenue, Madame. Votre chambre est prête, et elle a été préparée tout spécialement.",
+   "roles": {
+    "monsieur": "Il est le réceptionniste qui lui prépare une surprise romantique.",
+    "madame": "Elle est la voyageuse mystérieuse arrivée tard."
+   },
+   "premiere_replique": "Bienvenue, Madame. Votre chambre est prête, et elle a été préparée tout spécialement.",
+   "niveau": 1,
+   "tags": [
+    "jeu-de-role",
+    "voyage"
+   ]
+  },
+  {
+   "id": "role-004",
+   "titre": "Retrouvailles à la gare",
+   "texte": "Retrouvailles à la gare : Ah, c'est donc vous ? On m'avait promis un retour plus pressé.",
+   "roles": {
+    "monsieur": "Il joue celui qui revient d'un long voyage, ému et tendre.",
+    "madame": "Elle joue celle qui attend depuis des semaines et fait mine de l'avoir oublié."
+   },
+   "premiere_replique": "Ah, c'est donc vous ? On m'avait promis un retour plus pressé.",
+   "niveau": 1,
+   "tags": [
+    "jeu-de-role",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "role-005",
+   "titre": "Le professeur de danse",
+   "texte": "Le professeur de danse : Placez votre main ici, Madame. Non, un peu plus près de moi, pour la leçon.",
+   "roles": {
+    "monsieur": "Il enseigne un pas avec une patience complice.",
+    "madame": "Elle est l'élève maladroite qui adore se rapprocher."
+   },
+   "premiere_replique": "Placez votre main ici, Madame. Non, un peu plus près de moi, pour la leçon.",
+   "niveau": 1,
+   "tags": [
+    "jeu-de-role",
+    "danse"
+   ]
+  },
+  {
+   "id": "role-006",
+   "titre": "Le masseur et la voyageuse",
+   "texte": "Le masseur et la voyageuse : Respirez. Je m'occupe du reste, vous n'avez qu'à vous laisser faire.",
+   "roles": {
+    "monsieur": "Il joue le masseur professionnel et sérieux, mais tout sourire dans la voix.",
+    "madame": "Elle est la cliente à bout de nerfs qui veut tout oublier."
+   },
+   "premiere_replique": "Respirez. Je m'occupe du reste, vous n'avez qu'à vous laisser faire.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "massage"
+   ]
+  },
+  {
+   "id": "role-007",
+   "titre": "Le peintre et son modèle",
+   "texte": "Le peintre et son modèle : Ne bougez plus. Là, le regard vers la fenêtre, comme si vous pensiez à moi.",
+   "roles": {
+    "monsieur": "Il joue l'artiste concentré qui cherche la bonne lumière.",
+    "madame": "Elle joue le modèle qui garde la pose et le taquine."
+   },
+   "premiere_replique": "Ne bougez plus. Là, le regard vers la fenêtre, comme si vous pensiez à moi.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "regard"
+   ]
+  },
+  {
+   "id": "role-008",
+   "titre": "Le détective et l'informatrice",
+   "texte": "Le détective et l'informatrice : Un indice contre un baiser, Monsieur. C'est mon tarif habituel.",
+   "roles": {
+    "monsieur": "Il enquête sur un mystère qui implique un mot doux disparu.",
+    "madame": "Elle joue l'informatrice qui sait tout mais ne dit rien sans contrepartie."
+   },
+   "premiere_replique": "Un indice contre un baiser, Monsieur. C'est mon tarif habituel.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "humour"
+   ]
+  },
+  {
+   "id": "role-009",
+   "titre": "Les inconnus du bar",
+   "texte": "Les inconnus du bar : Vous êtes toujours aussi difficile à aborder, ou c'est une spécialité de ce soir ?",
+   "roles": {
+    "monsieur": "Il joue l'inconnu charmant, calme et élégant, au coin du salon.",
+    "madame": "Elle joue l'inconnue qui fait semblant de ne pas le voir."
+   },
+   "premiere_replique": "Vous êtes toujours aussi difficile à aborder, ou c'est une spécialité de ce soir ?",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "boisson"
+   ]
+  },
+  {
+   "id": "role-010",
+   "titre": "L'invitée mystère du bal",
+   "texte": "L'invitée mystère du bal : Mademoiselle au masque, m'accorderiez-vous cette danse avant minuit ?",
+   "roles": {
+    "monsieur": "Il est un hôte raffiné qui cherche la femme au masque.",
+    "madame": "Elle porte un masque improvisé et joue la danseuse insaisissable."
+   },
+   "premiere_replique": "Mademoiselle au masque, m'accorderiez-vous cette danse avant minuit ?",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "danse",
+    "tenue"
+   ]
+  },
+  {
+   "id": "role-011",
+   "titre": "Le prince et la princesse d'un soir",
+   "texte": "Le prince et la princesse d'un soir : Vous ne devriez pas être seule ici, Votre Altesse. Permettez-moi de vous tenir compagnie.",
+   "roles": {
+    "monsieur": "Il joue le prince déguisé en simple voyageur.",
+    "madame": "Elle est la princesse qui s'est enfuie du palais."
+   },
+   "premiere_replique": "Vous ne devriez pas être seule ici, Votre Altesse. Permettez-moi de vous tenir compagnie.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "soiree"
+   ]
+  },
+  {
+   "id": "role-012",
+   "titre": "Le capitaine et la passagère",
+   "texte": "Le capitaine et la passagère : Je vous ai trouvée, madame. Vous avez deux options : le pont, ou ma cabine.",
+   "roles": {
+    "monsieur": "Il commande le navire avec autorité et tendresse.",
+    "madame": "Elle joue la passagère clandestine qu'on découvre dans la cabine."
+   },
+   "premiere_replique": "Je vous ai trouvée, madame. Vous avez deux options : le pont, ou ma cabine.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "surprise"
+   ]
+  },
+  {
+   "id": "role-013",
+   "titre": "Le patron et l'assistante",
+   "texte": "Le patron et l'assistante : Fermez la porte, s'il vous plaît. J'ai un dossier un peu particulier à vous confier.",
+   "roles": {
+    "monsieur": "Il joue le patron qui l'a convoquée après la fermeture.",
+    "madame": "Elle joue l'assistante efficace qui connaît ses faiblesses."
+   },
+   "premiere_replique": "Fermez la porte, s'il vous plaît. J'ai un dossier un peu particulier à vous confier.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "tenue"
+   ]
+  },
+  {
+   "id": "role-014",
+   "titre": "Le séducteur retrouvé",
+   "texte": "Le séducteur retrouvé : Dix ans, et tu me regardes toujours comme si je pouvais encore te faire rougir.",
+   "roles": {
+    "monsieur": "Il joue l'ancien flirt qu'elle n'a jamais oublié.",
+    "madame": "Elle joue la femme qui feint l'indifférence, mais le reconnaît aussitôt."
+   },
+   "premiere_replique": "Dix ans, et tu me regardes toujours comme si je pouvais encore te faire rougir.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "souvenirs",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "role-015",
+   "titre": "La nuit à l'hôtel",
+   "texte": "La nuit à l'hôtel : Un dernier verre là-haut, Monsieur ? Je vous promets que la vue en vaut la peine.",
+   "roles": {
+    "monsieur": "Il joue le client discret au bar d'un hôtel de luxe.",
+    "madame": "Elle joue la femme d'affaires qui l'invite à monter prendre un dernier verre."
+   },
+   "premiere_replique": "Un dernier verre là-haut, Monsieur ? Je vous promets que la vue en vaut la peine.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "boisson"
+   ]
+  },
+  {
+   "id": "role-016",
+   "titre": "Le coach et son élève",
+   "texte": "Le coach et son élève : Encore dix secondes, Madame. Et ensuite, la récompense dont vous rêvez.",
+   "roles": {
+    "monsieur": "Il joue le coach sportif exigeant mais bienveillant.",
+    "madame": "Elle joue l'élève qui trouve toujours une raison de prolonger la séance."
+   },
+   "premiere_replique": "Encore dix secondes, Madame. Et ensuite, la récompense dont vous rêvez.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "defi",
+    "humour"
+   ]
+  },
+  {
+   "id": "role-017",
+   "titre": "Le docteur et la patiente",
+   "texte": "Le docteur et la patiente : Dites-moi où cela vous fait mal, et je vous dirai quel baiser prescrire.",
+   "roles": {
+    "monsieur": "Il joue le médecin attentif qui prescrit des remèdes très doux.",
+    "madame": "Elle joue la patiente qui exagère ses symptômes avec malice."
+   },
+   "premiere_replique": "Dites-moi où cela vous fait mal, et je vous dirai quel baiser prescrire.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "humour"
+   ]
+  }
+ ]
+}

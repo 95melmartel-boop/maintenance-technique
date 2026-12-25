@@ -1,0 +1,1493 @@
+{
+  "meta": {
+    "theme": "Je n'ai jamais…",
+    "description": "Chaque texte complète la phrase « Je n'ai jamais… »",
+    "prefixe": "jam"
+  },
+  "items": [
+    {
+      "id": "jam-001",
+      "texte": "oublié notre premier rendez-vous une seule seconde",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-002",
+      "texte": "écrit un mot doux caché dans ton manteau",
+      "niveau": 1,
+      "tags": [
+        "mots-doux",
+        "ecriture"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-003",
+      "texte": "pleuré d'émotion en repensant à nous",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-004",
+      "texte": "imaginé notre future maison en m'endormant",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-005",
+      "texte": "gardé un ticket de cinéma de nos débuts",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-006",
+      "texte": "souri bêtement en recevant un message de toi",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-007",
+      "texte": "rêvé de toi la nuit avant de te rencontrer vraiment",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-008",
+      "texte": "relu nos premiers messages avec le cœur battant",
+      "niveau": 1,
+      "tags": [
+        "souvenirs",
+        "ecriture"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-009",
+      "texte": "fredonné une chanson en pensant à toi",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-010",
+      "texte": "regardé ton sommeil en me sentant chanceux(se)",
+      "niveau": 1,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-011",
+      "texte": "cherché le cadeau parfait pendant des semaines pour toi",
+      "niveau": 1,
+      "tags": [
+        "cadeau",
+        "surprise"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-012",
+      "texte": "été jaloux(se) d'un vêtement parce que tu le portais plus que moi",
+      "niveau": 1,
+      "tags": [
+        "humour",
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-013",
+      "texte": "compté les jours avant de te revoir",
+      "niveau": 1,
+      "tags": [
+        "voyage",
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-014",
+      "texte": "rougi en croisant ton regard devant des amis",
+      "niveau": 1,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-015",
+      "texte": "planifié une soirée en secret pour te séduire",
+      "niveau": 2,
+      "tags": [
+        "surprise",
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-016",
+      "texte": "fait semblant de dormir pour que tu me câlines davantage",
+      "niveau": 2,
+      "tags": [
+        "lit",
+        "humour"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-017",
+      "texte": "volé un de tes vêtements pour sentir ton parfum",
+      "niveau": 2,
+      "tags": [
+        "tenue",
+        "sensoriel"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-018",
+      "texte": "rêvé d'un massage qui dure toute la soirée",
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-019",
+      "texte": "changé de tenue plusieurs fois en pensant à ta réaction",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-020",
+      "texte": "envoyé un message volontairement troublant en pleine journée",
+      "niveau": 2,
+      "tags": [
+        "mots-doux",
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-021",
+      "texte": "mis une playlist exprès pour t'attirer dans mes bras",
+      "niveau": 2,
+      "tags": [
+        "musique",
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-022",
+      "texte": "dansé seul(e) en pensant à toi dans le salon",
+      "niveau": 2,
+      "tags": [
+        "danse",
+        "musique"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-023",
+      "texte": "préparé un bain en espérant que tu me rejoignes",
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-024",
+      "texte": "fait durer un baiser plus que prévu pour te déstabiliser",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-025",
+      "texte": "imaginé un jeu de rôle dont tu serais le héros ou l'héroïne",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-026",
+      "texte": "fait semblant d'être pressé(e) de rentrer pour une raison très précise",
+      "niveau": 2,
+      "tags": [
+        "humour",
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-027",
+      "texte": "été troublé(e) par ta façon de nouer ta cravate ou de relever tes cheveux",
+      "niveau": 2,
+      "tags": [
+        "regard",
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-028",
+      "texte": "frôlé ta main exprès pour voir ta réaction",
+      "niveau": 2,
+      "tags": [
+        "toucher",
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-029",
+      "texte": "rêvé que tu me réveilles avec des baisers dans le cou",
+      "niveau": 3,
+      "tags": [
+        "lit",
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-030",
+      "texte": "pensé à toi de façon très peu sage en pleine réunion",
+      "niveau": 3,
+      "tags": [
+        "humour",
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-031",
+      "texte": "gardé en tête un souvenir de nous deux pour tenir toute la journée",
+      "niveau": 3,
+      "tags": [
+        "souvenirs",
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-032",
+      "texte": "rêvé de te faire un strip-tease improvisé dans le salon",
+      "niveau": 3,
+      "tags": [
+        "danse",
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-033",
+      "texte": "imaginé une soirée où l'on ne sortirait pas du lit",
+      "niveau": 3,
+      "tags": [
+        "lit",
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-034",
+      "texte": "hésité à rentrer plus tôt pour te surprendre en tenue légère",
+      "niveau": 3,
+      "tags": [
+        "surprise",
+        "tenue"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-035",
+      "texte": "souhaité que tu me guides les yeux bandés",
+      "niveau": 3,
+      "tags": [
+        "sensoriel",
+        "jeu-de-role"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-036",
+      "texte": "fantasmé sur une nuit entière rien que pour toi",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-037",
+      "texte": "apprécié ton parfum au point de perdre le fil de la conversation",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-038",
+      "texte": "espéré que tu me murmures à l'oreille ce que tu aimerais",
+      "niveau": 3,
+      "tags": [
+        "mots-doux",
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-039",
+      "texte": "pensé à un glaçon et un chemin de baisers",
+      "niveau": 3,
+      "tags": [
+        "sensoriel",
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-040",
+      "texte": "troqué mon pyjama habituel contre quelque chose de plus audacieux pour toi",
+      "niveau": 3,
+      "tags": [
+        "tenue",
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-041",
+      "texte": "rêvé de te masser jusqu'à ce que la soirée change de tournure",
+      "niveau": 3,
+      "tags": [
+        "massage",
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-042",
+      "texte": "imaginé un week-end sans téléphone rien que pour nous deux",
+      "niveau": 3,
+      "tags": [
+        "voyage",
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-043",
+      "texte": "pleuré de joie à cause de toi",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-044",
+      "texte": "gardé un ticket de notre premier rendez-vous",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-045",
+      "texte": "ri aux éclats en pleine nuit avec toi",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-046",
+      "texte": "brûlé un plat pour t'impressionner",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-047",
+      "texte": "rêvé de partir avec toi sur une île déserte",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-048",
+      "texte": "écrit ton prénom sur un papier juste pour le regarder",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-049",
+      "texte": "chanté ta chanson préférée sous la douche",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-050",
+      "texte": "préparé une surprise qui a failli être découverte",
+      "niveau": 1,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-051",
+      "texte": "relu nos anciens messages en souriant",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-052",
+      "texte": "fait semblant d'avoir oublié la vaisselle",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-053",
+      "texte": "choisi un film juste pour te faire plaisir",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-054",
+      "texte": "acheté un cadeau puis attendu des semaines pour te le donner",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-055",
+      "texte": "croisé ton regard et oublié ce que je disais",
+      "niveau": 1,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-056",
+      "texte": "pensé à toi toute une journée sans pouvoir me concentrer",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-057",
+      "texte": "répété une déclaration devant le miroir",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-058",
+      "texte": "volé une bouchée dans ton assiette sans te le dire",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-059",
+      "texte": "imaginé notre future maison",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-060",
+      "texte": "dansé seul(e) en pensant à toi",
+      "niveau": 1,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-061",
+      "texte": "gardé un vêtement à toi pour sentir ton parfum",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-062",
+      "texte": "rêvé de te cuisiner un grand repas de fête",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-063",
+      "texte": "voulu arrêter le temps pendant l'un de nos câlins",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-064",
+      "texte": "écrit une lettre d'amour sans te l'envoyer",
+      "niveau": 1,
+      "tags": [
+        "ecriture"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-065",
+      "texte": "caché un petit mot dans ta poche ou dans ton sac",
+      "niveau": 1,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-066",
+      "texte": "eu le cœur serré en te voyant partir en voyage",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-067",
+      "texte": "trinqué en secret à nous deux",
+      "niveau": 1,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-068",
+      "texte": "menti sur l'heure pour arriver plus tôt chez toi",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-069",
+      "texte": "regardé nos photos pour me remonter le moral",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-070",
+      "texte": "dit « je t'aime » plus fort que je ne l'avais prévu",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-071",
+      "texte": "voulu que la soirée ne finisse jamais",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-072",
+      "texte": "cherché le cadeau parfait pour toi pendant des semaines",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-073",
+      "texte": "remarqué un détail de toi que personne d'autre ne voit",
+      "niveau": 1,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-074",
+      "texte": "pensé « c'est la bonne personne » dès notre première rencontre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-075",
+      "texte": "rêvé d'un massage de tes mains après une longue journée",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-076",
+      "texte": "porté une tenue en espérant que tu la remarques",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-077",
+      "texte": "soutenu ton regard un peu trop longtemps",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-078",
+      "texte": "envoyé un message très doux en pleine journée de travail",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-079",
+      "texte": "eu envie de rentrer plus tôt juste pour te retrouver",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-080",
+      "texte": "imaginé un bain à deux aux bougies",
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-081",
+      "texte": "dansé collé à toi sans musique",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-082",
+      "texte": "chuchoté un mot doux qui t'a fait rougir",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-083",
+      "texte": "cherché ta chaleur sous la couette en plein hiver",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-084",
+      "texte": "choisi un parfum en pensant à ta réaction",
+      "niveau": 2,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-085",
+      "texte": "organisé une soirée surprise rien que pour toi",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-086",
+      "texte": "effleuré ta main exprès pour te troubler",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-087",
+      "texte": "composé une playlist pour une soirée à deux",
+      "niveau": 2,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-088",
+      "texte": "relevé un défi coquin pour te faire sourire",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-089",
+      "texte": "offert un cadeau un peu osé",
+      "niveau": 2,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-090",
+      "texte": "rougi à cause d'une de tes phrases",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-091",
+      "texte": "imaginé un petit jeu de rôle pour nous deux",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-092",
+      "texte": "essayé plusieurs tenues avant un rendez-vous avec toi",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-093",
+      "texte": "fixé tes lèvres en écoutant ce que tu disais",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-094",
+      "texte": "rêvé de te faire un massage à l'huile tiède",
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-095",
+      "texte": "partagé un dessert en rêvant d'un baiser sucré",
+      "niveau": 2,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-096",
+      "texte": "voulu rester toute la matinée au lit avec toi",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-097",
+      "texte": "rêvé d'un week-end rien que pour nous, sans téléphone",
+      "niveau": 2,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-098",
+      "texte": "écrit un message coquin que je n'ai finalement pas envoyé",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-099",
+      "texte": "caressé tes cheveux en espérant que le moment dure",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-100",
+      "texte": "caché une surprise coquine dans ta valise",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-101",
+      "texte": "ri d'un moment gênant entre nous deux",
+      "niveau": 2,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-102",
+      "texte": "eu des frissons à cause d'un simple baiser dans le cou",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-103",
+      "texte": "partagé un verre en pensant déjà à la suite",
+      "niveau": 2,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-104",
+      "texte": "écrit un petit poème coquin pour toi",
+      "niveau": 2,
+      "tags": [
+        "ecriture"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-105",
+      "texte": "attendu avec impatience le moment où nous serions seuls",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-106",
+      "texte": "lancé un clin d'œil pour te taquiner",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-107",
+      "texte": "imaginé un slow collé-serré dans notre salon",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-108",
+      "texte": "eu envie de toi en plein milieu de la journée",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-109",
+      "texte": "rêvé de te murmurer des mots très audacieux à l'oreille",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-110",
+      "texte": "choisi des sous-vêtements en pensant à ta réaction",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-111",
+      "texte": "imaginé tes mains partout sur moi pendant un film",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-112",
+      "texte": "rêvé d'un massage qui finit bien plus loin que prévu",
+      "niveau": 3,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-113",
+      "texte": "imaginé un scénario torride rien que pour nous deux",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-114",
+      "texte": "perdu le fil d'une conversation à cause de ton regard",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-115",
+      "texte": "voulu te réveiller avec mille baisers",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-116",
+      "texte": "rêvé d'une douche à deux qui dure très longtemps",
+      "niveau": 3,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-117",
+      "texte": "imaginé des sensations nouvelles avec une plume ou un glaçon",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-118",
+      "texte": "osé te dire ce que j'avais en tête pour ce soir",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-119",
+      "texte": "attendu ton retour avec une tenue en surprise",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-120",
+      "texte": "relevé un défi qui m'a fait rougir jusqu'aux oreilles",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-121",
+      "texte": "rêvé de tes baisers dans mon cou toute la journée",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-122",
+      "texte": "voulu prolonger un câlin matinal bien plus longtemps",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-123",
+      "texte": "préparé une ambiance de rêve : bougies, musique, lumière tamisée",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-124",
+      "texte": "écrit un message très osé que j'ai failli t'envoyer",
+      "niveau": 3,
+      "tags": [
+        "ecriture"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-125",
+      "texte": "imaginé t'offrir un cadeau très intime",
+      "niveau": 3,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-126",
+      "texte": "dansé de façon très suggestive rien que pour toi",
+      "niveau": 3,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-127",
+      "texte": "souri en repensant à une nuit particulièrement brûlante",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-128",
+      "texte": "gardé un souvenir secret de notre nuit la plus brûlante",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-129",
+      "texte": "dû me retenir d'embrasser ton cou à un dîner",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-130",
+      "texte": "rêvé de t'attendre les yeux fermés en devinant tes gestes",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-131",
+      "texte": "aimé entendre mon prénom prononcé d'une certaine façon par toi",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-132",
+      "texte": "voulu que la nuit dure jusqu'au matin",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-133",
+      "texte": "imaginé te voir en tenue de nuit en dentelle ou en soie",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-134",
+      "texte": "rêvé de changer de rôle le temps d'une soirée",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-135",
+      "texte": "pensé à un massage sensuel pour te détendre",
+      "niveau": 3,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-136",
+      "texte": "imaginé boire un verre dans la baignoire avec toi",
+      "niveau": 3,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-137",
+      "texte": "croisé ton regard au dîner en pensant à la suite de la soirée",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-138",
+      "texte": "soufflé quelques mots très doux sur ta peau",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-139",
+      "texte": "laissé mes pensées s'égarer en pleine réunion en pensant à toi",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-140",
+      "texte": "imaginé t'accueillir avec une surprise sensuelle",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-141",
+      "texte": "eu des frissons en pensant à tes baisers",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "jam-142",
+      "texte": "fait une grimace pour te faire rire",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-143",
+      "texte": "rêvé de te chuchoter des mots doux à l'oreille au réveil",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-144",
+      "texte": "proposé un massage des épaules juste pour te détendre",
+      "niveau": 1,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-145",
+      "texte": "pensé à notre premier regard échangé",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-146",
+      "texte": "imaginé un week-end improvisé juste à deux",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-147",
+      "texte": "préparé ton plat préféré sans raison particulière",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-148",
+      "texte": "pris le temps de te regarder longuement sans rien dire",
+      "niveau": 1,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-149",
+      "texte": "offert un petit cadeau choisi uniquement pour te faire sourire",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-150",
+      "texte": "créé une playlist rien que pour nous deux",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-151",
+      "texte": "rempli le bain avec des pétales et des bougies",
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-152",
+      "texte": "écrit une lettre d'amour que je n'ai jamais osé te donner",
+      "niveau": 1,
+      "tags": [
+        "ecriture"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-153",
+      "texte": "caressé doucement ta main pendant un film",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-154",
+      "texte": "organisé une soirée cocooning avec ta série préférée",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-155",
+      "texte": "allumé des bougies parfumées pour créer une ambiance douce",
+      "niveau": 2,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-156",
+      "texte": "fait une blague juste pour entendre ton rire",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-157",
+      "texte": "choisi une tenue confortable spécialement pour toi",
+      "niveau": 1,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-158",
+      "texte": "proposé de danser lentement dans le salon",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "jam-159",
+      "texte": "préparé ta boisson chaude préférée un soir d'hiver",
+      "niveau": 1,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-160",
+      "texte": "arrangé les oreillers pour qu'on soit parfaitement bien installés",
+      "niveau": 1,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "jam-161",
+      "texte": "laissé un mot doux sur ton oreiller",
+      "niveau": 1,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "jam-162",
+      "texte": "relevé le défi de te faire sourire trois fois dans la journée",
+      "niveau": 1,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "love"
+    }
+  ]
+}

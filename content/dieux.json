@@ -1,0 +1,83 @@
+{
+  "meta": { "description": "Les dieux guides des familles de jeux : un petit emblème dessiné dans l'app et quelques phrases d'ambiance. Textes originaux, tendres, sans vocabulaire cru. Chaque jeu a exactement un dieu. Éditable." },
+  "items": [
+    {
+      "id": "eros",
+      "nom": "Éros",
+      "domaine": "le désir qui s’éveille",
+      "embleme": "fleche",
+      "jeux": ["qoa", "sl"],
+      "phrases": [
+        "Éros affûte sa flèche : posez la question qui vous fait un peu rougir.",
+        "Le désir commence par un regard qui ose durer.",
+        "Aujourd’hui, laissez la curiosité mener la danse.",
+        "Une flèche dorée vole entre vous deux : à qui le tour ?"
+      ]
+    },
+    {
+      "id": "aphrodite",
+      "nom": "Aphrodite",
+      "domaine": "la douceur qui enflamme",
+      "embleme": "coquille",
+      "jeux": ["jamais", "preferes", "qui-de-nous", "quiz", "sellette", "cinq-secondes", "vingt-questions", "roles"],
+      "phrases": [
+        "Aphrodite sourit : les meilleurs secrets se confient en riant.",
+        "Jouez, taquinez-vous, avouez : tout est permis sauf s’ennuyer.",
+        "Entre deux éclats de rire, on apprend l’autre tout à fait.",
+        "La coquille s’entrouvre : une confidence, puis une autre."
+      ]
+    },
+    {
+      "id": "venus",
+      "nom": "Vénus",
+      "domaine": "la séduction qui s’installe",
+      "embleme": "rose",
+      "jeux": ["lit", "exterieur"],
+      "phrases": [
+        "Vénus murmure : prenez le temps, la nuit est longue.",
+        "Une rose, un souffle, un effleurement : tout commence doucement.",
+        "Séduire, c’est donner envie de rester encore un peu.",
+        "Aujourd’hui, séduisez-vous comme au premier rendez-vous."
+      ]
+    },
+    {
+      "id": "hathor",
+      "nom": "Hathor",
+      "domaine": "la joie, la danse et le hasard heureux",
+      "embleme": "disque",
+      "jeux": ["des", "jouets", "roue", "jour", "soir"],
+      "phrases": [
+        "Hathor fait danser le hasard : laissez-vous surprendre.",
+        "Le sort a de la fantaisie ; vous, de la complicité.",
+        "Un petit tour de roue, un grand sourire.",
+        "La joie se partage mieux à deux : tirez, riez, recommencez."
+      ]
+    },
+    {
+      "id": "freyja",
+      "nom": "Freyja",
+      "domaine": "les attentions précieuses",
+      "embleme": "collier",
+      "jeux": ["bons", "lettres", "signaux", "avent", "defi"],
+      "phrases": [
+        "Freyja offre son collier : une attention vaut mille cadeaux.",
+        "Un mot glissé au bon moment, et la journée change de couleur.",
+        "Offrir du temps, c’est offrir le plus précieux.",
+        "Un petit geste de plus aujourd’hui : l’autre le remarquera."
+      ]
+    },
+    {
+      "id": "psyche",
+      "nom": "Psyché",
+      "domaine": "la connaissance de l’autre",
+      "embleme": "papillon",
+      "jeux": ["gouts"],
+      "phrases": [
+        "Psyché ouvre ses ailes : se connaître, c’est se choisir encore.",
+        "Ce que vous aimez, ce que vous préférez éviter : tout se dit ici, tout se respecte.",
+        "Un papillon se pose là où l’on se sent bien.",
+        "Ce qui n’est pas pour vous restera hors de vos jeux."
+      ]
+    }
+  ]
+}

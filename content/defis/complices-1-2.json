@@ -1,0 +1,3175 @@
+{
+ "meta": {
+  "theme": "défis complices",
+  "description": "Paires de missions secrètes qui s'emboîtent ; chaque partenaire ne reçoit que la sienne.",
+  "niveaux": {
+   "1": "non sexuel : surprises, attentions, cuisine, déco, sorties",
+   "2": "sensuel : bain, massage, tenue, musique, mots doux, séduction"
+  },
+  "total": 186
+ },
+ "items": [
+  {
+   "id": "dc-001",
+   "niveau": 1,
+   "theme": "apéro surprise",
+   "mission_monsieur": "Prépare un petit apéritif pour ce soir à 19 h, sans prévenir personne.",
+   "mission_madame": "Rapporte de quoi décorer la table, sans dire pourquoi.",
+   "revelation": "Un apéro dressé sur une table joliment décorée : vous aviez chacun une moitié de la soirée.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "surprise",
+    "boisson",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-002",
+   "niveau": 1,
+   "theme": "dîner inédit",
+   "mission_monsieur": "Choisis une recette que vous n'avez jamais faite et achète les ingrédients manquants.",
+   "mission_madame": "Libère la table du salon et prévois une playlist pour la soirée.",
+   "revelation": "Un dîner nouveau, une table dégagée et de la musique : le restaurant maison est ouvert.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "musique",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-003",
+   "niveau": 1,
+   "theme": "pique-nique intérieur",
+   "mission_monsieur": "Trouve un grand plaid et étale-le au sol du salon vers 20 h.",
+   "mission_madame": "Prépare trois petites choses à grignoter, faciles à manger avec les doigts.",
+   "revelation": "Pique-nique sur le plaid, en plein hiver ou sous la pluie : dépaysement garanti.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "cuisine",
+    "surprise",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-004",
+   "niveau": 1,
+   "theme": "petit-déjeuner",
+   "mission_monsieur": "Mets ton réveil vingt minutes plus tôt demain et prépare le café.",
+   "mission_madame": "Ce soir, repère un plateau et deux jolies tasses, et cache-les dans un placard.",
+   "revelation": "Petit-déjeuner servi sur un plateau, avec les belles tasses sorties pour l'occasion.",
+   "moment": "journee",
+   "duree_prevue": "20 min",
+   "tags": [
+    "cuisine",
+    "surprise",
+    "cadeau"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail dans la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une idée en tête pour la journée."
+  },
+  {
+   "id": "dc-005",
+   "niveau": 1,
+   "theme": "dessert maison",
+   "mission_monsieur": "Achète du chocolat et des fruits de saison en faisant tes courses.",
+   "mission_madame": "Cherche une recette de dessert à partager et note-la sur un papier.",
+   "revelation": "Fondue improvisée : le chocolat, les fruits et la recette se sont rencontrés.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "cuisine",
+    "surprise",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-006",
+   "niveau": 1,
+   "theme": "mots cachés",
+   "mission_monsieur": "Glisse un petit mot doux dans la poche d'un manteau de ton partenaire.",
+   "mission_madame": "Écris trois phrases gentilles sur des papiers pliés et garde-les sur toi.",
+   "revelation": "Les mots doux se sont croisés : un dans la poche, trois en réserve pour la suite.",
+   "moment": "journee",
+   "duree_prevue": "10 min",
+   "tags": [
+    "mots-doux",
+    "ecriture",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une idée en tête pour la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu un petit quelque chose, restez curieux."
+  },
+  {
+   "id": "dc-007",
+   "niveau": 1,
+   "theme": "chasse aux mots",
+   "mission_monsieur": "Cache cinq petits papiers colorés dans l'appartement avant ce soir.",
+   "mission_madame": "Prépare un petit lot de crayons ou stylos et un joli récipient vide.",
+   "revelation": "Une chasse aux mots doux : cinq papiers cachés à retrouver et à déposer dans le pot.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "mots-doux",
+    "ecriture",
+    "defi"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-008",
+   "niveau": 1,
+   "theme": "playlist commune",
+   "mission_monsieur": "Fais une liste de cinq chansons qui te rappellent un souvenir à deux.",
+   "mission_madame": "Repère comment lancer de la musique sur l'enceinte sans que ça se voie.",
+   "revelation": "Ce soir, la bande-son raconte votre histoire en cinq chansons.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "musique",
+    "souvenirs",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-009",
+   "niveau": 1,
+   "theme": "souvenir de voyage",
+   "mission_monsieur": "Retrouve un objet rapporté d'un de vos voyages et cache-le dans un tiroir.",
+   "mission_madame": "Prépare un plat ou une boisson inspirée d'une destination que tu aimes.",
+   "revelation": "Soirée voyage : l'objet souvenir, le goût du pays et les histoires qui vont avec.",
+   "moment": "soiree",
+   "duree_prevue": "40 min",
+   "tags": [
+    "voyage",
+    "souvenirs",
+    "cuisine"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-010",
+   "niveau": 1,
+   "theme": "carte au trésor",
+   "mission_monsieur": "Dessine une petite carte de l'appartement avec une croix quelque part.",
+   "mission_madame": "Cache un petit objet qui fait plaisir à un endroit surprenant de la maison.",
+   "revelation": "La carte menait à l'objet caché : chasse au trésor à deux, sans perdant.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "defi",
+    "surprise",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-011",
+   "niveau": 1,
+   "theme": "fleurs du soir",
+   "mission_monsieur": "Achète un petit bouquet en rentrant et cache-le jusqu'à 19 h.",
+   "mission_madame": "Mets la table avec la belle vaisselle, sans donner d'explication.",
+   "revelation": "Une table de fête et un bouquet : un mardi ordinaire est devenu spécial.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "surprise",
+    "cadeau",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-012",
+   "niveau": 1,
+   "theme": "cuisine à quatre mains",
+   "mission_monsieur": "Choisis un plat et prépare les légumes à l'avance, à 18 h.",
+   "mission_madame": "Va chercher le reste des ingrédients et prépare un tablier pour chacun.",
+   "revelation": "On cuisine ensemble : légumes coupés, ingrédients prêts, tabliers enfilés.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "soiree",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-013",
+   "niveau": 1,
+   "theme": "menu du soir",
+   "mission_monsieur": "Rédige un menu de trois plats à la main, sans le montrer.",
+   "mission_madame": "Prépare l'entrée de ce menu, quelle qu'elle soit, à partir de ce que tu as chez vous.",
+   "revelation": "Menu écrit à la main, entrée servie : vous jouez au restaurant à la maison.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "ecriture",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-014",
+   "niveau": 1,
+   "theme": "chocolat chaud",
+   "mission_monsieur": "Achète du bon chocolat à faire fondre ou du lait végétal si besoin.",
+   "mission_madame": "Prépare deux grands mugs et ta couverture préférée près du canapé.",
+   "revelation": "Chocolat chaud sous la couverture : le cocon parfait pour une fin de journée.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "boisson",
+    "soiree",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-015",
+   "niveau": 1,
+   "theme": "devinettes",
+   "mission_monsieur": "Prépare cinq questions sur vos souvenirs communs, avec les réponses.",
+   "mission_madame": "Trouve un petit lot de bonbons ou de gourmandises à distribuer comme gages.",
+   "revelation": "Quiz de couple : cinq questions, des gourmandises à gagner, des souvenirs à ressortir.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "souvenirs",
+    "defi",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-016",
+   "niveau": 1,
+   "theme": "balade surprise",
+   "mission_monsieur": "Choisis un endroit à vingt minutes à pied et repère l'itinéraire.",
+   "mission_madame": "Prépare un thermos de boisson chaude et deux gobelets pour sortir.",
+   "revelation": "Une balade à deux avec boisson chaude, vers un endroit choisi rien que pour vous.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "exterieur",
+    "boisson",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-017",
+   "niveau": 1,
+   "theme": "coucher de soleil",
+   "mission_monsieur": "Regarde l'heure du coucher de soleil et note un endroit avec une belle vue.",
+   "mission_madame": "Prends une couverture légère et mets-la près de la porte d'entrée.",
+   "revelation": "Un coucher de soleil sur un bon point de vue, enveloppés dans la même couverture.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "exterieur",
+    "regard",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-018",
+   "niveau": 1,
+   "theme": "lettre d'avant",
+   "mission_monsieur": "Relis un vieux message ou une vieille carte de ton partenaire.",
+   "mission_madame": "Choisis une photo imprimée ou un souvenir papier de vous, sans la montrer.",
+   "revelation": "Un souvenir sorti du tiroir : vieux mot relu, photo retrouvée, et le sourire qui va avec.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "tags": [
+    "souvenirs",
+    "mots-doux",
+    "cadeau"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-019",
+   "niveau": 1,
+   "theme": "film maison",
+   "mission_monsieur": "Choisis un film que vous aimez tous les deux et prépare le lecteur.",
+   "mission_madame": "Prépare des grignotages de cinéma, comme du pop-corn, dans de grands bols.",
+   "revelation": "Séance cinéma à la maison : le film choisi, le pop-corn prêt.",
+   "moment": "soiree",
+   "duree_prevue": "2 h",
+   "tags": [
+    "soiree",
+    "cuisine",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-020",
+   "niveau": 1,
+   "theme": "jeu de société",
+   "mission_monsieur": "Sors un jeu de cartes ou de société et cache-le derrière le canapé.",
+   "mission_madame": "Choisis un petit gage gentil que le perdant devra accomplir.",
+   "revelation": "Partie de jeu avec un gage tendre pour le perdant : l'enjeu est lancé.",
+   "moment": "soiree",
+   "duree_prevue": "40 min",
+   "tags": [
+    "defi",
+    "humour",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-021",
+   "niveau": 1,
+   "theme": "repas du monde",
+   "mission_monsieur": "Choisis un pays, note trois plats typiques et fais une liste de courses.",
+   "mission_madame": "Trouve de la musique ou une déco légère qui évoque un lieu lointain.",
+   "revelation": "Voyage à la maison : un pays à table, de la musique de là-bas, les valises sont inutiles.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "tags": [
+    "voyage",
+    "cuisine",
+    "musique"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-022",
+   "niveau": 1,
+   "theme": "lecture à voix haute",
+   "mission_monsieur": "Choisis un passage d'un livre qui te touche et marque la page.",
+   "mission_madame": "Prépare un coin confortable avec coussins et lumière douce.",
+   "revelation": "Lecture à voix haute dans un coin douillet : un passage choisi pour vous.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "ecriture",
+    "mots-doux",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-023",
+   "niveau": 1,
+   "theme": "lettres du matin",
+   "mission_monsieur": "Demain matin, glisse un mot doux sous la tasse de ton partenaire.",
+   "mission_madame": "Ce soir, achète un petit gâteau ou une viennoiserie pour demain.",
+   "revelation": "Demain matin : un mot doux sous la tasse et une petite gourmandise à côté.",
+   "moment": "journee",
+   "duree_prevue": "10 min",
+   "tags": [
+    "mots-doux",
+    "cuisine",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu un petit quelque chose, restez curieux.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare une petite attention pour aujourd'hui."
+  },
+  {
+   "id": "dc-024",
+   "niveau": 1,
+   "theme": "goûter",
+   "mission_monsieur": "Prépare un goûter simple vers 16 h : gâteau, fruits, thé.",
+   "mission_madame": "Libère une heure dans ton agenda en fin d'après-midi, sans expliquer.",
+   "revelation": "Un goûter à deux au milieu de la journée : on se retrouve pour de bon.",
+   "moment": "journee",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "boisson",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail dans la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une idée en tête pour la journée."
+  },
+  {
+   "id": "dc-025",
+   "niveau": 1,
+   "theme": "déjeuner minute",
+   "mission_monsieur": "Réserve une demi-heure pour déjeuner ensemble et prépare un sandwich soigné.",
+   "mission_madame": "Prépare une petite boisson fraîche et rejoins l'endroit à midi.",
+   "revelation": "Pause de midi à deux : sandwich soigné, boisson fraîche, un moment volé à la journée.",
+   "moment": "journee",
+   "duree_prevue": "30 min",
+   "tags": [
+    "cuisine",
+    "boisson",
+    "exterieur"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare une petite attention pour aujourd'hui.",
+   "indice_neutre_madame": "Ton/ta partenaire pense à toi pendant la journée."
+  },
+  {
+   "id": "dc-026",
+   "niveau": 1,
+   "theme": "puzzle",
+   "mission_monsieur": "Achète ou sors un puzzle de 500 pièces et cache la boîte.",
+   "mission_madame": "Dégage un coin de table et prépare une lampe agréable.",
+   "revelation": "Un puzzle à deux sur une table dégagée : l'image se construit pièce par pièce.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "defi",
+    "soiree",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-027",
+   "niveau": 1,
+   "theme": "dîner aux chandelles",
+   "mission_monsieur": "Prépare un plat simple que tu sais réussir.",
+   "mission_madame": "Choisis deux chandeliers ou des photophores et installe-les avant 19 h.",
+   "revelation": "Dîner aux chandelles : plat maison, lumière douce, rien de plus simple et de plus joli.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "soiree",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-028",
+   "niveau": 1,
+   "theme": "cocktail sans alcool",
+   "mission_monsieur": "Fais une liste d'ingrédients pour une boisson pétillante sans alcool.",
+   "mission_madame": "Prépare des verres givrés au congélateur une heure avant.",
+   "revelation": "Dégustation de boissons pétillantes, verres givrés : un bar rien qu'à vous.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "boisson",
+    "surprise",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-029",
+   "niveau": 1,
+   "theme": "cadeau de rien",
+   "mission_monsieur": "Trouve un petit objet qui rappelle une anecdote vécue à deux.",
+   "mission_madame": "Prépare un papier cadeau ou un sac discret sans révéler à qui il est destiné.",
+   "revelation": "Un petit cadeau plein de souvenirs, joliment emballé, sans raison particulière.",
+   "moment": "journee",
+   "duree_prevue": "20 min",
+   "tags": [
+    "cadeau",
+    "souvenirs",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail dans la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une idée en tête pour la journée."
+  },
+  {
+   "id": "dc-030",
+   "niveau": 1,
+   "theme": "rangement tendre",
+   "mission_monsieur": "Range discrètement une pièce que ton partenaire trouve toujours en désordre.",
+   "mission_madame": "Prépare une boisson chaude ou fraîche à déposer sans un mot ce soir.",
+   "revelation": "Une pièce rangée et une boisson servie : une attention qui se glisse dans le quotidien.",
+   "moment": "journee",
+   "duree_prevue": "30 min",
+   "tags": [
+    "surprise",
+    "cadeau",
+    "boisson"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare une petite attention pour aujourd'hui.",
+   "indice_neutre_madame": "Ton/ta partenaire pense à toi pendant la journée."
+  },
+  {
+   "id": "dc-031",
+   "niveau": 1,
+   "theme": "danse du salon",
+   "mission_monsieur": "Choisis un vieux morceau qui vous fait danser et note son titre.",
+   "mission_madame": "Pousse la table basse pour dégager un espace de danse dans le salon.",
+   "revelation": "Bal dans le salon : espace dégagé, morceau d'autrefois, deux pas de danse.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "tags": [
+    "danse",
+    "musique",
+    "souvenirs"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-032",
+   "niveau": 1,
+   "theme": "brunch maison",
+   "mission_monsieur": "Prépare un jus frais et des fruits coupés pour dimanche matin.",
+   "mission_madame": "Prépare une pâte à crêpes, ou ce qu'il faut pour des pancakes, la veille.",
+   "revelation": "Brunch du dimanche : jus frais, fruits, crêpes ou pancakes à la maison.",
+   "moment": "week-end",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "boisson",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour le week-end.",
+   "indice_neutre_madame": "Ton/ta partenaire réserve un moment pour ce week-end."
+  },
+  {
+   "id": "dc-033",
+   "niveau": 1,
+   "theme": "sortie inattendue",
+   "mission_monsieur": "Repère une activité gratuite ou peu chère dans ta ville ce week-end.",
+   "mission_madame": "Prépare un petit sac avec de quoi grignoter et une bouteille d'eau.",
+   "revelation": "Une sortie improvisée, petit sac prêt : le week-end commence par une escapade.",
+   "moment": "week-end",
+   "duree_prevue": "2 h",
+   "tags": [
+    "exterieur",
+    "surprise",
+    "voyage"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une idée pour votre week-end.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour le week-end."
+  },
+  {
+   "id": "dc-034",
+   "niveau": 1,
+   "theme": "jardin ou balcon",
+   "mission_monsieur": "Allume des lumières ou des bougies de jardin sur le balcon à la nuit tombée.",
+   "mission_madame": "Prépare des plaids et une boisson chaude à emporter dehors.",
+   "revelation": "Soirée sur le balcon ou la terrasse, plaid sur les épaules et lumières allumées.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "exterieur",
+    "soiree",
+    "boisson"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-035",
+   "niveau": 1,
+   "theme": "atelier cuisine",
+   "mission_monsieur": "Choisis une pâte à pizza ou une pâte à tarte et prépare-la à 17 h.",
+   "mission_madame": "Prépare des garnitures variées dans de petits bols.",
+   "revelation": "Atelier pizza ou tarte : pâte étalée, garnitures en petits bols, chacun compose.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "humour",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-036",
+   "niveau": 1,
+   "theme": "défi gourmand",
+   "mission_monsieur": "Achète trois fromages, fruits ou chocolats différents sans les montrer.",
+   "mission_madame": "Prépare un foulard doux et un bloc-notes pour noter les impressions.",
+   "revelation": "Dégustation à l'aveugle : trois produits, un foulard, un carnet de notes.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "sensoriel",
+    "defi",
+    "cuisine"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-037",
+   "niveau": 1,
+   "theme": "serviette pliée",
+   "mission_monsieur": "Cherche comment plier des serviettes en forme d'éventail ou de cœur.",
+   "mission_madame": "Sors la plus belle nappe et vérifie qu'elle est propre.",
+   "revelation": "Table dressée comme au restaurant : nappe sortie, serviettes pliées avec soin.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "surprise",
+    "soiree",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-038",
+   "niveau": 1,
+   "theme": "soupe réconfort",
+   "mission_monsieur": "Prépare une soupe maison avec les légumes que tu as.",
+   "mission_madame": "Mets le pain à réchauffer et sors deux bols profonds quand tu rentres.",
+   "revelation": "Soupe fumante et pain chaud : un dîner réconfortant sans fioritures.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "cuisine",
+    "soiree",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-039",
+   "niveau": 1,
+   "theme": "album d'avant",
+   "mission_monsieur": "Choisis une période de votre histoire et retrouve trois souvenirs.",
+   "mission_madame": "Prépare une boisson et un coin pour feuilleter des albums ou anciennes affiches.",
+   "revelation": "Retour dans le temps : trois souvenirs retrouvés, une boisson, de longs rires.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "souvenirs",
+    "soiree",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-040",
+   "niveau": 1,
+   "theme": "devoirs doux",
+   "mission_monsieur": "Note trois choses que tu aimes chez ton partenaire sur un papier.",
+   "mission_madame": "Prépare une petite enveloppe et un stylo posés près de la porte.",
+   "revelation": "Trois choses aimées, mises sous enveloppe et offertes : une lettre sans occasion.",
+   "moment": "journee",
+   "duree_prevue": "15 min",
+   "tags": [
+    "mots-doux",
+    "ecriture",
+    "cadeau"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare une petite attention pour aujourd'hui.",
+   "indice_neutre_madame": "Ton/ta partenaire pense à toi pendant la journée."
+  },
+  {
+   "id": "dc-041",
+   "niveau": 1,
+   "theme": "course complice",
+   "mission_monsieur": "Fais-toi remettre la liste de courses et prends en plus un ingrédient inattendu.",
+   "mission_madame": "Ajoute discrètement un produit surprise à la liste de courses.",
+   "revelation": "Deux produits inattendus dans le même panier : le plat du soir sera une surprise.",
+   "moment": "journee",
+   "duree_prevue": "30 min",
+   "tags": [
+    "cuisine",
+    "surprise",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une idée en tête pour la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu un petit quelque chose, restez curieux."
+  },
+  {
+   "id": "dc-042",
+   "niveau": 1,
+   "theme": "tisane du soir",
+   "mission_monsieur": "Prépare un assortiment de tisanes ou de thés et mets-le dans un joli panier.",
+   "mission_madame": "Prépare une bouillotte ou une couverture pour le canapé à 21 h.",
+   "revelation": "Tisane et bouillotte : une pause apaisante pour finir la journée tendrement.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "boisson",
+    "soiree",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-043",
+   "niveau": 1,
+   "theme": "crêpes",
+   "mission_monsieur": "Prépare la pâte à crêpes et laisse-la reposer.",
+   "mission_madame": "Achète de quoi garnir les crêpes : chocolat, confiture, citron.",
+   "revelation": "Crêpes à la maison : pâte et garnitures se retrouvent à la poêle.",
+   "moment": "soiree",
+   "duree_prevue": "40 min",
+   "tags": [
+    "cuisine",
+    "humour",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-044",
+   "niveau": 1,
+   "theme": "randonnée douce",
+   "mission_monsieur": "Choisis un sentier facile de moins de deux heures et note le trajet.",
+   "mission_madame": "Prépare deux gourdes et un petit en-cas pour la route.",
+   "revelation": "Balade au bon air : sentier choisi, gourdes pleines, en-cas dans le sac.",
+   "moment": "week-end",
+   "duree_prevue": "2 h",
+   "tags": [
+    "exterieur",
+    "voyage",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour le week-end.",
+   "indice_neutre_madame": "Ton/ta partenaire réserve un moment pour ce week-end."
+  },
+  {
+   "id": "dc-045",
+   "niveau": 1,
+   "theme": "dîner à l'envers",
+   "mission_monsieur": "Prépare le dessert avant tout le reste.",
+   "mission_madame": "Prépare les cartons de menu avec des noms rigolos pour chaque plat.",
+   "revelation": "Dîner à l'envers : dessert d'abord, noms de plats inventés, éclats de rire.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "humour",
+    "defi"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-046",
+   "niveau": 1,
+   "theme": "karaoké maison",
+   "mission_monsieur": "Retrouve trois chansons que vous chantiez ensemble et trouve les paroles.",
+   "mission_madame": "Prépare un faux micro, une brosse à cheveux ou une cuillère en bois suffit.",
+   "revelation": "Karaoké de salon : paroles, micros en bois, voix fausses et fous rires garantis.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "musique",
+    "humour",
+    "defi"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-047",
+   "niveau": 1,
+   "theme": "café du matin",
+   "mission_monsieur": "Prépare un café ou thé que ton partenaire préfère, dans sa tasse favorite, demain.",
+   "mission_madame": "Demain, mets un petit mot sur la porte du frigo, à hauteur de regard.",
+   "revelation": "Demain matin : boisson préférée dans la tasse préférée, avec un mot sur le frigo.",
+   "moment": "journee",
+   "duree_prevue": "10 min",
+   "tags": [
+    "boisson",
+    "mots-doux",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire pense à toi pendant la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail dans la journée."
+  },
+  {
+   "id": "dc-048",
+   "niveau": 1,
+   "theme": "cinéma maison",
+   "mission_monsieur": "Prépare un ticket à imprimer ou dessiner avec un nom de film.",
+   "mission_madame": "Aménage un coin canapé avec coussins pour deux.",
+   "revelation": "Ticket en main, coussins en place : le cinéma du salon ouvre ses portes.",
+   "moment": "soiree",
+   "duree_prevue": "2 h",
+   "tags": [
+    "soiree",
+    "humour",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-049",
+   "niveau": 1,
+   "theme": "cadeau à deviner",
+   "mission_monsieur": "Cache dans un sac trois objets qui racontent une histoire entre vous.",
+   "mission_madame": "Prépare une feuille pour noter les réponses et un petit prix pour le gagnant.",
+   "revelation": "Jeu de devinettes : trois objets cachés, une feuille de score, un lot pour le gagnant.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "defi",
+    "souvenirs",
+    "cadeau"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-050",
+   "niveau": 1,
+   "theme": "pâtisserie",
+   "mission_monsieur": "Choisis une recette de gâteau simple et sors le beurre à température ambiante.",
+   "mission_madame": "Prépare un moule et des ustensiles propres sur le plan de travail.",
+   "revelation": "Gâteau fait à la maison : beurre prêt, moule prêt, il suffit de mélanger.",
+   "moment": "journee",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "surprise",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare une petite attention pour aujourd'hui.",
+   "indice_neutre_madame": "Ton/ta partenaire pense à toi pendant la journée."
+  },
+  {
+   "id": "dc-051",
+   "niveau": 1,
+   "theme": "jeu de piste",
+   "mission_monsieur": "Écris trois indices rimés qui mènent à un endroit de la maison.",
+   "mission_madame": "Cache un petit cadeau de quelques euros à l'endroit de ton choix.",
+   "revelation": "Jeu de piste en rimes : trois indices, un lieu, un cadeau au bout.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "defi",
+    "cadeau",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-052",
+   "niveau": 1,
+   "theme": "épicerie fine",
+   "mission_monsieur": "Fais un détour par une épicerie et choisis un produit que vous ne connaissez pas.",
+   "mission_madame": "Ouvre le placard et fais de la place pour deux assiettes de dégustation.",
+   "revelation": "Dégustation d'un produit inconnu : curiosité en bouche, partage au programme.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "cuisine",
+    "sensoriel",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-053",
+   "niveau": 1,
+   "theme": "thé de l'après-midi",
+   "mission_monsieur": "Prépare un plateau de gâteaux secs ou de petits sablés.",
+   "mission_madame": "Cherche une théière ou deux tasses assorties à sortir cet après-midi.",
+   "revelation": "Heure du thé : sablés et théière, ralentir ensemble au milieu de la semaine.",
+   "moment": "journee",
+   "duree_prevue": "45 min",
+   "tags": [
+    "boisson",
+    "cuisine",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu un petit quelque chose, restez curieux.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare une petite attention pour aujourd'hui."
+  },
+  {
+   "id": "dc-054",
+   "niveau": 1,
+   "theme": "lettre au futur",
+   "mission_monsieur": "Écris un petit message à ouvrir dans un an et glisse-le dans une enveloppe.",
+   "mission_madame": "Choisis une boîte ou un coffret où ranger des souvenirs.",
+   "revelation": "Capsule temporelle : un message d'aujourd'hui et un coffret pour le garder un an.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "ecriture",
+    "souvenirs",
+    "mots-doux"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-055",
+   "niveau": 1,
+   "theme": "barbecue d'hiver",
+   "mission_monsieur": "Prépare les brochettes ou grillades à cuire en cuisine.",
+   "mission_madame": "Ajoute une salade fraîche ou un accompagnement coloré.",
+   "revelation": "Grillades et accompagnement : un repas d'été à la maison, même en hiver.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "soiree",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-056",
+   "niveau": 1,
+   "theme": "tablée de fête",
+   "mission_monsieur": "Prépare une banderole ou un petit panneau « Bienvenue ».",
+   "mission_madame": "Va chercher des ballons ou des confettis.",
+   "revelation": "Fête à deux : banderole, ballons et confettis, sans anniversaire ni prétexte.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "surprise",
+    "humour",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-057",
+   "niveau": 1,
+   "theme": "café en terrasse",
+   "mission_monsieur": "Repère un café près de chez vous et propose un créneau de 30 minutes.",
+   "mission_madame": "Garde une petite somme de côté pour offrir ce soir quelque chose à boire dehors.",
+   "revelation": "Un café ou un chocolat en terrasse, rien que tous les deux, juste pour le plaisir.",
+   "moment": "journee",
+   "duree_prevue": "45 min",
+   "tags": [
+    "exterieur",
+    "boisson",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire pense à toi pendant la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail dans la journée."
+  },
+  {
+   "id": "dc-058",
+   "niveau": 1,
+   "theme": "dîner à l'aveugle",
+   "mission_monsieur": "Choisis trois bouchées salées ou sucrées et prépare-les sans que ça se voie.",
+   "mission_madame": "Trouve un foulard doux ou un masque de nuit pour le jeu de ce soir.",
+   "revelation": "Dîner à l'aveugle : bouchées à deviner, foulard sur les yeux, éclats de rire.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "sensoriel",
+    "cuisine",
+    "defi"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-059",
+   "niveau": 1,
+   "theme": "playlist de route",
+   "mission_monsieur": "Note trois chansons à écouter pour un voyage imaginaire.",
+   "mission_madame": "Prépare une carte du monde, un atlas ou un écran avec des paysages.",
+   "revelation": "Un voyage imaginaire : musique de route, carte ouverte, destination à inventer.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "voyage",
+    "musique",
+    "souvenirs"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-060",
+   "niveau": 1,
+   "theme": "bol de câlins",
+   "mission_monsieur": "Prépare un bon pour un câlin de dix minutes et cache-le dans un sac.",
+   "mission_madame": "Prépare un bon pour une tâche ménagère offerte et glisse-le dans un livre.",
+   "revelation": "Deux bons à échanger : un câlin de dix minutes et une corvée offerte.",
+   "moment": "journee",
+   "duree_prevue": "10 min",
+   "tags": [
+    "cadeau",
+    "humour",
+    "mots-doux"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare une petite attention pour aujourd'hui.",
+   "indice_neutre_madame": "Ton/ta partenaire pense à toi pendant la journée."
+  },
+  {
+   "id": "dc-061",
+   "niveau": 1,
+   "theme": "surprise express",
+   "mission_monsieur": "Achète un petit gâteau ou une gourmandise sur le chemin du retour.",
+   "mission_madame": "Sors une bonne tasse et prépare un thé ou café pour 18 h.",
+   "revelation": "Une pause gourmande à deux, improvisée : gâteau et boisson chaude.",
+   "moment": "journee",
+   "duree_prevue": "20 min",
+   "tags": [
+    "cuisine",
+    "boisson",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une idée en tête pour la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu un petit quelque chose, restez curieux."
+  },
+  {
+   "id": "dc-062",
+   "niveau": 1,
+   "theme": "repas rétro",
+   "mission_monsieur": "Retrouve la recette d'un plat que tu mangeais enfant et fais les courses.",
+   "mission_madame": "Cherche un disque, un film ou une chanson de ton adolescence.",
+   "revelation": "Dîner rétro : la cuisine d'enfance et la musique d'autrefois s'invitent à table.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "tags": [
+    "souvenirs",
+    "cuisine",
+    "musique"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-063",
+   "niveau": 1,
+   "theme": "tournoi de salon",
+   "mission_monsieur": "Invente trois mini-épreuves amusantes avec ce que vous avez chez vous.",
+   "mission_madame": "Prépare une médaille en carton ou une coupe en papier pour le gagnant.",
+   "revelation": "Mini-tournoi à la maison : trois épreuves, une médaille, de bonnes disputes amicales.",
+   "moment": "soiree",
+   "duree_prevue": "40 min",
+   "tags": [
+    "defi",
+    "humour",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-064",
+   "niveau": 1,
+   "theme": "nettoyage de printemps",
+   "mission_monsieur": "Ouvre les fenêtres et aère la pièce principale avec de la musique.",
+   "mission_madame": "Prépare discrètement un sachet de lavande ou un parfum d'intérieur.",
+   "revelation": "Une pièce toute fraîche, lavande et musique : un nouveau souffle dans la maison.",
+   "moment": "journee",
+   "duree_prevue": "30 min",
+   "tags": [
+    "sensoriel",
+    "musique",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail dans la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une idée en tête pour la journée."
+  },
+  {
+   "id": "dc-065",
+   "niveau": 1,
+   "theme": "petit cadeau caché",
+   "mission_monsieur": "Cache un petit objet utile dans le sac ou la veste de ton partenaire.",
+   "mission_madame": "Prépare un mot court à glisser dans un livre ou un carnet ce soir.",
+   "revelation": "Un objet glissé dans le sac, un mot dans le livre : deux attentions toutes simples.",
+   "moment": "journee",
+   "duree_prevue": "10 min",
+   "tags": [
+    "cadeau",
+    "mots-doux",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare une petite attention pour aujourd'hui.",
+   "indice_neutre_madame": "Ton/ta partenaire pense à toi pendant la journée."
+  },
+  {
+   "id": "dc-066",
+   "niveau": 1,
+   "theme": "plateau télé",
+   "mission_monsieur": "Prépare deux plateaux avec un en-cas chacun, devant l'écran.",
+   "mission_madame": "Choisis la série ou le film de ce soir et prépare une couverture.",
+   "revelation": "Soirée plateau-télé : en-cas, couverture, épisode choisi à deux.",
+   "moment": "soiree",
+   "duree_prevue": "2 h",
+   "tags": [
+    "soiree",
+    "cuisine",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-067",
+   "niveau": 1,
+   "theme": "jus pressé",
+   "mission_monsieur": "Achète des oranges ou des fruits à presser pour demain matin.",
+   "mission_madame": "Sors le presse-agrume et deux grands verres ce soir.",
+   "revelation": "Jus frais demain matin : fruits pressés, grands verres, début de journée ensoleillé.",
+   "moment": "journee",
+   "duree_prevue": "15 min",
+   "tags": [
+    "boisson",
+    "cuisine",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire pense à toi pendant la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail dans la journée."
+  },
+  {
+   "id": "dc-068",
+   "niveau": 1,
+   "theme": "bouquet de mots",
+   "mission_monsieur": "Écris sur six feuilles de papier un compliment sincère, un par feuille.",
+   "mission_madame": "Récupère une branche ou un vase vide et prépare-le dans l'entrée.",
+   "revelation": "Un bouquet de compliments : six mots posés comme des fleurs dans un vase.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "mots-doux",
+    "ecriture",
+    "cadeau"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-069",
+   "niveau": 1,
+   "theme": "dîner en pyjama",
+   "mission_monsieur": "Commande ou prépare un plat doudou, comme des pâtes ou une pizza.",
+   "mission_madame": "Prépare une tenue confortable et chaude pour chacun, sortie du placard.",
+   "revelation": "Dîner en pyjama : plat doudou, tenues douillettes, soirée sans contrainte.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "soiree",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-070",
+   "niveau": 1,
+   "theme": "jeu de questions",
+   "mission_monsieur": "Prépare dix questions amusantes et originales à poser à ton partenaire.",
+   "mission_madame": "Prépare un sablier ou un minuteur pour limiter chaque réponse.",
+   "revelation": "Dix questions, un sablier : on apprend encore de nouvelles choses l'un de l'autre.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "defi",
+    "souvenirs",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-071",
+   "niveau": 1,
+   "theme": "atelier créatif",
+   "mission_monsieur": "Rassemble du papier, des feutres ou de la peinture sur la table.",
+   "mission_madame": "Choisis un thème de dessin simple et note-le sur une carte.",
+   "revelation": "Atelier dessin à deux : même thème, deux styles, comparaison et fous rires.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "defi",
+    "humour",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-072",
+   "niveau": 1,
+   "theme": "repas de fête",
+   "mission_monsieur": "Prépare un plat que tu réserves d'habitude aux grandes occasions.",
+   "mission_madame": "Mets une tenue plus élégante que d'habitude ce soir, sans explication.",
+   "revelation": "Un repas de fête un jour ordinaire : plat spécial, tenue soignée, regards complices.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "tags": [
+    "cuisine",
+    "tenue",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-073",
+   "niveau": 1,
+   "theme": "réveil en musique",
+   "mission_monsieur": "Demain, programme un morceau doux comme alarme.",
+   "mission_madame": "Choisis ce soir une chanson qui te fait penser à ton partenaire et garde le titre.",
+   "revelation": "Réveil en musique : un morceau en alarme et une chanson qui a un sens.",
+   "moment": "journee",
+   "duree_prevue": "10 min",
+   "tags": [
+    "musique",
+    "mots-doux",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu un petit quelque chose, restez curieux.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare une petite attention pour aujourd'hui."
+  },
+  {
+   "id": "dc-074",
+   "niveau": 1,
+   "theme": "pâtes maison",
+   "mission_monsieur": "Prépare de la pâte à tagliatelles ou achète des pâtes fraîches.",
+   "mission_madame": "Prépare une sauce en choisissant un ingrédient que ton partenaire aime.",
+   "revelation": "Pâtes fraîches, sauce préférée : le plat qui fait plaisir sans effort.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "cuisine",
+    "soiree",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-075",
+   "niveau": 1,
+   "theme": "cabane intérieure",
+   "mission_monsieur": "Rassemble draps, couettes et coussins dans le salon.",
+   "mission_madame": "Prépare une guirlande lumineuse ou une lampe de poche.",
+   "revelation": "Cabane de salon : draps tendus, guirlande allumée, on redevient des enfants.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "humour",
+    "surprise",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-076",
+   "niveau": 1,
+   "theme": "marché du week-end",
+   "mission_monsieur": "Repère les marchés ouverts ce week-end et choisis un stand à visiter.",
+   "mission_madame": "Prépare un grand sac en tissu et un peu de monnaie.",
+   "revelation": "Une matinée au marché : sac en tissu, stand repéré, produits à choisir ensemble.",
+   "moment": "week-end",
+   "duree_prevue": "1 h 30",
+   "tags": [
+    "exterieur",
+    "cuisine",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour le week-end.",
+   "indice_neutre_madame": "Ton/ta partenaire réserve un moment pour ce week-end."
+  },
+  {
+   "id": "dc-077",
+   "niveau": 1,
+   "theme": "dîner thématique",
+   "mission_monsieur": "Choisis un thème (Italie, Japon, Mexique) et prépare le plat principal.",
+   "mission_madame": "Prépare un accessoire ou une décoration en rapport avec le pays que tu devines.",
+   "revelation": "Dîner à thème : un pays à table, un accessoire, et l'appétit du voyage.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "tags": [
+    "voyage",
+    "cuisine",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-078",
+   "niveau": 1,
+   "theme": "lumières tamisées",
+   "mission_monsieur": "Remplace une ampoule vive par une lumière plus douce dans la pièce principale.",
+   "mission_madame": "Rapporte une guirlande ou des bougies LED pour l'ambiance.",
+   "revelation": "Lumière douce, guirlande allumée : la maison a changé d'ambiance en un instant.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "tags": [
+    "soiree",
+    "surprise",
+    "sensoriel"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-079",
+   "niveau": 1,
+   "theme": "carte postale",
+   "mission_monsieur": "Écris une carte postale à ton partenaire comme si tu étais en vacances.",
+   "mission_madame": "Prépare un timbre, ou un faux timbre dessiné, pour la carte.",
+   "revelation": "Une carte postale de la maison : timbre dessiné, mots de vacances et clin d'œil.",
+   "moment": "journee",
+   "duree_prevue": "10 min",
+   "tags": [
+    "ecriture",
+    "humour",
+    "mots-doux"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail dans la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une idée en tête pour la journée."
+  },
+  {
+   "id": "dc-080",
+   "niveau": 1,
+   "theme": "sieste complice",
+   "mission_monsieur": "Mets un plaid et un coussin sur le canapé pour la sieste.",
+   "mission_madame": "Prépare une boisson fraîche et un livre à mettre à portée de main.",
+   "revelation": "Sieste du week-end : plaid, coussin, boisson et livre, on ralentit ensemble.",
+   "moment": "week-end",
+   "duree_prevue": "1 h",
+   "tags": [
+    "lit",
+    "boisson",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour le week-end.",
+   "indice_neutre_madame": "Ton/ta partenaire réserve un moment pour ce week-end."
+  },
+  {
+   "id": "dc-081",
+   "niveau": 1,
+   "theme": "goûter d'enfance",
+   "mission_monsieur": "Rapporte un bonbon ou biscuit que vous mangiez enfants.",
+   "mission_madame": "Note sur un papier ton meilleur souvenir d'enfance lié à un goûter.",
+   "revelation": "Goûter d'enfance : le bonbon retrouvé, l'anecdote racontée, les yeux brillants.",
+   "moment": "journee",
+   "duree_prevue": "20 min",
+   "tags": [
+    "souvenirs",
+    "cuisine",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une idée en tête pour la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu un petit quelque chose, restez curieux."
+  },
+  {
+   "id": "dc-082",
+   "niveau": 1,
+   "theme": "remerciement",
+   "mission_monsieur": "Écris trois remerciements sincères pour ce que ton partenaire a fait cette semaine.",
+   "mission_madame": "Prépare un petit coin pour une boisson chaude et un moment de calme.",
+   "revelation": "Trois mercis dits à voix haute, une boisson chaude partagée : la semaine se termine bien.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "mots-doux",
+    "ecriture",
+    "boisson"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-083",
+   "niveau": 1,
+   "theme": "sortie d'explorateurs",
+   "mission_monsieur": "Choisis un lieu inhabituel de ta ville et repère l'heure idéale.",
+   "mission_madame": "Prépare un petit carnet pour noter vos impressions à tous les deux.",
+   "revelation": "Une sortie d'explorateurs : un lieu insolite, un carnet de notes, aucune photo, rien que vous.",
+   "moment": "week-end",
+   "duree_prevue": "2 h",
+   "tags": [
+    "exterieur",
+    "ecriture",
+    "voyage"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour le week-end.",
+   "indice_neutre_madame": "Ton/ta partenaire a une idée pour votre week-end."
+  },
+  {
+   "id": "dc-084",
+   "niveau": 1,
+   "theme": "soirée jeu vidéo",
+   "mission_monsieur": "Prépare le jeu ou la console et mets-les en route ce soir.",
+   "mission_madame": "Prépare des en-cas et deux boissons fraîches pour la partie.",
+   "revelation": "Soirée jeu vidéo à deux : manettes prêtes, grignotages servis, la compétition est ouverte.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "tags": [
+    "defi",
+    "humour",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-085",
+   "niveau": 1,
+   "theme": "bol d'air",
+   "mission_monsieur": "Choisis un parc ou une forêt proche et note l'heure idéale pour y aller.",
+   "mission_madame": "Prépare des chaussures de marche et une petite couverture.",
+   "revelation": "Balade au parc : chaussures aux pieds, couverture sous le bras, le grand air est pour vous.",
+   "moment": "week-end",
+   "duree_prevue": "1 h 30",
+   "tags": [
+    "exterieur",
+    "voyage",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une idée pour votre week-end.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour le week-end."
+  },
+  {
+   "id": "dc-086",
+   "niveau": 1,
+   "theme": "coin lecture",
+   "mission_monsieur": "Choisis deux livres que vous pourriez lire côte à côte.",
+   "mission_madame": "Aménage un coin canapé avec lampe, plaid et boisson chaude.",
+   "revelation": "Lecture côte à côte : deux livres, un plaid, un moment calme à deux.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "soiree",
+    "ecriture",
+    "boisson"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-087",
+   "niveau": 1,
+   "theme": "panier du soir",
+   "mission_monsieur": "Prépare un panier avec fromage, pain et fruits.",
+   "mission_madame": "Sors une nappe à carreaux ou un grand tissu.",
+   "revelation": "Pique-nique du soir à la maison : panier garni, nappe étalée, repas décontracté.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "cuisine",
+    "soiree",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-088",
+   "niveau": 1,
+   "theme": "questions de nuit",
+   "mission_monsieur": "Choisis cinq questions pour parler de rêves et de projets.",
+   "mission_madame": "Prépare de la musique douce et une lumière agréable.",
+   "revelation": "Soirée rêves et projets : cinq questions, de la musique douce, le temps de se parler vraiment.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "souvenirs",
+    "mots-doux",
+    "musique"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-089",
+   "niveau": 1,
+   "theme": "jeu du compliment",
+   "mission_monsieur": "Pense à un compliment original que tu n'as jamais dit à voix haute.",
+   "mission_madame": "Écris deux compliments sur des papiers et garde-les pliés dans ta poche.",
+   "revelation": "Compliments échangés : ceux écrits et ceux dits à voix haute, jamais assez entendus.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "tags": [
+    "mots-doux",
+    "regard",
+    "defi"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-090",
+   "niveau": 1,
+   "theme": "petite surprise de soir",
+   "mission_monsieur": "Repère un petit objet dans la maison qui a une histoire pour vous deux.",
+   "mission_madame": "Prépare un message ou une phrase pour raconter cette histoire.",
+   "revelation": "Un objet, une histoire : raconter ce qui rend leur quotidien unique.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "tags": [
+    "souvenirs",
+    "mots-doux",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-091",
+   "niveau": 1,
+   "theme": "goûter du dimanche",
+   "mission_monsieur": "Prépare un gâteau simple dès le matin et laisse l'odeur faire le reste.",
+   "mission_madame": "Choisis un film ou une série pour l'après-midi.",
+   "revelation": "Dimanche douillet : gâteau tiède, film choisi, après-midi lent.",
+   "moment": "week-end",
+   "duree_prevue": "2 h",
+   "tags": [
+    "cuisine",
+    "soiree",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour le week-end.",
+   "indice_neutre_madame": "Ton/ta partenaire a une idée pour votre week-end."
+  },
+  {
+   "id": "dc-092",
+   "niveau": 1,
+   "theme": "bougies et plaid",
+   "mission_monsieur": "Prépare le canapé avec plaid et coussins dès 20 h.",
+   "mission_madame": "Allume trois bougies sur la table basse avant 21 h.",
+   "revelation": "Canapé douillet, bougies allumées : un nid chaleureux pour finir la journée.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "surprise",
+    "soiree",
+    "sensoriel"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-093",
+   "niveau": 1,
+   "theme": "chasse aux souvenirs",
+   "mission_monsieur": "Dans un livre ou une boîte, retrouve un souvenir de vous (ticket, billet, carte).",
+   "mission_madame": "Prépare une boîte à chaussures décorée pour y ranger de nouveaux souvenirs.",
+   "revelation": "Boîte à souvenirs : un trésor retrouvé, une boîte prête à accueillir les prochains.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "souvenirs",
+    "cadeau",
+    "ecriture"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-094",
+   "niveau": 2,
+   "theme": "bain à deux",
+   "mission_monsieur": "Fais couler un bain chaud à 21 h, sans expliquer pourquoi.",
+   "mission_madame": "Choisis l'huile de massage et la musique, et garde-les cachées.",
+   "revelation": "Bain chaud, huile parfumée et musique douce : la soirée prend un tour sensuel.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "tags": [
+    "bain",
+    "massage",
+    "musique"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-095",
+   "niveau": 2,
+   "theme": "bougies cachées",
+   "mission_monsieur": "Achète des fleurs en rentrant.",
+   "mission_madame": "Trouve des bougies et cache-les dans la chambre.",
+   "revelation": "Des fleurs, des bougies et une chambre à la lumière douce : la suite s'écrit toute seule.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "surprise",
+    "lit",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-096",
+   "niveau": 2,
+   "theme": "chambre en cocon",
+   "mission_monsieur": "Change les draps pour des draps propres ce soir.",
+   "mission_madame": "Prépare une playlist lente de vingt chansons et garde-la secrète.",
+   "revelation": "Draps frais, musique lente : la chambre est devenue un cocon.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "lit",
+    "musique",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-097",
+   "niveau": 2,
+   "theme": "massage du soir",
+   "mission_monsieur": "Cherche une huile ou une crème que tu aimes sentir.",
+   "mission_madame": "Prépare une grande serviette douce et chauffe-la quelques minutes sur un radiateur.",
+   "revelation": "Huile parfumée, serviette chaude : un massage lent peut commencer.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "massage",
+    "sensoriel",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-098",
+   "niveau": 2,
+   "theme": "tenue mystère",
+   "mission_monsieur": "Choisis une tenue que tu aimes porter ce soir et garde-la cachée.",
+   "mission_madame": "Prépare une boisson fraîche et des glaçons dans un joli verre.",
+   "revelation": "Une tenue qui attire le regard et un verre frais : le ton est donné.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "tenue",
+    "boisson",
+    "regard"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-099",
+   "niveau": 2,
+   "theme": "mots doux sur le miroir",
+   "mission_monsieur": "Écris un mot doux sur le miroir de la salle de bain avec un feutre effaçable.",
+   "mission_madame": "Prépare une serviette moelleuse et un parfum à utiliser ce soir.",
+   "revelation": "Un mot sur le miroir, un parfum dans l'air : l'intimité se prépare.",
+   "moment": "journee",
+   "duree_prevue": "10 min",
+   "tags": [
+    "mots-doux",
+    "sensoriel",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail dans la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une idée en tête pour la journée."
+  },
+  {
+   "id": "dc-100",
+   "niveau": 2,
+   "theme": "danse lente",
+   "mission_monsieur": "Choisis une chanson sur laquelle vous dansiez autrefois.",
+   "mission_madame": "Baisse les lumières du salon à 21 h et pousse la table basse.",
+   "revelation": "Une danse lente dans la lumière douce, un morceau d'autrefois pour se rapprocher.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "danse",
+    "musique",
+    "souvenirs"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-101",
+   "niveau": 2,
+   "theme": "jeu de regards",
+   "mission_monsieur": "Prépare trois petits défis de regard à lancer pendant le dîner.",
+   "mission_madame": "Choisis la tenue et le parfum qui te donnent confiance ce soir.",
+   "revelation": "Dîner de regards complices : défis tendres, parfum envoûtant et sourire en coin.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "regard",
+    "defi",
+    "tenue"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-102",
+   "niveau": 2,
+   "theme": "massage des mains",
+   "mission_monsieur": "Ce soir, prépare une crème douce pour les mains et garde-la à portée.",
+   "mission_madame": "Dégage le canapé et prépare un coussin pour poser les bras.",
+   "revelation": "Massage des mains tout en douceur, canapé dégagé : le toucher fait le reste.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "massage",
+    "toucher",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-103",
+   "niveau": 2,
+   "theme": "lit de pétales",
+   "mission_monsieur": "Achète quelques roses ou fleurs en rentrant et garde-les.",
+   "mission_madame": "Prépare une musique douce pour le coucher et mets ton plus beau pyjama ou ta tenue de nuit.",
+   "revelation": "Pétales sur les draps, musique douce : une nuit pas comme les autres.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "lit",
+    "surprise",
+    "musique"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-104",
+   "niveau": 2,
+   "theme": "apéritif tamisé",
+   "mission_monsieur": "Prépare deux verres de boisson fraîche avec une touche de fruit.",
+   "mission_madame": "Baisse les lumières et allume des bougies à 20 h.",
+   "revelation": "Lumière baissée, verres fruités : un apéritif à voix basse pour commencer la soirée.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "boisson",
+    "soiree",
+    "sensoriel"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-105",
+   "niveau": 2,
+   "theme": "plateau de fruits",
+   "mission_monsieur": "Prépare un plateau de fruits à croquer : fraises, raisins, mangue.",
+   "mission_madame": "Choisis un foulard doux et prépare une lumière douce.",
+   "revelation": "Fruits à croquer, yeux bandés : une dégustation sensorielle qui s'étire.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "sensoriel",
+    "cuisine",
+    "regard"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-106",
+   "niveau": 2,
+   "theme": "playlist du soir",
+   "mission_monsieur": "Compose une playlist de quinze morceaux sensuels et garde-la sur ton téléphone.",
+   "mission_madame": "Prépare le salon : coussins, plaid, lumière douce.",
+   "revelation": "Musique choisie, salon en cocon : la soirée coule doucement.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "musique",
+    "soiree",
+    "lit"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-107",
+   "niveau": 2,
+   "theme": "douche surprise",
+   "mission_monsieur": "Prépare une serviette chaude et un peignoir pour ton partenaire.",
+   "mission_madame": "Mets un gel douche parfumé ou une bombe de bain de côté pour ce soir.",
+   "revelation": "Peignoir, serviette chaude, parfum de bain : la soirée commence par un cocon.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "bain",
+    "sensoriel",
+    "tenue"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-108",
+   "niveau": 2,
+   "theme": "lettre brûlante",
+   "mission_monsieur": "Écris une lettre de trois phrases qui dit ce qui te plaît chez ton partenaire.",
+   "mission_madame": "Glisse un parfum ou un petit mot dans une poche ou un sac.",
+   "revelation": "Un parfum glissé, une lettre à lire : le désir se prépare par petites touches.",
+   "moment": "journee",
+   "duree_prevue": "15 min",
+   "tags": [
+    "ecriture",
+    "mots-doux",
+    "sensoriel"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu un petit quelque chose, restez curieux.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare une petite attention pour aujourd'hui."
+  },
+  {
+   "id": "dc-109",
+   "niveau": 2,
+   "theme": "petit déjeuner au lit",
+   "mission_monsieur": "Prépare un petit déjeuner pour demain matin et mets-le sur un plateau.",
+   "mission_madame": "Ce soir, laisse ton pyjama de côté et cherche ta tenue de nuit préférée.",
+   "revelation": "Petit déjeuner au lit, tenue légère, matin qui prend son temps.",
+   "moment": "journee",
+   "duree_prevue": "30 min",
+   "tags": [
+    "lit",
+    "tenue",
+    "cuisine"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail dans la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une idée en tête pour la journée."
+  },
+  {
+   "id": "dc-110",
+   "niveau": 2,
+   "theme": "glaçons",
+   "mission_monsieur": "Garde un bac à glaçons dans le congélateur et prépare un bol.",
+   "mission_madame": "Prépare une boisson fraîche et une lumière douce.",
+   "revelation": "Jeu de fraîcheur : glaçons, frissons, rires, et chaleur qui monte.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "sensoriel",
+    "toucher",
+    "boisson"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-111",
+   "niveau": 2,
+   "theme": "séance câlin",
+   "mission_monsieur": "Réserve vingt minutes pour une vraie séance de câlins ce soir.",
+   "mission_madame": "Prépare une couverture ultra-douce et un peu de musique relaxante.",
+   "revelation": "Vingt minutes de câlins sous la couverture, musique douce : le temps s'arrête.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "toucher",
+    "lit",
+    "musique"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-112",
+   "niveau": 2,
+   "theme": "parfum préféré",
+   "mission_monsieur": "Retrouve le parfum que ton partenaire adore et mets-le ce soir.",
+   "mission_madame": "Prépare le dîner avec une épice ou saveur sensuelle comme la vanille ou le cacao.",
+   "revelation": "Parfum préféré et saveur envoûtante : tous les sens sont en éveil.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "sensoriel",
+    "cuisine",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-113",
+   "niveau": 2,
+   "theme": "rendez-vous 21 h",
+   "mission_monsieur": "Envoie un message à ton partenaire : « Rendez-vous à 21 h dans la chambre » sans rien ajouter.",
+   "mission_madame": "Sois dans la chambre à 21 h avec une surprise de ton choix.",
+   "revelation": "Rendez-vous à 21 h : deux invitations, deux surprises, le jeu est lancé.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "lit",
+    "surprise",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-114",
+   "niveau": 2,
+   "theme": "séduction à distance",
+   "mission_monsieur": "Envoie un message qui commence par « Je pense à… » et qui reste léger.",
+   "mission_madame": "Envoie un message qui commence par « Ce soir, j'ai envie de… » et qui reste tendre.",
+   "revelation": "Deux messages en écho : l'attente est déjà une partie du jeu.",
+   "moment": "journee",
+   "duree_prevue": "10 min",
+   "tags": [
+    "mots-doux",
+    "ecriture",
+    "defi"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail dans la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une idée en tête pour la journée."
+  },
+  {
+   "id": "dc-115",
+   "niveau": 2,
+   "theme": "slow dating",
+   "mission_monsieur": "Choisis un restaurant ou un coin de votre ville pour un rendez-vous romantique.",
+   "mission_madame": "Prépare une tenue digne d'une première sortie, sans expliquer.",
+   "revelation": "Rendez-vous comme au début : lieu choisi, tenue soignée, papillons dans le ventre.",
+   "moment": "soiree",
+   "duree_prevue": "2 h",
+   "tags": [
+    "exterieur",
+    "tenue",
+    "regard"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-116",
+   "niveau": 2,
+   "theme": "bain de mousse",
+   "mission_monsieur": "Achète un bain moussant au parfum doux.",
+   "mission_madame": "Prépare un livre ou un magazine et une lumière douce près de la baignoire.",
+   "revelation": "Bain de mousse parfumée, lumière tamisée : l'eau chaude qui détend et rapproche.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "bain",
+    "sensoriel",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-117",
+   "niveau": 2,
+   "theme": "dîner aux sens",
+   "mission_monsieur": "Prépare un plat avec des textures différentes : velouté, croquant, fondant.",
+   "mission_madame": "Prépare un foulard et un coin tranquille pour s'installer.",
+   "revelation": "Dîner sensoriel : textures à deviner, yeux bandés, un jeu qui chatouille les sens.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "sensoriel",
+    "cuisine",
+    "defi"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-118",
+   "niveau": 2,
+   "theme": "playlist de séduction",
+   "mission_monsieur": "Choisis une chanson qui te donne envie de danser avec ton partenaire.",
+   "mission_madame": "Choisis une chanson qui te donne envie de te blottir.",
+   "revelation": "Deux chansons : l'une pour danser, l'autre pour se blottir. La soirée suit le rythme.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "musique",
+    "danse",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-119",
+   "niveau": 2,
+   "theme": "massage de nuque",
+   "mission_monsieur": "Prépare un petit coussin chauffant ou une bouillotte.",
+   "mission_madame": "Choisis une huile neutre ou parfumée et cache-la.",
+   "revelation": "Bouillotte chaude, huile douce : un massage de nuque pour défaire les nœuds de la journée.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "massage",
+    "toucher",
+    "sensoriel"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-120",
+   "niveau": 2,
+   "theme": "dîner en chemise",
+   "mission_monsieur": "Prépare un dîner simple et propose une tenue élégante pour la soirée.",
+   "mission_madame": "Prépare la table avec deux verres et une lumière tamisée.",
+   "revelation": "Tenue soignée, lumière douce : un dîner pour se redécouvrir.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "tags": [
+    "tenue",
+    "soiree",
+    "regard"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-121",
+   "niveau": 2,
+   "theme": "chasse aux bisous",
+   "mission_monsieur": "Cache cinq petits papiers « bisou » dans la maison.",
+   "mission_madame": "Prépare une feuille de score et un petit carnet pour les gages tendres.",
+   "revelation": "Chasse aux bisous : cinq papiers, des gages tendres, et un score de baisers.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "defi",
+    "humour",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-122",
+   "niveau": 2,
+   "theme": "souvenir enflammé",
+   "mission_monsieur": "Retrouve un souvenir de vos débuts et note-le dans un coin de ta tête.",
+   "mission_madame": "Prépare une boisson que vous aimiez à l'époque.",
+   "revelation": "Retour aux débuts : un souvenir raconté, une boisson partagée, un regard qui se rappelle.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "souvenirs",
+    "boisson",
+    "regard"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-123",
+   "niveau": 2,
+   "theme": "jeu des questions osées",
+   "mission_monsieur": "Écris cinq questions tendres et un peu coquines à poser ce soir.",
+   "mission_madame": "Prépare des coussins et un coin tranquille au sol.",
+   "revelation": "Questions coquines, coussins au sol : un jeu pour se découvrir autrement.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "defi",
+    "soiree",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-124",
+   "niveau": 2,
+   "theme": "tenue de gala",
+   "mission_monsieur": "Prépare une chemise ou une tenue que tu portes rarement.",
+   "mission_madame": "Choisis une robe ou une tenue qui te plaît et que tu n'as pas portée depuis longtemps.",
+   "revelation": "Tenues sorties du placard : on se redécouvre et on se regarde autrement.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "tenue",
+    "regard",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-125",
+   "niveau": 2,
+   "theme": "lumière rouge",
+   "mission_monsieur": "Remplace une ampoule par une lumière chaude dans la chambre.",
+   "mission_madame": "Prépare une boisson sans alcool pétillante pour 22 h.",
+   "revelation": "Lumière chaude, boisson pétillante : l'ambiance est installée.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "sensoriel",
+    "boisson",
+    "lit"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-126",
+   "niveau": 2,
+   "theme": "baiser à l'aveugle",
+   "mission_monsieur": "Prépare un foulard doux pour un jeu de ce soir.",
+   "mission_madame": "Choisis trois saveurs à faire deviner : fraise, menthe, chocolat.",
+   "revelation": "Yeux bandés, saveurs à deviner : un jeu où la gourmandise fait sourire.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "sensoriel",
+    "defi",
+    "cuisine"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-127",
+   "niveau": 2,
+   "theme": "jeu de rôle léger",
+   "mission_monsieur": "Choisis un personnage à interpréter ce soir : le mystérieux inconnu, le séducteur discret.",
+   "mission_madame": "Choisis un lieu imaginaire pour votre rencontre : un hôtel, un bal, un train.",
+   "revelation": "Jeu de rôle : un inconnu, un lieu imaginaire, une rencontre qui commence.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "jeu-de-role",
+    "humour",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-128",
+   "niveau": 2,
+   "theme": "serviette chaude",
+   "mission_monsieur": "Fais chauffer des serviettes au radiateur ce soir.",
+   "mission_madame": "Prépare une crème hydratante parfumée pour le corps.",
+   "revelation": "Serviettes chaudes, crème parfumée : le cocon d'après-bain parfait.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "bain",
+    "sensoriel",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-129",
+   "niveau": 2,
+   "theme": "cheveux caressés",
+   "mission_monsieur": "Prépare un peigne doux ou une brosse et cache-les derrière le canapé.",
+   "mission_madame": "Prépare une boisson chaude et un plaid.",
+   "revelation": "Caresses de cheveux, plaid et boisson chaude : un moment de douceur absolue.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "toucher",
+    "sensoriel",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-130",
+   "niveau": 2,
+   "theme": "sérénade",
+   "mission_monsieur": "Apprends deux phrases d'une chanson d'amour pour la fredonner ce soir.",
+   "mission_madame": "Prépare un éclairage doux et un siège confortable.",
+   "revelation": "Sérénade maladroite, lumière douce, et un cœur qui bat un peu plus fort.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "musique",
+    "humour",
+    "regard"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-131",
+   "niveau": 2,
+   "theme": "pétales dans le bain",
+   "mission_monsieur": "Achète des fleurs et garde les pétales.",
+   "mission_madame": "Choisis une musique douce pour le bain.",
+   "revelation": "Pétales dans l'eau, musique douce : un bain de roi et de reine.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "bain",
+    "musique",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-132",
+   "niveau": 2,
+   "theme": "pyjama de soie",
+   "mission_monsieur": "Prépare une tenue de nuit douce, plus soignée que d'habitude.",
+   "mission_madame": "Prépare une couverture et des oreillers supplémentaires dans la chambre.",
+   "revelation": "Tenue soyeuse, lit douillet : une nuit qui promet de la tendresse.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "tags": [
+    "tenue",
+    "lit",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-133",
+   "niveau": 2,
+   "theme": "sieste coquine",
+   "mission_monsieur": "Libère une heure ce week-end sans écran ni téléphone.",
+   "mission_madame": "Prépare une musique douce et ferme les volets dans la chambre.",
+   "revelation": "Sieste à deux, volets fermés, musique douce : le week-end prend son temps.",
+   "moment": "week-end",
+   "duree_prevue": "1 h",
+   "tags": [
+    "lit",
+    "musique",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une idée pour votre week-end.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour le week-end."
+  },
+  {
+   "id": "dc-134",
+   "niveau": 2,
+   "theme": "café sensuel",
+   "mission_monsieur": "Prépare un café ou chocolat chaud, avec une pointe de cannelle.",
+   "mission_madame": "Choisis un livre de poèmes ou un texte à lire à voix basse.",
+   "revelation": "Café épicé et poèmes murmurés : l'après-midi se fait tendre.",
+   "moment": "week-end",
+   "duree_prevue": "45 min",
+   "tags": [
+    "ecriture",
+    "boisson",
+    "mots-doux"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire réserve un moment pour ce week-end.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour le week-end."
+  },
+  {
+   "id": "dc-135",
+   "niveau": 2,
+   "theme": "compliments du soir",
+   "mission_monsieur": "Prépare trois compliments sur l'apparence de ton partenaire que tu n'as pas dits depuis longtemps.",
+   "mission_madame": "Prépare une tenue qui te met en valeur à tes yeux.",
+   "revelation": "Compliments qui fusent, tenue qui fait mouche : les regards se font plus longs.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "tags": [
+    "mots-doux",
+    "tenue",
+    "regard"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-136",
+   "niveau": 2,
+   "theme": "épices et chocolat",
+   "mission_monsieur": "Achète un chocolat noir avec une épice ou un piment doux.",
+   "mission_madame": "Prépare un plateau avec des fruits rouges et deux petites assiettes.",
+   "revelation": "Dégustation de chocolat épicé et fruits rouges : le palais s'enflamme doucement.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "cuisine",
+    "sensoriel",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-137",
+   "niveau": 2,
+   "theme": "lecture de poèmes",
+   "mission_monsieur": "Choisis un poème d'amour et recopie-le à la main.",
+   "mission_madame": "Prépare une lumière douce et un coin sur le canapé.",
+   "revelation": "Un poème recopié, lu à voix basse : on se rapproche, mot après mot.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "ecriture",
+    "mots-doux",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-138",
+   "niveau": 2,
+   "theme": "séance de relaxation",
+   "mission_monsieur": "Prépare des sons de nature ou une musique apaisante à lancer ce soir.",
+   "mission_madame": "Prépare l'huile et une serviette pour une séance de détente.",
+   "revelation": "Ambiance spa à la maison : sons apaisants, huile douce, corps détendus.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "massage",
+    "musique",
+    "sensoriel"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-139",
+   "niveau": 2,
+   "theme": "jeu de la bouteille",
+   "mission_monsieur": "Prépare dix gages tendres sur de petits papiers.",
+   "mission_madame": "Choisis une bouteille ou un objet vide pour le jeu.",
+   "revelation": "Jeu du hasard et des gages tendres : papier pioché, baiser donné.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "defi",
+    "humour",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-140",
+   "niveau": 2,
+   "theme": "minuit au salon",
+   "mission_monsieur": "Prépare une collation de minuit : fruits secs, fromage, un peu de miel.",
+   "mission_madame": "Prépare une musique jazz ou douce et une lumière basse.",
+   "revelation": "Collation de minuit, musique jazz : un bar secret au milieu du salon.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "musique",
+    "cuisine",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-141",
+   "niveau": 2,
+   "theme": "miel sur les lèvres",
+   "mission_monsieur": "Achète un miel de qualité et du pain grillé.",
+   "mission_madame": "Prépare une tenue légère et un parfum de ton choix.",
+   "revelation": "Dégustation de miel, tenue légère : douceur et gourmandise sur le canapé.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "cuisine",
+    "sensoriel",
+    "tenue"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-142",
+   "niveau": 2,
+   "theme": "peignoir douillet",
+   "mission_monsieur": "Prépare un peignoir ou une grande serviette, sortie du placard.",
+   "mission_madame": "Prépare un thé ou une tisane et une lumière tamisée.",
+   "revelation": "Peignoir chaud, tisane fumante : une soirée spa à deux.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "bain",
+    "boisson",
+    "sensoriel"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-143",
+   "niveau": 2,
+   "theme": "chanson dédiée",
+   "mission_monsieur": "Choisis une chanson d'amour et prépare les paroles.",
+   "mission_madame": "Prépare un moment sans écran à 21 h, sans expliquer.",
+   "revelation": "Une chanson dédiée, un moment sans écran : les yeux dans les yeux.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "musique",
+    "regard",
+    "mots-doux"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-144",
+   "niveau": 2,
+   "theme": "tenue assortie",
+   "mission_monsieur": "Choisis une chemise qui te plaît ce soir.",
+   "mission_madame": "Choisis une tenue dans les mêmes tons et garde-la secrète.",
+   "revelation": "Tenues assorties : sans l'avoir prévu, un duo élégant.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "tags": [
+    "tenue",
+    "regard",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-145",
+   "niveau": 2,
+   "theme": "danse à deux",
+   "mission_monsieur": "Pousse les meubles et prépare le salon pour danser.",
+   "mission_madame": "Choisis une chanson qui donne envie de se serrer fort.",
+   "revelation": "Danse serrée au milieu du salon : le temps d'une chanson, plus rien d'autre.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "danse",
+    "musique",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-146",
+   "niveau": 2,
+   "theme": "souvenir de vacances",
+   "mission_monsieur": "Retrouve un parfum, un coquillage ou un objet d'un voyage à deux.",
+   "mission_madame": "Prépare une boisson d'été et mets des lumières douces.",
+   "revelation": "Retour sous le soleil : un objet de voyage, une boisson d'été, des souvenirs chauds.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "voyage",
+    "souvenirs",
+    "boisson"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-147",
+   "niveau": 2,
+   "theme": "bol de caresses",
+   "mission_monsieur": "Écris sur cinq papiers cinq façons de se faire caresser doucement.",
+   "mission_madame": "Prépare un pot ou un bol décoré pour recevoir ces papiers.",
+   "revelation": "Bol de caresses : cinq idées douces à piocher et à offrir.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "toucher",
+    "defi",
+    "ecriture"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-148",
+   "niveau": 2,
+   "theme": "baiser du matin",
+   "mission_monsieur": "Demain matin, réveille ton partenaire avec un baiser et une boisson chaude.",
+   "mission_madame": "Ce soir, dépose un mot sur l'oreiller avec une heure de réveil.",
+   "revelation": "Un mot sur l'oreiller, un baiser au réveil : le matin commence en douceur.",
+   "moment": "journee",
+   "duree_prevue": "10 min",
+   "tags": [
+    "mots-doux",
+    "lit",
+    "boisson"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu un petit quelque chose, restez curieux.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare une petite attention pour aujourd'hui."
+  },
+  {
+   "id": "dc-149",
+   "niveau": 2,
+   "theme": "serviette ardente",
+   "mission_monsieur": "Prépare une serviette humide et chaude pour une surprise.",
+   "mission_madame": "Choisis une huile apaisante ou une crème parfumée.",
+   "revelation": "Serviette chaude, crème parfumée : un soin pour les pieds ou les épaules, tout en douceur.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "massage",
+    "sensoriel",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-150",
+   "niveau": 2,
+   "theme": "pas à pas",
+   "mission_monsieur": "Prépare un itinéraire de balade romantique de vingt minutes.",
+   "mission_madame": "Choisis une tenue chaude et élégante pour sortir.",
+   "revelation": "Balade romantique au clair de lune : tenue soignée, main dans la main.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "exterieur",
+    "regard",
+    "tenue"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-151",
+   "niveau": 2,
+   "theme": "quatre mains",
+   "mission_monsieur": "Prépare un fond de tarte ou de gâteau et laisse-le prêt.",
+   "mission_madame": "Prépare la garniture : crème, fruits, chocolat.",
+   "revelation": "Cuisine à quatre mains : fond préparé, garniture prête, doigts qui se touchent et rires.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "cuisine",
+    "toucher",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-152",
+   "niveau": 2,
+   "theme": "parfum de vanille",
+   "mission_monsieur": "Achète une bougie ou un parfum d'ambiance vanille ou ambre.",
+   "mission_madame": "Prépare un morceau de musique doux pour la chambre.",
+   "revelation": "Parfum chaud et musique douce : la chambre se transforme en refuge.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "sensoriel",
+    "musique",
+    "lit"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-153",
+   "niveau": 2,
+   "theme": "jeu des 3 vœux",
+   "mission_monsieur": "Prépare trois vœux tendres que tu aimerais exaucer pour ton partenaire.",
+   "mission_madame": "Prépare trois vœux tendres que tu aimerais voir exaucés.",
+   "revelation": "Trois vœux de chaque côté : à exaucer ce soir, selon l'envie.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "defi",
+    "mots-doux",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-154",
+   "niveau": 2,
+   "theme": "sourire complice",
+   "mission_monsieur": "Envoie un clin d'œil écrit à ton partenaire avant 15 h.",
+   "mission_madame": "Prépare une boisson ou une collation pour ce soir.",
+   "revelation": "Un clin d'œil à midi, une collation le soir : la journée est un jeu de séduction.",
+   "moment": "journee",
+   "duree_prevue": "10 min",
+   "tags": [
+    "mots-doux",
+    "humour",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail dans la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une idée en tête pour la journée."
+  },
+  {
+   "id": "dc-155",
+   "niveau": 2,
+   "theme": "pieds au chaud",
+   "mission_monsieur": "Prépare un bassin d'eau tiède et du sel parfumé.",
+   "mission_madame": "Prépare une crème pour les pieds et une serviette douce.",
+   "revelation": "Bain de pieds, crème douce : le massage détend de la tête aux orteils.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "bain",
+    "massage",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-156",
+   "niveau": 2,
+   "theme": "souper aux chandelles",
+   "mission_monsieur": "Prépare un dîner léger avec des produits que ton partenaire adore.",
+   "mission_madame": "Dispose des bougies sur la table et choisis la tenue du soir.",
+   "revelation": "Dîner aux chandelles, tenue du soir : le plus simple des rituels romantiques.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "tags": [
+    "cuisine",
+    "soiree",
+    "tenue"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-157",
+   "niveau": 2,
+   "theme": "poésie improvisée",
+   "mission_monsieur": "Écris quatre vers sur ton partenaire, en rimes.",
+   "mission_madame": "Prépare un fond de musique douce et un coussin.",
+   "revelation": "Quatre vers récités à voix basse, musique douce : l'émotion monte.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "ecriture",
+    "musique",
+    "mots-doux"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-158",
+   "niveau": 2,
+   "theme": "heure bleue",
+   "mission_monsieur": "Sors un plaid et une boisson chaude pour le début de soirée.",
+   "mission_madame": "Choisis un coin avec une vue et prépare-le.",
+   "revelation": "L'heure bleue sous le plaid : un point de vue, une boisson chaude, un baiser au crépuscule.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "exterieur",
+    "boisson",
+    "regard"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-159",
+   "niveau": 2,
+   "theme": "tenue de bain",
+   "mission_monsieur": "Prépare une serviette brodée ou un peignoir pour ce soir.",
+   "mission_madame": "Prépare des fruits et une boisson à déguster près du bain.",
+   "revelation": "Dégustation au bord du bain : fruits, boisson fraîche, serviette douce.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "bain",
+    "cuisine",
+    "boisson"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-160",
+   "niveau": 2,
+   "theme": "rouge à lèvres",
+   "mission_monsieur": "Offre un petit mot qui commence par « Tu me fais... ».",
+   "mission_madame": "Choisis un rouge à lèvres ou un parfum que tu aimes porter ce soir.",
+   "revelation": "Un mot qui dit beaucoup, une touche de couleur : un détail qui fait tout.",
+   "moment": "soiree",
+   "duree_prevue": "10 min",
+   "tags": [
+    "mots-doux",
+    "tenue",
+    "regard"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-161",
+   "niveau": 2,
+   "theme": "coup de théâtre",
+   "mission_monsieur": "Prépare une phrase dramatique d'accueil, façon cinéma, pour ce soir.",
+   "mission_madame": "Prépare un accessoire théâtral : un éventail, un chapeau, un foulard.",
+   "revelation": "Soirée théâtre : une phrase d'accueil, un accessoire, et un rôle à jouer.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "jeu-de-role",
+    "humour",
+    "tenue"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-162",
+   "niveau": 2,
+   "theme": "matin tendre",
+   "mission_monsieur": "Mets un réveil doux demain matin, avec une musique choisie.",
+   "mission_madame": "Prépare des jus de fruits frais à mettre au frigo ce soir.",
+   "revelation": "Réveil en musique et jus frais : un matin qui commence tendrement.",
+   "moment": "journee",
+   "duree_prevue": "15 min",
+   "tags": [
+    "musique",
+    "boisson",
+    "lit"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire pense à toi pendant la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail dans la journée."
+  },
+  {
+   "id": "dc-163",
+   "niveau": 2,
+   "theme": "ruban",
+   "mission_monsieur": "Achète un joli ruban de satin et garde-le.",
+   "mission_madame": "Choisis un petit objet à offrir et cache-le dans la chambre.",
+   "revelation": "Un ruban autour d'un cadeau : l'emballage d'une soirée à deux.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "cadeau",
+    "surprise",
+    "lit"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-164",
+   "niveau": 2,
+   "theme": "chocolat chaud sensuel",
+   "mission_monsieur": "Prépare un chocolat chaud épicé avec une touche de cannelle.",
+   "mission_madame": "Prépare des guimauves ou des fruits à tremper.",
+   "revelation": "Chocolat chaud, fruits à tremper : doigts gourmands et lèvres sucrées.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "cuisine",
+    "boisson",
+    "sensoriel"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-165",
+   "niveau": 2,
+   "theme": "lumières de la ville",
+   "mission_monsieur": "Repère un balcon, une terrasse ou un point de vue avec de belles lumières.",
+   "mission_madame": "Choisis une tenue chaude et élégante pour sortir ce soir.",
+   "revelation": "Soirée sous les lumières de la ville : un point de vue, deux silhouettes, un baiser.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "exterieur",
+    "regard",
+    "tenue"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-166",
+   "niveau": 2,
+   "theme": "mots à l'oreille",
+   "mission_monsieur": "Prépare trois phrases à murmurer à l'oreille de ton partenaire.",
+   "mission_madame": "Prépare un fond de musique douce, volume bas.",
+   "revelation": "Des mots murmurés, une musique basse : le frisson monte.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "tags": [
+    "mots-doux",
+    "musique",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-167",
+   "niveau": 2,
+   "theme": "jeu du chaud et froid",
+   "mission_monsieur": "Prépare un jeu de chaud-froid pour retrouver un objet caché dans la maison.",
+   "mission_madame": "Cache un petit cadeau dans un endroit inattendu.",
+   "revelation": "Chaud, froid, tiède : la chasse au cadeau devient jeu de séduction.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "defi",
+    "cadeau",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-168",
+   "niveau": 2,
+   "theme": "coucher de soleil complice",
+   "mission_monsieur": "Choisis un endroit avec vue sur le coucher de soleil.",
+   "mission_madame": "Prépare une couverture et une boisson chaude à emporter.",
+   "revelation": "Coucher de soleil sous la couverture : un baiser au moment où le ciel rougit.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "exterieur",
+    "regard",
+    "boisson"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-169",
+   "niveau": 2,
+   "theme": "cinéma sous la couette",
+   "mission_monsieur": "Choisis un film romantique que vous n'avez pas encore vu.",
+   "mission_madame": "Prépare le lit avec des coussins, une couette épaisse et des en-cas.",
+   "revelation": "Cinéma sous la couette : film romantique, en-cas, câlins au programme.",
+   "moment": "soiree",
+   "duree_prevue": "2 h",
+   "tags": [
+    "lit",
+    "soiree",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-170",
+   "niveau": 2,
+   "theme": "café du dimanche",
+   "mission_monsieur": "Prépare un café ou un thé pour deux dimanche matin.",
+   "mission_madame": "Garde un peu de temps pour un câlin au lit, sans réveil.",
+   "revelation": "Dimanche lent : café fumant, câlin au lit, aucune heure pour se lever.",
+   "moment": "week-end",
+   "duree_prevue": "1 h",
+   "tags": [
+    "lit",
+    "boisson",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire réserve un moment pour ce week-end.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour le week-end."
+  },
+  {
+   "id": "dc-171",
+   "niveau": 2,
+   "theme": "bain nordique",
+   "mission_monsieur": "Prépare un bol d'eau chaude, un bol d'eau fraîche et des serviettes.",
+   "mission_madame": "Choisis des huiles essentielles douces, comme la lavande.",
+   "revelation": "Chaud et froid, lavande dans l'air : un rituel de détente et de frissons.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "bain",
+    "sensoriel",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-172",
+   "niveau": 2,
+   "theme": "un baiser par heure",
+   "mission_monsieur": "Mets une alarme discrète toutes les heures dans l'après-midi.",
+   "mission_madame": "Prépare un mot « baiser » à donner à chaque alarme.",
+   "revelation": "Un baiser à chaque heure : la journée devient un jeu de bisous.",
+   "moment": "journee",
+   "duree_prevue": "3 h",
+   "tags": [
+    "defi",
+    "humour",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire pense à toi pendant la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail dans la journée."
+  },
+  {
+   "id": "dc-173",
+   "niveau": 2,
+   "theme": "robe du soir",
+   "mission_monsieur": "Choisis ta tenue du soir et prépare-la sur le lit.",
+   "mission_madame": "Prépare un café ou un thé dans lequel tu aimes tremper un biscuit.",
+   "revelation": "Tenue du soir, boisson à deux : un début de soirée en beauté.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "tenue",
+    "boisson",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-174",
+   "niveau": 2,
+   "theme": "séance de poses sans appareil",
+   "mission_monsieur": "Prépare un fond de lumière douce dans une pièce.",
+   "mission_madame": "Prépare des poses ou des clins d'œil, sans appareil.",
+   "revelation": "Séance sans photo : lumière douce, poses, regards, et surtout aucun appareil.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "regard",
+    "tenue",
+    "humour"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-175",
+   "niveau": 2,
+   "theme": "nuit étoilée",
+   "mission_monsieur": "Ouvre les volets pour voir le ciel et prépare un plaid sur le sol.",
+   "mission_madame": "Prépare une boisson chaude et des coussins pour s'allonger.",
+   "revelation": "Nuit étoilée dans le salon : plaid au sol, coussins, ciel au-dessus de vous.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "soiree",
+    "regard",
+    "lit"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-176",
+   "niveau": 2,
+   "theme": "cadeau enrubanné",
+   "mission_monsieur": "Prépare un petit cadeau emballé avec un ruban de couleur.",
+   "mission_madame": "Prépare un mot d'accompagnement sur un joli papier.",
+   "revelation": "Un petit cadeau, un mot tendre : l'emballage fait déjà plaisir.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "cadeau",
+    "ecriture",
+    "mots-doux"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-177",
+   "niveau": 2,
+   "theme": "sourire de l'aube",
+   "mission_monsieur": "Mets-toi un réveil quinze minutes avant ton partenaire demain.",
+   "mission_madame": "Prépare un câlin et une chanson douce pour le réveil.",
+   "revelation": "Réveil en douceur : un câlin, une chanson, un sourire de bon matin.",
+   "moment": "journee",
+   "duree_prevue": "15 min",
+   "tags": [
+    "lit",
+    "musique",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire pense à toi pendant la journée.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail dans la journée."
+  },
+  {
+   "id": "dc-178",
+   "niveau": 2,
+   "theme": "peau douce",
+   "mission_monsieur": "Prépare un gommage maison avec du sucre et de l'huile.",
+   "mission_madame": "Prépare une crème hydratante parfumée et des serviettes.",
+   "revelation": "Gommage au sucre, crème parfumée : une peau douce comme jamais.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "tags": [
+    "bain",
+    "sensoriel",
+    "toucher"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-179",
+   "niveau": 2,
+   "theme": "jeu du compliment tactile",
+   "mission_monsieur": "Pense à trois endroits où tu aimes que l'on te caresse doucement.",
+   "mission_madame": "Pense à trois endroits où tu aimes caresser doucement ton partenaire.",
+   "revelation": "Trois zones de tendresse de chaque côté, révélées avec sourires et caresses.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "toucher",
+    "defi",
+    "mots-doux"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-180",
+   "niveau": 2,
+   "theme": "soirée sans écran",
+   "mission_monsieur": "Mets les téléphones dans un tiroir à 20 h.",
+   "mission_madame": "Prépare un jeu de cartes ou un jeu à deux.",
+   "revelation": "Soirée sans écran : un jeu à deux, des regards, et tout le temps du monde.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "defi",
+    "regard",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare quelque chose pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire s'occupe d'un détail pour ce soir."
+  },
+  {
+   "id": "dc-181",
+   "niveau": 2,
+   "theme": "fraises au chocolat",
+   "mission_monsieur": "Achète des fraises et du chocolat noir.",
+   "mission_madame": "Prépare une petite assiette et une lumière douce.",
+   "revelation": "Fraises au chocolat, lumière douce : un classique qui n'a rien perdu de sa magie.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "tags": [
+    "cuisine",
+    "sensoriel",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  },
+  {
+   "id": "dc-182",
+   "niveau": 2,
+   "theme": "lit de coussins",
+   "mission_monsieur": "Rassemble tous les coussins de la maison dans le salon.",
+   "mission_madame": "Prépare une couverture géante et une musique apaisante.",
+   "revelation": "Nid de coussins et couverture géante : le salon devient un nuage.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "lit",
+    "sensoriel",
+    "musique"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire s'occupe d'un détail pour ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire a prévu une attention pour la fin de journée."
+  },
+  {
+   "id": "dc-183",
+   "niveau": 2,
+   "theme": "première fois",
+   "mission_monsieur": "Retrouve le lieu ou la date de votre premier rendez-vous.",
+   "mission_madame": "Prépare un détail qui rappelle ce moment : un parfum, une chanson, un plat.",
+   "revelation": "Retour au premier rendez-vous : lieu, détail, souvenir, et la même timidité complice.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "tags": [
+    "souvenirs",
+    "regard",
+    "surprise"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire te réserve un moment ce soir.",
+   "indice_neutre_madame": "Ton/ta partenaire prépare quelque chose pour ce soir."
+  },
+  {
+   "id": "dc-184",
+   "niveau": 2,
+   "theme": "secret du soir",
+   "mission_monsieur": "Prépare un secret tendre à dire à l'oreille ce soir.",
+   "mission_madame": "Prépare une surprise douce : un bonbon, un mot, une fleur.",
+   "revelation": "Un secret murmuré et une petite surprise : une soirée qui se joue à voix basse.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "tags": [
+    "mots-doux",
+    "surprise",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a prévu une attention pour la fin de journée.",
+   "indice_neutre_madame": "Ton/ta partenaire a une petite idée en tête pour la soirée."
+  },
+  {
+   "id": "dc-185",
+   "niveau": 2,
+   "theme": "calendrier du désir",
+   "mission_monsieur": "Écris sur une feuille trois choses à faire ensemble cette semaine.",
+   "mission_madame": "Prépare une feuille et un stylo pour compléter la liste.",
+   "revelation": "Une liste de rendez-vous à deux : chacun ajoute ses envies pour la semaine.",
+   "moment": "journee",
+   "duree_prevue": "15 min",
+   "tags": [
+    "defi",
+    "ecriture",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire prépare une petite attention pour aujourd'hui.",
+   "indice_neutre_madame": "Ton/ta partenaire pense à toi pendant la journée."
+  },
+  {
+   "id": "dc-186",
+   "niveau": 2,
+   "theme": "miroir de salle de bain",
+   "mission_monsieur": "Mets une lumière douce ou une bougie dans la salle de bain.",
+   "mission_madame": "Prépare un parfum et une serviette moelleuse pour un moment de soin.",
+   "revelation": "Salle de bain en cocon : lumière douce, parfum, serviette moelleuse.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "tags": [
+    "bain",
+    "sensoriel",
+    "soiree"
+   ],
+   "indice_neutre_monsieur": "Ton/ta partenaire a une petite idée en tête pour la soirée.",
+   "indice_neutre_madame": "Ton/ta partenaire te réserve un moment ce soir."
+  }
+ ]
+}

@@ -1,0 +1,738 @@
+{
+ "meta": {
+  "theme": "Notre boîte à jouets : cartes adaptées à l'inventaire",
+  "note": "Chaque carte porte un champ jouet (id du catalogue). Elle n'est tirée que si les deux ont coché ce jouet. Niveau 3 (brûlant) ou 4 (sans limite, ouvert seulement si les deux l'ont activé). Rappels de sécurité affichés sous chaque carte. Interdits : étranglement, privation d'air, attaches sans libération rapide, jouets connectés, tiers, sommeil, enregistrement."
+ },
+ "items": [
+  {
+   "id": "jouet-001",
+   "texte": "Bande les yeux de l’autre avec le bandeau, puis effleure sa peau du bout des doigts : à lui ou à elle de deviner où tu te trouves. Au mot d’arrêt, le bandeau s’enlève aussitôt.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "regard"
+   ],
+   "jouet": "bandeau"
+  },
+  {
+   "id": "jouet-002",
+   "texte": "Mets le bandeau et laisse l’autre te guider jusqu’au lit, mot après mot. Un seul mot d’arrêt, et tu l’enlèves.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "regard"
+   ],
+   "jouet": "bandeau"
+  },
+  {
+   "id": "jouet-003",
+   "texte": "Les yeux bandés, devine où l’autre pose ses lèvres : trois baisers, trois réponses. Le mot d’arrêt retire le bandeau tout de suite.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "regard"
+   ],
+   "jouet": "bandeau"
+  },
+  {
+   "id": "jouet-004",
+   "texte": "Pose le bandeau sur les yeux de l’autre et chuchote-lui, un à un, trois choses que tu as envie de lui faire ce soir. Mot d’arrêt, et on l’enlève.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "regard"
+   ],
+   "jouet": "bandeau"
+  },
+  {
+   "id": "jouet-005",
+   "texte": "Bandeau sur les yeux de l’autre : décris à voix basse, sans rien toucher, ce que tu vas faire, puis fais-le lentement, dans l’ordre. Mot d’arrêt, et le bandeau tombe.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "regard"
+   ],
+   "jouet": "bandeau"
+  },
+  {
+   "id": "jouet-006",
+   "texte": "Les yeux bandés, laisse l’autre te caresser comme il ou elle en a envie, et dis-lui seulement « encore » ou « autrement ». Au mot d’arrêt, on retire le bandeau.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "regard"
+   ],
+   "jouet": "bandeau"
+  },
+  {
+   "id": "jouet-007",
+   "texte": "Bande les yeux de l’autre et explore tout son corps avec ta bouche, sans te presser, jusqu’à ce que son souffle change. Mot d’arrêt, et le bandeau s’enlève.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "regard"
+   ],
+   "jouet": "bandeau"
+  },
+  {
+   "id": "jouet-008",
+   "texte": "Passe la plume sur la nuque, le long du dos, puis derrière les genoux de l’autre. Il ou elle dit « chaud » ou « froid » à chaque passage.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "plume"
+  },
+  {
+   "id": "jouet-009",
+   "texte": "Dessine un cœur sur la peau de l’autre avec la plume, puis un mot : à deviner sans regarder.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "plume"
+  },
+  {
+   "id": "jouet-010",
+   "texte": "Fais glisser la plume sur l’intérieur des poignets et des cuisses de l’autre, très lentement, en lui demandant où il ou elle veut la sentir encore.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "plume"
+  },
+  {
+   "id": "jouet-011",
+   "texte": "Effleure du bout de la plume les lèvres de l’autre, puis le cou, puis la poitrine, avec un baiser à chaque étape.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "plume"
+  },
+  {
+   "id": "jouet-012",
+   "texte": "Promène la plume sur tout le corps de l’autre, en évitant volontairement les zones les plus sensibles jusqu’à ce qu’il ou elle te les demande.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "plume"
+  },
+  {
+   "id": "jouet-013",
+   "texte": "Termine avec la plume ce que ta bouche a commencé : très lentement, sur le sexe de l’autre, en suivant sa respiration.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "plume"
+  },
+  {
+   "id": "jouet-014",
+   "texte": "Peins un mot doux sur le dos de l’autre avec le pinceau sec, lettre par lettre : il ou elle doit le deviner.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "pinceau-doux"
+  },
+  {
+   "id": "jouet-015",
+   "texte": "Fais courir le pinceau le long de la colonne vertébrale de l’autre, puis dans le creux des reins, sans rien dire.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "pinceau-doux"
+  },
+  {
+   "id": "jouet-016",
+   "texte": "Trace avec le pinceau un chemin du cou jusqu’au nombril, puis embrasse-le en sens inverse.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "pinceau-doux"
+  },
+  {
+   "id": "jouet-017",
+   "texte": "Caresse avec le pinceau les bras, le ventre et l’intérieur des cuisses de l’autre ; il ou elle choisit la zone qui revient une seconde fois.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "pinceau-doux"
+  },
+  {
+   "id": "jouet-018",
+   "texte": "Caresse avec le pinceau les zones les plus sensibles de l’autre, de plus en plus près, et reste à un souffle de la peau tant qu’il ou elle ne te demande pas de toucher.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "pinceau-doux"
+  },
+  {
+   "id": "jouet-019",
+   "texte": "Alterne le pinceau et ta langue sur le sexe de l’autre, une fois l’un, une fois l’autre, sans prévenir.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "pinceau-doux"
+  },
+  {
+   "id": "jouet-020",
+   "texte": "Chauffe l’huile entre tes paumes et masse lentement le dos de l’autre pendant cinq minutes, sans parler.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "jouet": "huile-massage"
+  },
+  {
+   "id": "jouet-021",
+   "texte": "Masse la plante des pieds, puis les mollets, puis les cuisses de l’autre avec l’huile, en remontant tout doucement.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "jouet": "huile-massage"
+  },
+  {
+   "id": "jouet-022",
+   "texte": "L’autre est allongé sur le ventre : trace des huit sur son dos avec l’huile, du bas vers les épaules, puis inversez.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "jouet": "huile-massage"
+  },
+  {
+   "id": "jouet-023",
+   "texte": "Masse le cou, les épaules et les bras de l’autre avec l’huile, puis demande-lui où il ou elle veut que tu continues.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "jouet": "huile-massage"
+  },
+  {
+   "id": "jouet-024",
+   "texte": "Masse tout le corps de l’autre avec l’huile, et termine par l’intérieur des cuisses, en te rapprochant lentement de son sexe.",
+   "niveau": 4,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "jouet": "huile-massage"
+  },
+  {
+   "id": "jouet-025",
+   "texte": "Glisse sur le corps de l’autre, huilé, avec tout le tien : poitrine contre dos, ventre contre ventre, sans te presser.",
+   "niveau": 4,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "jouet": "huile-massage"
+  },
+  {
+   "id": "jouet-026",
+   "texte": "Après avoir testé la chaleur sur ton poignet, verse un filet de cire tiède de la bougie de massage dans le creux des reins de l’autre, puis étale-la avec les mains.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "jouet": "bougie-massage"
+  },
+  {
+   "id": "jouet-027",
+   "texte": "Teste la température sur ton poignet, laisse tomber quelques gouttes de cire tiède sur les épaules de l’autre et masse-les aussitôt.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "jouet": "bougie-massage"
+  },
+  {
+   "id": "jouet-028",
+   "texte": "Éclaire la chambre avec la bougie de massage, souffle la flamme, puis masse l’autre avec la cire tiède, versée de haut et testée sur ton poignet.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "jouet": "bougie-massage"
+  },
+  {
+   "id": "jouet-029",
+   "texte": "Alterne cire tiède (testée sur ton poignet) et baisers le long du dos de l’autre : une goutte, un baiser, une goutte, un baiser.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "jouet": "bougie-massage"
+  },
+  {
+   "id": "jouet-030",
+   "texte": "Masse l’autre avec la cire tiède (testée sur ton poignet), du dos jusqu’aux fesses, puis laisse tes mains descendre là où il ou elle les attend.",
+   "niveau": 4,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "jouet": "bougie-massage"
+  },
+  {
+   "id": "jouet-031",
+   "texte": "Fais glisser un glaçon sur le cou de l’autre, toujours en mouvement, puis réchauffe l’endroit avec ta bouche.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "glacon"
+  },
+  {
+   "id": "jouet-032",
+   "texte": "Un glaçon sur le ventre, puis ta langue juste après : l’autre dit si c’est « froid », « chaud » ou « brûlant ».",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "glacon"
+  },
+  {
+   "id": "jouet-033",
+   "texte": "Promène un glaçon le long du dos de l’autre, de la nuque aux reins, et suis son chemin avec des baisers.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "glacon"
+  },
+  {
+   "id": "jouet-034",
+   "texte": "Glisse un glaçon dans ta bouche et embrasse l’autre sur le cou et les épaules, en le laissant fondre doucement.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "glacon"
+  },
+  {
+   "id": "jouet-035",
+   "texte": "Un glaçon qui glisse sur la poitrine et le ventre de l’autre, puis ta bouche chaude qui prend le relais, de plus en plus bas.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "glacon"
+  },
+  {
+   "id": "jouet-036",
+   "texte": "Passe un glaçon sur l’intérieur des cuisses de l’autre, toujours en mouvement, puis réchauffe chaque endroit avec ta bouche.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "jouet": "glacon"
+  },
+  {
+   "id": "jouet-037",
+   "texte": "Teste le gel sur l’avant-bras de l’autre, attends une minute, puis masse-lui les épaules avec, lentement.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "jouet": "gel-massage"
+  },
+  {
+   "id": "jouet-038",
+   "texte": "Étale un peu de gel sur le bas du dos de l’autre et souffle dessus doucement : il ou elle décrit ce qu’il ou elle sent.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "jouet": "gel-massage"
+  },
+  {
+   "id": "jouet-039",
+   "texte": "Masse les mains et les poignets de l’autre avec le gel, doigt par doigt, en le regardant dans les yeux.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "jouet": "gel-massage"
+  },
+  {
+   "id": "jouet-040",
+   "texte": "Après un test sur l’avant-bras, masse l’intérieur des bras et le ventre de l’autre avec le gel, puis embrasse chaque endroit massé.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "jouet": "gel-massage"
+  },
+  {
+   "id": "jouet-041",
+   "texte": "Fais monter l’envie : masse l’autre avec le gel du dos aux cuisses, puis laisse-le ou la te dire, à voix basse, où tu dois continuer avec ta bouche.",
+   "niveau": 4,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "jouet": "gel-massage"
+  },
+  {
+   "id": "jouet-042",
+   "texte": "Passe les menottes à libération rapide à l’autre, devant lui ou elle, la clé à portée de main, et couvre-le ou la de baisers pendant trois minutes. Au mot d’arrêt, tu les ouvres aussitôt.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "defi"
+   ],
+   "jouet": "menottes-liberation-rapide"
+  },
+  {
+   "id": "jouet-043",
+   "texte": "Avec des menottes à libération rapide (clé posée à côté), laisse l’autre te les mettre devant toi, et dis-lui ce que tu aimerais qu’il ou elle fasse. Mot d’arrêt, et elles s’ouvrent aussitôt.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "defi"
+   ],
+   "jouet": "menottes-liberation-rapide"
+  },
+  {
+   "id": "jouet-044",
+   "texte": "Menottes à libération rapide aux poignets de l’autre, jamais serrées, clé à portée de main : caresse-le ou la lentement, sans te presser. Le mot d’arrêt les ouvre tout de suite.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "defi"
+   ],
+   "jouet": "menottes-liberation-rapide"
+  },
+  {
+   "id": "jouet-045",
+   "texte": "Les menottes à libération rapide aux poignets de l’autre, clé posée à côté : prends tout ton temps pour l’embrasser et le ou la caresser partout où il ou elle en a envie. Mot d’arrêt, et tu les ouvres aussitôt.",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "defi"
+   ],
+   "jouet": "menottes-liberation-rapide"
+  },
+  {
+   "id": "jouet-046",
+   "texte": "C’est toi qui portes les menottes à libération rapide (clé à portée de main) : l’autre te fait languir, puis te donne exactement ce que tu demandes. Au mot d’arrêt, elles s’ouvrent.",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "defi"
+   ],
+   "jouet": "menottes-liberation-rapide"
+  },
+  {
+   "id": "jouet-047",
+   "texte": "Menottes à libération rapide, clé à portée de main : l’autre se laisse faire pendant dix minutes de caresses, de baisers et de lenteur, et dit « oui » à chaque étape. Mot d’arrêt, et les menottes s’ouvrent.",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "defi"
+   ],
+   "jouet": "menottes-liberation-rapide"
+  },
+  {
+   "id": "jouet-048",
+   "texte": "Pose le vibromasseur à la plus faible vibration sur la nuque, puis le dos de l’autre, et demande-lui où il ou elle le sent le mieux.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "vibromasseur"
+  },
+  {
+   "id": "jouet-049",
+   "texte": "Passe le vibromasseur sur les épaules et les bras de l’autre, puis laisse-le ou la choisir la prochaine zone.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "vibromasseur"
+  },
+  {
+   "id": "jouet-050",
+   "texte": "Fais glisser le vibromasseur sur l’intérieur des cuisses de l’autre, par-dessus la peau, en augmentant l’intensité d’un cran à chaque baiser.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "vibromasseur"
+  },
+  {
+   "id": "jouet-051",
+   "texte": "Alterne un baiser et une vibration : le vibromasseur sur le ventre de l’autre, puis ta bouche au même endroit.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "vibromasseur"
+  },
+  {
+   "id": "jouet-052",
+   "texte": "Guide le vibromasseur de l’autre, ou laisse-le ou la te guider, là où le plaisir monte le plus. Rien ne presse : dites « plus fort » ou « moins fort ».",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "vibromasseur"
+  },
+  {
+   "id": "jouet-053",
+   "texte": "Utilise le vibromasseur sur le sexe de l’autre avec du lubrifiant à base d’eau, en commençant à la plus faible vibration, jusqu’à ce qu’il ou elle te dise d’arrêter ou de continuer.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "vibromasseur"
+  },
+  {
+   "id": "jouet-054",
+   "texte": "Pendant que ta bouche explore l’autre, tiens le vibromasseur tout près de lui ou d’elle, et demande « ici ? » avant chaque changement d’intensité.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "vibromasseur"
+  },
+  {
+   "id": "jouet-055",
+   "texte": "Passe le masseur à baguette sur les épaules et le haut du dos de l’autre, à plat sur la peau, vibration faible.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "jouet": "masseur-baguette"
+  },
+  {
+   "id": "jouet-056",
+   "texte": "Masse les pieds et les mollets de l’autre avec la baguette, puis remonte lentement jusqu’aux cuisses.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "jouet": "masseur-baguette"
+  },
+  {
+   "id": "jouet-057",
+   "texte": "Pose la baguette sur le bas du dos de l’autre et laisse la vibration descendre, pendant que tu l’embrasses dans le cou.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "jouet": "masseur-baguette"
+  },
+  {
+   "id": "jouet-058",
+   "texte": "Pose le masseur à baguette sur le bas du ventre de l’autre et déplace-le très lentement, au rythme de sa respiration, jusqu’à ce qu’il ou elle te guide.",
+   "niveau": 4,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "jouet": "masseur-baguette"
+  },
+  {
+   "id": "jouet-059",
+   "texte": "Le masseur à baguette contre le sexe de l’autre, par petits cercles, à l’intensité qu’il ou elle choisit, avec du lubrifiant à base d’eau si besoin.",
+   "niveau": 4,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "jouet": "masseur-baguette"
+  },
+  {
+   "id": "jouet-060",
+   "texte": "Racontez-vous comment vous imaginez l’anneau pendant vos caresses, puis essayez-le doucement, avec du lubrifiant à base d’eau, sans vous presser.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "jouet": "anneau"
+  },
+  {
+   "id": "jouet-061",
+   "texte": "Mettez l’anneau en place ensemble, avec du lubrifiant à base d’eau, en vous regardant. Si ça gêne, on le retire aussitôt.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "jouet": "anneau"
+  },
+  {
+   "id": "jouet-062",
+   "texte": "Prenez dix minutes de caresses avec l’anneau, au rythme que choisit celui ou celle qui le porte, puis retirez-le calmement.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "jouet": "anneau"
+  },
+  {
+   "id": "jouet-063",
+   "texte": "Avec l’anneau en place, laisse l’autre te faire attendre, puis te donner exactement le rythme que tu lui demandes.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "jouet": "anneau"
+  },
+  {
+   "id": "jouet-064",
+   "texte": "Faites l’amour lentement avec l’anneau, en vous arrêtant dès que l’un de vous le demande, et retirez-le ensuite.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "jouet": "anneau"
+  },
+  {
+   "id": "jouet-065",
+   "texte": "Essayez le stimulateur externe sur le bras, puis sur le ventre de l’autre, à la plus faible intensité, pour découvrir ensemble comment il fonctionne.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "stimulateur-externe"
+  },
+  {
+   "id": "jouet-066",
+   "texte": "Chacun son tour, montre à l’autre à quelle intensité tu apprécies le stimulateur sur la peau, au-dessus des vêtements d’abord.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "stimulateur-externe"
+  },
+  {
+   "id": "jouet-067",
+   "texte": "Pose le stimulateur externe sur la nuque et le bas du dos de l’autre, et demande-lui de noter l’intensité de 1 à 5 à voix haute.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "stimulateur-externe"
+  },
+  {
+   "id": "jouet-068",
+   "texte": "Passe le stimulateur externe sur le sexe de l’autre, à la plus faible intensité, et laisse-le ou la te dire quand monter, quand rester, quand arrêter.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "stimulateur-externe"
+  },
+  {
+   "id": "jouet-069",
+   "texte": "Alterne le stimulateur externe et ta bouche sur l’autre, à son rythme, et ne change rien tant qu’il ou elle n’a pas dit « comme ça ».",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "jouet": "stimulateur-externe"
+  },
+  {
+   "id": "jouet-070",
+   "texte": "Introduis le gode lentement, avec beaucoup de lubrifiant à base d’eau, en laissant l’autre te dire « stop » ou « encore » à chaque étape.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "jouet": "gode"
+  },
+  {
+   "id": "jouet-071",
+   "texte": "Pendant que tu embrasses l’autre, laisse-le ou la guider le gode, à son rythme, avec du lubrifiant à base d’eau, et suis ce qu’il ou elle te demande.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "jouet": "gode"
+  },
+  {
+   "id": "jouet-072",
+   "texte": "Regarde l’autre se faire plaisir avec le gode, sans le toucher, puis rejoins-le ou rejoins-la quand il ou elle te le demande.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "jouet": "gode"
+  },
+  {
+   "id": "jouet-073",
+   "texte": "Utilise le gode pendant que ta bouche reste sur l’autre, lentement, avec du lubrifiant à base d’eau, en vérifiant d’un mot que tout va bien.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "jouet": "gode"
+  }
+ ]
+}

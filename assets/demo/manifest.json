@@ -1,0 +1,519 @@
+{
+  "schemaVersion": 1,
+  "couple": "demo",
+  "madame": {
+    "months": [
+      {
+        "month": 1,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-01.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 1.1"
+          },
+          {
+            "file": "seance-02.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 1.2"
+          }
+        ]
+      },
+      {
+        "month": 2,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-03.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 2.1"
+          }
+        ]
+      },
+      {
+        "month": 3,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-04.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 3.1"
+          }
+        ]
+      },
+      {
+        "month": 4,
+        "cover": 1,
+        "media": [
+          {
+            "file": "seance-05.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 4.1"
+          },
+          {
+            "file": "seance-06.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 4.2"
+          },
+          {
+            "file": "seance-07.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 4.3"
+          }
+        ]
+      },
+      {
+        "month": 5,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-08.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 5.1"
+          }
+        ]
+      },
+      {
+        "month": 6,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-09.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 6.1"
+          }
+        ]
+      },
+      {
+        "month": 7,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-10.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 7.1"
+          },
+          {
+            "file": "seance-11.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 7.2"
+          }
+        ]
+      },
+      {
+        "month": 8,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-12.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 8.1"
+          }
+        ]
+      },
+      {
+        "month": 9,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-13.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 9.1"
+          }
+        ]
+      },
+      {
+        "month": 10,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-14.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 10.1"
+          }
+        ]
+      },
+      {
+        "month": 11,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-15.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 11.1"
+          }
+        ]
+      },
+      {
+        "month": 12,
+        "cover": 1,
+        "media": [
+          {
+            "file": "seance-16.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 12.1"
+          },
+          {
+            "file": "seance-17.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MADAME"
+            },
+            "crop": null,
+            "caption": "Exemple factice 12.2"
+          }
+        ]
+      }
+    ]
+  },
+  "monsieur": {
+    "months": [
+      {
+        "month": 1,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-01.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 1.1"
+          }
+        ]
+      },
+      {
+        "month": 2,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-02.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 2.1"
+          },
+          {
+            "file": "seance-03.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 2.2"
+          }
+        ]
+      },
+      {
+        "month": 3,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-04.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 3.1"
+          }
+        ]
+      },
+      {
+        "month": 4,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-05.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 4.1"
+          }
+        ]
+      },
+      {
+        "month": 5,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-06.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 5.1"
+          },
+          {
+            "file": "seance-07.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 5.2"
+          },
+          {
+            "file": "seance-08.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 5.3"
+          }
+        ]
+      },
+      {
+        "month": 6,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-09.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 6.1"
+          }
+        ]
+      },
+      {
+        "month": 7,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-10.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 7.1"
+          }
+        ]
+      },
+      {
+        "month": 8,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-11.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 8.1"
+          }
+        ]
+      },
+      {
+        "month": 9,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-12.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 9.1"
+          },
+          {
+            "file": "seance-13.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 9.2"
+          }
+        ]
+      },
+      {
+        "month": 10,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-14.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 10.1"
+          }
+        ]
+      },
+      {
+        "month": 11,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-15.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 11.1"
+          }
+        ]
+      },
+      {
+        "month": 12,
+        "cover": 0,
+        "media": [
+          {
+            "file": "seance-16.png",
+            "type": "photo",
+            "release": {
+              "signed": true,
+              "date": "2026-11-02",
+              "ref": "DEMO-REL-MONSIEUR"
+            },
+            "crop": null,
+            "caption": "Exemple factice 12.1"
+          }
+        ]
+      }
+    ]
+  }
+}

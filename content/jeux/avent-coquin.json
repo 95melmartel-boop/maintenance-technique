@@ -1,0 +1,319 @@
+{
+ "meta": {
+  "theme": "avent-coquin",
+  "description": "Compte à rebours coquin, 31 cases",
+  "total": 31
+ },
+ "items": [
+  {
+   "id": "avent-001",
+   "texte": "Case 1 : un mot doux glissé sous l'assiette du petit-déjeuner.",
+   "jour": 1,
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "avent-002",
+   "texte": "Case 2 : un baiser sur le front avant de partir.",
+   "jour": 2,
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "avent-003",
+   "texte": "Case 3 : écris sur un papier ce que tu aimes en ton partenaire et cache-le dans son sac.",
+   "jour": 3,
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ]
+  },
+  {
+   "id": "avent-004",
+   "texte": "Case 4 : un chocolat chaud partagé sous le même plaid.",
+   "jour": 4,
+   "niveau": 1,
+   "tags": [
+    "boisson",
+    "soiree"
+   ]
+  },
+  {
+   "id": "avent-005",
+   "texte": "Case 5 : danse trois minutes dans la cuisine sur votre chanson.",
+   "jour": 5,
+   "niveau": 1,
+   "tags": [
+    "danse",
+    "musique"
+   ]
+  },
+  {
+   "id": "avent-006",
+   "texte": "Case 6 : massage des mains de cinq minutes.",
+   "jour": 6,
+   "niveau": 1,
+   "tags": [
+    "massage",
+    "toucher"
+   ]
+  },
+  {
+   "id": "avent-007",
+   "texte": "Case 7 : raconte votre premier souvenir ensemble, en détail.",
+   "jour": 7,
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "avent-008",
+   "texte": "Case 8 : un dîner aux chandelles, même simple.",
+   "jour": 8,
+   "niveau": 1,
+   "tags": [
+    "soiree",
+    "cuisine"
+   ]
+  },
+  {
+   "id": "avent-009",
+   "texte": "Case 9 : un regard de dix secondes, sans parler, sans rire.",
+   "jour": 9,
+   "niveau": 1,
+   "tags": [
+    "regard",
+    "defi"
+   ]
+  },
+  {
+   "id": "avent-010",
+   "texte": "Case 10 : une lettre tendre posée sur l'oreiller.",
+   "jour": 10,
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "lit"
+   ]
+  },
+  {
+   "id": "avent-011",
+   "texte": "Case 11 : un baiser dans le cou, quand il ou elle s'y attend le moins.",
+   "jour": 11,
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "surprise"
+   ]
+  },
+  {
+   "id": "avent-012",
+   "texte": "Case 12 : un bain à deux, bougies et musique douce.",
+   "jour": 12,
+   "niveau": 2,
+   "tags": [
+    "bain",
+    "musique"
+   ]
+  },
+  {
+   "id": "avent-013",
+   "texte": "Case 13 : chuchote trois choses que tu trouves irrésistibles chez lui ou elle.",
+   "jour": 13,
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "toucher"
+   ]
+  },
+  {
+   "id": "avent-014",
+   "texte": "Case 14 : massage des épaules avec une huile tiède.",
+   "jour": 14,
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "avent-015",
+   "texte": "Case 15 : joue à « deux vérités et un mensonge » en version amoureuse.",
+   "jour": 15,
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "humour"
+   ]
+  },
+  {
+   "id": "avent-016",
+   "texte": "Case 16 : un dessert à la cuillère partagé les yeux dans les yeux.",
+   "jour": 16,
+   "niveau": 2,
+   "tags": [
+    "cuisine",
+    "regard"
+   ]
+  },
+  {
+   "id": "avent-017",
+   "texte": "Case 17 : porte la tenue qu'il ou elle préfère, sans rien dire.",
+   "jour": 17,
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "regard"
+   ]
+  },
+  {
+   "id": "avent-018",
+   "texte": "Case 18 : une danse lente, collés l'un à l'autre.",
+   "jour": 18,
+   "niveau": 2,
+   "tags": [
+    "danse",
+    "toucher"
+   ]
+  },
+  {
+   "id": "avent-019",
+   "texte": "Case 19 : un message torride vers midi : « Ce soir. »",
+   "jour": 19,
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "avent-020",
+   "texte": "Case 20 : un jeu de piste de petits mots qui mène jusqu'à la chambre.",
+   "jour": 20,
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "ecriture",
+    "lit"
+   ]
+  },
+  {
+   "id": "avent-021",
+   "texte": "Case 21 : un massage du dos de vingt minutes, en silence.",
+   "jour": 21,
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "avent-022",
+   "texte": "Case 22 : un baiser qui dure, vraiment, jusqu'à ne plus savoir qui l'a commencé.",
+   "jour": 22,
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "avent-023",
+   "texte": "Case 23 : les yeux bandés, devine d'où vient chaque caresse.",
+   "jour": 23,
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "avent-024",
+   "texte": "Case 24 : dis ce que tu as imaginé pour vous ce soir, sans pudeur.",
+   "jour": 24,
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "avent-025",
+   "texte": "Case 25 : un glaçon, un carré de chocolat, un baiser : à toi d'improviser.",
+   "jour": 25,
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "cuisine"
+   ]
+  },
+  {
+   "id": "avent-026",
+   "texte": "Case 26 : une soirée où chaque vêtement ôté mérite un compliment.",
+   "jour": 26,
+   "niveau": 3,
+   "tags": [
+    "tenue",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "avent-027",
+   "texte": "Case 27 : une demi-heure de caresses lentes, sans but précis.",
+   "jour": 27,
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "lit"
+   ]
+  },
+  {
+   "id": "avent-028",
+   "texte": "Case 28 : un strip-tease tendre devant un seul spectateur.",
+   "jour": 28,
+   "niveau": 3,
+   "tags": [
+    "danse",
+    "tenue",
+    "musique"
+   ]
+  },
+  {
+   "id": "avent-029",
+   "texte": "Case 29 : cède ce soir aux envies de ton partenaire, sans condition ni hâte.",
+   "jour": 29,
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "soiree"
+   ]
+  },
+  {
+   "id": "avent-030",
+   "texte": "Case 30 : une nuit à la bougie, sans montre ni téléphone.",
+   "jour": 30,
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "lit"
+   ]
+  },
+  {
+   "id": "avent-031",
+   "texte": "Case 31 : un matin tout en lenteur, avec la promesse d'une année encore plus belle.",
+   "jour": 31,
+   "niveau": 3,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "meta": {
+  "theme": "20 questions coquines : sujets à faire deviner",
+  "prefixe": "vq"
+ },
+ "items": [
+  {
+   "id": "vq-001",
+   "texte": "Un dîner aux chandelles",
+   "categorie": "souvenir",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique"
+  },
+  {
+   "id": "vq-002",
+   "texte": "Une promenade au clair de lune",
+   "categorie": "lieu",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-003",
+   "texte": "Notre première rencontre",
+   "categorie": "souvenir",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique"
+  },
+  {
+   "id": "vq-004",
+   "texte": "Un bouquet de roses",
+   "categorie": "objet",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-005",
+   "texte": "Une plage au coucher du soleil",
+   "categorie": "lieu",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique"
+  },
+  {
+   "id": "vq-006",
+   "texte": "Un slow dans le salon",
+   "categorie": "moment",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-007",
+   "texte": "Un petit-déjeuner au lit",
+   "categorie": "moment",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique"
+  },
+  {
+   "id": "vq-008",
+   "texte": "Une lettre d'amour",
+   "categorie": "objet",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-009",
+   "texte": "Un voyage à Paris",
+   "categorie": "lieu",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique"
+  },
+  {
+   "id": "vq-010",
+   "texte": "Un pique-nique à deux",
+   "categorie": "moment",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-011",
+   "texte": "Une robe élégante",
+   "categorie": "tenue",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique"
+  },
+  {
+   "id": "vq-012",
+   "texte": "Un costume sur mesure",
+   "categorie": "tenue",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-013",
+   "texte": "Un baiser sous la pluie",
+   "categorie": "fantasme",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "romantique"
+  },
+  {
+   "id": "vq-014",
+   "texte": "Un cinéma en plein air",
+   "categorie": "lieu",
+   "niveau": 1,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-015",
+   "texte": "Un bain aux bougies",
+   "categorie": "moment",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-016",
+   "texte": "Un massage à l'huile parfumée",
+   "categorie": "fantasme",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "coquine"
+  },
+  {
+   "id": "vq-017",
+   "texte": "Une tenue de soirée qui fait tourner la tête",
+   "categorie": "tenue",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-018",
+   "texte": "Un week-end à l'hôtel",
+   "categorie": "lieu",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "coquine"
+  },
+  {
+   "id": "vq-019",
+   "texte": "Une danse collée-serrée",
+   "categorie": "moment",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-020",
+   "texte": "Un bar à cocktails sans alcool",
+   "categorie": "lieu",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "coquine"
+  },
+  {
+   "id": "vq-021",
+   "texte": "Un bandeau sur les yeux",
+   "categorie": "fantasme",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-022",
+   "texte": "Un jeu de rôle d'inconnus",
+   "categorie": "fantasme",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "coquine"
+  },
+  {
+   "id": "vq-023",
+   "texte": "Un chocolat à partager",
+   "categorie": "objet",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-024",
+   "texte": "Un premier baiser",
+   "categorie": "souvenir",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "coquine"
+  },
+  {
+   "id": "vq-025",
+   "texte": "Un peignoir en soie",
+   "categorie": "tenue",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-026",
+   "texte": "Un message coquin",
+   "categorie": "moment",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "coquine"
+  },
+  {
+   "id": "vq-027",
+   "texte": "Un voyage sans destination fixée",
+   "categorie": "lieu",
+   "niveau": 2,
+   "tags": [],
+   "ambiance": "love"
+  },
+  {
+   "id": "vq-028",
+   "texte": "Une nuit d'hôtel improvisée",
+   "categorie": "fantasme",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "coquine"
+  },
+  {
+   "id": "vq-029",
+   "texte": "Un strip-tease improvisé",
+   "categorie": "fantasme",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "hot"
+  },
+  {
+   "id": "vq-030",
+   "texte": "Une tenue en dentelle",
+   "categorie": "tenue",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "hot"
+  },
+  {
+   "id": "vq-031",
+   "texte": "Un lit couvert de pétales",
+   "categorie": "lieu",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "coquine"
+  },
+  {
+   "id": "vq-032",
+   "texte": "Une douche à deux qui dure",
+   "categorie": "moment",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "hot"
+  },
+  {
+   "id": "vq-033",
+   "texte": "Un massage qui dérape",
+   "categorie": "fantasme",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "hot"
+  },
+  {
+   "id": "vq-034",
+   "texte": "Un jeu de glaçons",
+   "categorie": "objet",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "coquine"
+  },
+  {
+   "id": "vq-035",
+   "texte": "Un réveil par des baisers",
+   "categorie": "moment",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "hot"
+  },
+  {
+   "id": "vq-036",
+   "texte": "Un week-end sans quitter la chambre",
+   "categorie": "fantasme",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "hot"
+  },
+  {
+   "id": "vq-037",
+   "texte": "Une chemise empruntée",
+   "categorie": "tenue",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "coquine"
+  },
+  {
+   "id": "vq-038",
+   "texte": "Un scénario d'inconnus au bar",
+   "categorie": "fantasme",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "hot"
+  },
+  {
+   "id": "vq-039",
+   "texte": "Un foulard en soie",
+   "categorie": "objet",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "hot"
+  },
+  {
+   "id": "vq-040",
+   "texte": "Une soirée cinéma interrompue",
+   "categorie": "souvenir",
+   "niveau": 3,
+   "tags": [],
+   "ambiance": "coquine"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+  "meta": { "description": "Journal des nouveautés, en français simple. Une entrée par livraison, la plus récente en premier. La première version listée est la version de l'app." },
+  "items": [
+    {
+      "version": "1.5",
+      "titre": "Notre boîte à jouets, et votre avis sur le niveau 4",
+      "points": [
+        "Une boîte à jouets facultative, désactivée au départ : chacun coche chez soi les jouets qu’il possède ou aimerait essayer. Un jouet n’apparaît dans les cartes que si vous l’avez coché tous les deux ; ce que l’autre n’a pas coché ne vous est jamais montré.",
+        "Des cartes adaptées à vos jouets communs, avec des rappels de sécurité sous chaque carte (mot d’arrêt, lubrifiant compatible, nettoyage). Un « dé accessoire » s’ajoute aux dés coquins : il ne tire que des jouets que vous avez cochés tous les deux.",
+        "Les cartes du niveau 4 ont maintenant leurs boutons ♥ / bof / pas pour nous, comme les autres jeux : ils ne servent qu’à ajuster le tirage."
+      ]
+    },
+    {
+      "version": "1.4",
+      "titre": "Une app plus claire, un assistant de démarrage et des ambiances animées",
+      "points": [
+        "Notre coin est rangé : une barre d’onglets en bas (Agenda, Notes, Jeux, Défis, Idées, Réglages) et un seul endroit pour tout régler. Le menu ⋯ est regroupé en quatre rubriques.",
+        "Un bouton « ? » (Comment ça marche ?) explique chaque écran en quelques mots.",
+        "Un assistant de démarrage vous guide : votre code, la phrase secrète du couple, votre niveau de piment et un premier envoi d’essai. Les options sensibles restent désactivées tant que vous ne les activez pas vous-même. Vous pouvez le rouvrir depuis le menu ⋯.",
+        "Des ambiances dessinées dans l’app : un ange pour le romantique, Cupidon pour l’amour et la séduction, un démon pour le hot. Chaque famille de jeux a son petit dieu guide, avec une phrase d’ambiance.",
+        "Les cartes se retournent quand on les tire, et les dés roulent pour de vrai. Tout s’arrête si votre téléphone est réglé sur « réduire les animations »."
+      ]
+    },
+    {
+      "version": "1.3",
+      "titre": "L’app apprend vos goûts, sans rien envoyer nulle part",
+      "points": [
+        "Sous chaque carte, chaque défi et chaque jeu : ♥ On adore, Bof, ou Pas pour nous. Le « pas pour nous » de l’un des deux suffit : l’élément ne revient plus, pour vous deux.",
+        "Les ♥ reviennent un peu plus souvent, les « bof » un peu moins. L’app ne monte jamais d’elle-même le niveau de piment : elle peut seulement vous proposer de redescendre.",
+        "Un nouvel écran « Ce que l’app a retenu » (Notre coin, Jeux) : voir, corriger, tout effacer. Tout reste sur votre téléphone.",
+        "Un bouton « Signaler un problème » prépare un petit message sans aucun contenu personnel ; c’est vous qui décidez de l’envoyer.",
+        "Cet écran « Nouveautés » vous dit ce qui change à chaque mise à jour.",
+        "Le calendrier peut passer à l’année suivante sans rien perdre de vos photos, de vos choix et de vos messages."
+      ]
+    },
+    {
+      "version": "1.2",
+      "titre": "Défis complices et idées à deux",
+      "points": [
+        "Défis complices : chacun reçoit sa mission secrète, révélée à l’heure choisie.",
+        "Idées : notre histoire, nos envies, capsule temporelle, surprise à gratter, compte à rebours, et bien d’autres."
+      ]
+    },
+    {
+      "version": "1.1",
+      "titre": "Notre coin : organiser et jouer",
+      "points": [
+        "Rendez-vous, notes, et un fichier chiffré à échanger avec l’autre.",
+        "Des jeux pour la maison, le lit et l’extérieur, avec un niveau de piment à choisir, toujours le plus prudent des deux."
+      ]
+    },
+    {
+      "version": "1.0",
+      "titre": "Votre calendrier",
+      "points": [
+        "Un calendrier photo, un verrou par code, un album partagé chiffré. Tout fonctionne sans connexion."
+      ]
+    }
+  ]
+}

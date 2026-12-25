@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "theme": "Notre boîte à jouets : catégories génériques",
+    "note": "Catégories seulement, jamais de marque. Chaque personne coche ce qu'elle possède ou aimerait essayer ; un jouet n'apparaît que si les deux l'ont coché. Rappel de sécurité propre à chaque jouet, affiché sous chaque carte. Interdits : étranglement, privation d'air, attaches sans libération rapide, jouets connectés ou pilotés à distance, tiers, sommeil, enregistrement, objets détournés."
+  },
+  "items": [
+    {
+      "id": "bandeau",
+      "nom": "Bandeau",
+      "famille": "sensoriel",
+      "materiau": "tissu",
+      "lubrifiant": "sans",
+      "niveau_min": 3,
+      "mot_arret": true,
+      "rappel": "Un bandeau doux, jamais serré, qui se retire d’un geste. Au mot d’arrêt, on l’enlève tout de suite."
+    },
+    {
+      "id": "plume",
+      "nom": "Plume",
+      "famille": "sensoriel",
+      "materiau": "aucun",
+      "lubrifiant": "sans",
+      "niveau_min": 3,
+      "mot_arret": false,
+      "rappel": "Une plume propre et douce, seulement sur la peau. Si ça chatouille trop, on s’arrête."
+    },
+    {
+      "id": "pinceau-doux",
+      "nom": "Pinceau doux",
+      "famille": "sensoriel",
+      "materiau": "aucun",
+      "lubrifiant": "sans",
+      "niveau_min": 3,
+      "mot_arret": false,
+      "rappel": "Un pinceau souple, propre, réservé à cet usage. Il se lave avant et après, et reste sur la peau."
+    },
+    {
+      "id": "huile-massage",
+      "nom": "Huile de massage",
+      "famille": "massage",
+      "materiau": "huile",
+      "lubrifiant": "sans",
+      "niveau_min": 3,
+      "mot_arret": false,
+      "rappel": "Une huile prévue pour la peau, testée d’abord sur l’avant-bras. Pas sur les muqueuses, et elle abîme le latex des préservatifs."
+    },
+    {
+      "id": "bougie-massage",
+      "nom": "Bougie de massage",
+      "famille": "massage",
+      "materiau": "cire",
+      "lubrifiant": "sans",
+      "niveau_min": 3,
+      "mot_arret": false,
+      "rappel": "Seulement une bougie conçue pour le massage, à cire tiède. Testez la chaleur sur votre poignet, versez de haut, jamais sur les muqueuses, et éteignez la flamme avant de jouer."
+    },
+    {
+      "id": "glacon",
+      "nom": "Glaçon",
+      "famille": "sensoriel",
+      "materiau": "aucun",
+      "lubrifiant": "sans",
+      "niveau_min": 3,
+      "mot_arret": false,
+      "rappel": "Un glaçon toujours en mouvement, jamais immobile sur la peau (risque de brûlure par le froid). Pas sur les muqueuses."
+    },
+    {
+      "id": "gel-massage",
+      "nom": "Gel de massage tiède ou frais",
+      "famille": "massage",
+      "materiau": "aucun",
+      "lubrifiant": "sans",
+      "niveau_min": 3,
+      "mot_arret": false,
+      "rappel": "Testez d’abord une petite touche sur l’avant-bras et attendez. Pas sur les muqueuses ; si ça pique, on rince à l’eau."
+    },
+    {
+      "id": "menottes-liberation-rapide",
+      "nom": "Menottes à libération rapide",
+      "famille": "contrainte",
+      "materiau": "aucun",
+      "lubrifiant": "sans",
+      "niveau_min": 3,
+      "mot_arret": true,
+      "rappel": "Seulement des menottes à libération rapide, avec la clé à portée de main, jamais serrées (deux doigts doivent passer). Au mot d’arrêt, on libère aussitôt. Jamais sans surveillance."
+    },
+    {
+      "id": "vibromasseur",
+      "nom": "Vibromasseur",
+      "famille": "vibration",
+      "materiau": "silicone",
+      "lubrifiant": "eau",
+      "niveau_min": 3,
+      "mot_arret": false,
+      "rappel": "Un vibromasseur conçu pour cet usage, propre, commencé à la plus faible vibration. On le retire au moindre inconfort."
+    },
+    {
+      "id": "masseur-baguette",
+      "nom": "Masseur à baguette",
+      "famille": "vibration",
+      "materiau": "silicone",
+      "lubrifiant": "eau",
+      "niveau_min": 3,
+      "mot_arret": false,
+      "rappel": "Un masseur conçu pour le corps, posé à plat sur la peau, vibration faible au départ. Il se nettoie avant et après."
+    },
+    {
+      "id": "anneau",
+      "nom": "Anneau de plaisir",
+      "famille": "vibration",
+      "materiau": "silicone",
+      "lubrifiant": "eau",
+      "niveau_min": 3,
+      "mot_arret": false,
+      "rappel": "Un anneau conçu pour cet usage, de la bonne taille, jamais trop serré. On ne le garde pas longtemps, et on le retire au moindre inconfort."
+    },
+    {
+      "id": "stimulateur-externe",
+      "nom": "Stimulateur externe",
+      "famille": "vibration",
+      "materiau": "silicone",
+      "lubrifiant": "eau",
+      "niveau_min": 3,
+      "mot_arret": false,
+      "rappel": "Un stimulateur conçu pour l’extérieur du corps, commencé à la plus faible intensité. On arrête si c’est trop fort ou si ça gêne."
+    },
+    {
+      "id": "gode",
+      "nom": "Gode",
+      "famille": "vibration",
+      "materiau": "silicone",
+      "lubrifiant": "eau",
+      "niveau_min": 4,
+      "mot_arret": false,
+      "rappel": "Un gode conçu pour cet usage, propre, avec beaucoup de lubrifiant, introduit lentement. On le retire au moindre inconfort."
+    }
+  ]
+}

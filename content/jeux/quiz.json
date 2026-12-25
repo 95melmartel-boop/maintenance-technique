@@ -1,0 +1,2917 @@
+{
+  "meta": {
+    "theme": "Est-ce que tu me connais ?",
+    "prefixe": "quiz"
+  },
+  "items": [
+    {
+      "id": "quiz-001",
+      "texte": "Quelle est ma couleur préférée ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-002",
+      "texte": "Quel est mon plat réconfort ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-003",
+      "texte": "Quelle chanson me rappelle le plus nous deux ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-004",
+      "texte": "Où rêverais-je de partir en voyage ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-005",
+      "texte": "Quel est mon plus beau souvenir d'enfance ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-006",
+      "texte": "Quel genre de film je choisis quand je suis fatigué(e) ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Comédie",
+        "Romance",
+        "Thriller",
+        "Documentaire"
+      ],
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-007",
+      "texte": "Quelle boisson je commande le plus souvent ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Café",
+        "Thé",
+        "Jus de fruit",
+        "Chocolat chaud"
+      ],
+      "niveau": 1,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-008",
+      "texte": "Quel moment de la journée je préfère ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-009",
+      "texte": "Quelle est ma plus grande peur dans la vie ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-010",
+      "texte": "Quel cadeau me ferait le plus plaisir ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-011",
+      "texte": "Quelle est ma saison préférée ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Printemps",
+        "Été",
+        "Automne",
+        "Hiver"
+      ],
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-012",
+      "texte": "Quel mot doux me fait le plus fondre ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-013",
+      "texte": "Quel est mon dessert favori ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-014",
+      "texte": "Quelle activité me détend le plus ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-015",
+      "texte": "Où est-ce que j'aime le plus recevoir un baiser ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-016",
+      "texte": "Quelle tenue de toi me fait le plus d'effet ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-017",
+      "texte": "Quel type de massage j'apprécie le plus ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Doux et lent",
+        "Appuyé",
+        "À l'huile chaude",
+        "Du bout des doigts"
+      ],
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-018",
+      "texte": "Quel parfum me fait craquer ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-019",
+      "texte": "Quelle ambiance je choisis pour une soirée à deux ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Bougies",
+        "Musique douce",
+        "Lumière tamisée",
+        "Film et plaid"
+      ],
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-020",
+      "texte": "Quel geste de toi me fait frissonner ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-021",
+      "texte": "Quel est le meilleur compliment que tu puisses me faire ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-022",
+      "texte": "Quelle chanson me donne envie de danser avec toi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "danse",
+        "musique"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-023",
+      "texte": "Quel est mon plus grand fantasme romantique ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-024",
+      "texte": "Quel jeu de rôle me ferait sourire ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Inconnus au bar",
+        "Boss et assistant(e)",
+        "Vacanciers",
+        "Détectives"
+      ],
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-025",
+      "texte": "Quelle est ma pièce préférée pour un moment à deux ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Chambre",
+        "Salon",
+        "Salle de bain",
+        "Cuisine"
+      ],
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-026",
+      "texte": "Qu'est-ce que je préfère porter pour dormir ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-027",
+      "texte": "Quel rythme je préfère pour un baiser ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Lent",
+        "Fougueux",
+        "Surprise",
+        "Tendre"
+      ],
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-028",
+      "texte": "Quel défi coquin je relèverais sans hésiter ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-029",
+      "texte": "Où est-ce que j'aime le plus être caressé(e) ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-030",
+      "texte": "Quel mot murmuré me fait perdre mes moyens ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-031",
+      "texte": "Quel scénario brûlant me plairait le plus ce soir ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-032",
+      "texte": "Quelle tenue de toi me ferait perdre le fil ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-033",
+      "texte": "Qu'est-ce qui me trouble le plus chez toi ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Une main",
+        "Un regard",
+        "Une voix",
+        "Un parfum"
+      ],
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-034",
+      "texte": "Quel moment de la nuit je préfère ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Avant de dormir",
+        "En pleine nuit",
+        "Au petit matin",
+        "Au réveil tardif"
+      ],
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-035",
+      "texte": "Quelle est ma zone la plus sensible selon toi ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-036",
+      "texte": "Qu'est-ce que j'aime que tu fasses sans que je le demande ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-037",
+      "texte": "Quel rythme de soirée je préfère pour la nuit ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Très lent",
+        "Progressif",
+        "Spontané",
+        "Intense"
+      ],
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-038",
+      "texte": "Quelle est la chose la plus audacieuse que j'aimerais essayer ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-039",
+      "texte": "Quelle sensation je préfère : chaleur, fraîcheur ou douceur ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Chaleur",
+        "Fraîcheur",
+        "Douceur",
+        "Soie"
+      ],
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-040",
+      "texte": "Quel est le plus beau compliment sensuel que tu puisses me faire ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-041",
+      "texte": "Quelle ambiance sonore me met dans l'ambiance ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-042",
+      "texte": "Quel souvenir intime de nous reste mon préféré ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-043",
+      "texte": "Quel est mon dessert préféré ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-044",
+      "texte": "Quel pays je rêve de visiter avec toi ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-045",
+      "texte": "Quel est mon film préféré de tous les temps ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-046",
+      "texte": "Quelle est ma plus grande peur ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-047",
+      "texte": "Quel est mon petit-déjeuner idéal ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-048",
+      "texte": "Qu'est-ce qui me fait rire à coup sûr ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-049",
+      "texte": "Quel animal je serais, selon toi ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-050",
+      "texte": "Quelle est ma série du moment ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-051",
+      "texte": "Quel est mon premier souvenir de nous deux ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-052",
+      "texte": "Quelle est ma fleur préférée ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-053",
+      "texte": "Quelle chose m'agace le plus chez moi ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-054",
+      "texte": "Quel style de musique j'écoute le plus ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Pop",
+        "Rock",
+        "Rap",
+        "Variété française",
+        "Classique"
+      ],
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-055",
+      "texte": "Quel plat je ne mange jamais ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-056",
+      "texte": "Quelle destination je choisis pour un week-end à deux ?",
+      "type_reponse": "choix",
+      "choix": [
+        "La mer",
+        "La montagne",
+        "La campagne",
+        "Une grande ville"
+      ],
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-057",
+      "texte": "Quel est mon rêve pour dans dix ans ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-058",
+      "texte": "Quelle est ma boisson du soir préférée ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-059",
+      "texte": "Quelle est ma pizza préférée ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-060",
+      "texte": "Quel mot je dis le plus souvent ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-061",
+      "texte": "Quel petit geste du quotidien me touche le plus ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-062",
+      "texte": "Que fais-je en premier en rentrant à la maison ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-063",
+      "texte": "Quel livre ou film m'a le plus marqué(e) ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-064",
+      "texte": "Quelle est ma plus grande qualité selon toi ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-065",
+      "texte": "Quelle est ma ville préférée ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-066",
+      "texte": "Quel jour de la semaine je préfère ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Vendredi",
+        "Samedi",
+        "Dimanche",
+        "Un jour de semaine"
+      ],
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-067",
+      "texte": "Quel genre de balade j'aime le plus ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Au bord de l'eau",
+        "En forêt",
+        "En ville",
+        "En montagne"
+      ],
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-068",
+      "texte": "Qu'est-ce qui me réconforte quand ça ne va pas ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-069",
+      "texte": "Quelle est ma couleur de vêtement favorite ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-070",
+      "texte": "Quel plat je rêve que tu me cuisines ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-071",
+      "texte": "Quelle activité je choisirais pour un dimanche à deux ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-072",
+      "texte": "Quelle est la première chose que j'ai remarquée chez toi ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-073",
+      "texte": "Quelle boisson je commande pour fêter quelque chose ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-074",
+      "texte": "Quelle chanson j'écoute en boucle en ce moment ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-075",
+      "texte": "De quoi suis-je le plus fier(ère) ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-076",
+      "texte": "Quelle surprise me ferait le plus plaisir ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-077",
+      "texte": "Quel fruit je choisis toujours en premier ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-078",
+      "texte": "Quelle est ma tenue de tous les jours préférée ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-079",
+      "texte": "Quel souvenir de vacances me fait encore sourire ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-080",
+      "texte": "Quelle est ma météo idéale pour une journée avec toi ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Grand soleil",
+        "Pluie et câlins",
+        "Neige",
+        "Ciel gris et plaid"
+      ],
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-081",
+      "texte": "Quel est mon petit plaisir du dimanche matin ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-082",
+      "texte": "Quelle chose toute simple me rend heureux(se) ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-083",
+      "texte": "Quel baiser je préfère ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Doux",
+        "Appuyé",
+        "Taquin",
+        "Long"
+      ],
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-084",
+      "texte": "Où j'aime le plus que tu m'embrasses ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Dans le cou",
+        "Sur les lèvres",
+        "Sur les épaules",
+        "Sur le front"
+      ],
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-085",
+      "texte": "Quel est mon geste de séduction préféré ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-086",
+      "texte": "Quel message de toi me fait le plus sourire ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-087",
+      "texte": "Quelle tenue je préfère te voir porter ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-088",
+      "texte": "Quel parfum sur toi me donne envie de te serrer fort ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-089",
+      "texte": "Quelle musique je choisis pour un slow avec toi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-090",
+      "texte": "Quel est mon moment préféré pour les câlins ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Le matin",
+        "Le soir",
+        "Après la douche",
+        "Devant un film"
+      ],
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-091",
+      "texte": "Quelle boisson j'aime partager avec toi, à la lumière des bougies ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-092",
+      "texte": "Quelle surprise de ta part me fait fondre ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-093",
+      "texte": "Quel endroit de mon visage tu préfères embrasser ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-094",
+      "texte": "Quel bain je préfère avec toi ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Chaud et mousseux",
+        "Aux bougies",
+        "Très long",
+        "Avec de la musique"
+      ],
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-095",
+      "texte": "Quel massage je te demande le plus souvent ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-096",
+      "texte": "Quelle phrase me fait rougir ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-097",
+      "texte": "Qu'est-ce que je trouve le plus séduisant chez toi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-098",
+      "texte": "Quel regard de toi me fait craquer ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-099",
+      "texte": "Quelle danse j'aimerais apprendre avec toi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-100",
+      "texte": "Quelle soirée à deux je choisis ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Dîner aux chandelles",
+        "Film sous la couette",
+        "Spa à la maison",
+        "Danse dans le salon"
+      ],
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-101",
+      "texte": "Quelle matière j'aime sentir sur ma peau ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Soie",
+        "Dentelle",
+        "Coton",
+        "Satin"
+      ],
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-102",
+      "texte": "Quel moment de la journée je trouve le plus tendre ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-103",
+      "texte": "Quel petit nom je préfère que tu me donnes ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-104",
+      "texte": "Quelle lettre ou quel mot doux je rêve de recevoir ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "ecriture"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-105",
+      "texte": "Quel jeu à deux me ferait le plus sourire ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-106",
+      "texte": "Qu'est-ce qui me met de bonne humeur au réveil, à tes côtés ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-107",
+      "texte": "Comment j'aime le plus être câliné(e) ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Dans tes bras",
+        "Sur le canapé",
+        "Sous la couette",
+        "Allongé(e) sur toi"
+      ],
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-108",
+      "texte": "Quelle lumière je préfère pour une soirée intime ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Des bougies",
+        "Des guirlandes",
+        "Une lampe tamisée",
+        "Le noir total"
+      ],
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-109",
+      "texte": "Quel est mon plus beau souvenir de nos débuts ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-110",
+      "texte": "Quelle chanson me rappelle notre premier baiser ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-111",
+      "texte": "Quel détail de ton look me plaît le plus ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-112",
+      "texte": "Quel cadeau un peu coquin je rêve de recevoir ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-113",
+      "texte": "Quel jeu de séduction je préfère ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Les regards",
+        "Les messages",
+        "Les gestes",
+        "Les mots doux"
+      ],
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-114",
+      "texte": "Quel moment de complicité avec toi je préfère ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-115",
+      "texte": "Quelle gourmandise j'aimerais goûter avec toi, bougies allumées ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-116",
+      "texte": "Quelle mise en scène je choisis pour un rendez-vous surprise ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-117",
+      "texte": "Quel déguisement me ferait craquer pour un jeu de rôle ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-118",
+      "texte": "Quelle tenue de nuit je préfère sur toi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-119",
+      "texte": "Quelle caresse me fait fondre ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-120",
+      "texte": "Quel compliment sur mon allure me touche le plus ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-121",
+      "texte": "Quel geste tendre je veux après une mauvaise journée ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-122",
+      "texte": "Quelle ambiance je choisis pour un massage ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Musique douce",
+        "Silence",
+        "Bougies",
+        "Huile chaude"
+      ],
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-123",
+      "texte": "Qu'est-ce que j'aime que tu me murmures à l'oreille ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-124",
+      "texte": "Quel moment de la nuit je préfère pour qu'on s'abandonne ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Dès le coucher",
+        "Au milieu de la nuit",
+        "Au petit matin",
+        "L'après-midi"
+      ],
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-125",
+      "texte": "Quelle tenue de lingerie ou quel sous-vêtement me ferait le plus d'effet sur toi ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-126",
+      "texte": "Quelle zone je préfère que tu embrasses lentement ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-127",
+      "texte": "Quelle ambiance je veux pour une nuit torride ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Lumière tamisée",
+        "Bougies",
+        "Noir total",
+        "Musique sensuelle"
+      ],
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-128",
+      "texte": "Comment j'aime être réveillé(e) en douceur ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-129",
+      "texte": "Quel rythme je préfère ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Lent",
+        "Intense",
+        "Tantôt l'un, tantôt l'autre",
+        "Selon l'envie"
+      ],
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-130",
+      "texte": "Quel massage sensuel me ferait fondre ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-131",
+      "texte": "Quelle fantaisie je t'avouerais à voix basse ce soir ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-132",
+      "texte": "Quel mot je préfère entendre quand on se rapproche ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-133",
+      "texte": "Qu'est-ce que je préfère ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Prendre l'initiative",
+        "Me laisser faire",
+        "Un peu des deux",
+        "Ça dépend de la soirée"
+      ],
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-134",
+      "texte": "Quelle musique je mets pour une soirée sensuelle ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-135",
+      "texte": "Quel effleurement sur ma peau me fait frissonner le plus ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-136",
+      "texte": "Quel jeu de séduction me ferait craquer en tête-à-tête ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-137",
+      "texte": "Quel parfum ou quelle huile je choisis pour un moment sensuel ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-138",
+      "texte": "Qu'est-ce qui me donne envie de toi à coup sûr ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-139",
+      "texte": "Quel est mon souvenir le plus brûlant de nous ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-140",
+      "texte": "Quel rôle j'aimerais jouer ce soir ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-141",
+      "texte": "Quelle sensation me fait le plus de bien ?",
+      "type_reponse": "choix",
+      "choix": [
+        "La chaleur",
+        "La fraîcheur",
+        "Une plume",
+        "L'huile tiède"
+      ],
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-142",
+      "texte": "Quel moment sous l'eau à deux me fait craquer ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Une douche à deux",
+        "Un bain moussant",
+        "Un bain aux bougies"
+      ],
+      "niveau": 3,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-143",
+      "texte": "Quelle partie de ta tenue j'aimerais que tu retires en dernier ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-144",
+      "texte": "Qu'est-ce que je préfère en premier ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Te regarder",
+        "Te toucher",
+        "Te faire patienter",
+        "Me laisser surprendre"
+      ],
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-145",
+      "texte": "Quelle caresse j'attends sans oser la demander ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-146",
+      "texte": "Quel mot je n'ose pas dire mais que j'aimerais entendre ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-147",
+      "texte": "Quel moment de la soirée est mon préféré ?",
+      "type_reponse": "choix",
+      "choix": [
+        "L'attente",
+        "Le début",
+        "Le point culminant",
+        "L'après"
+      ],
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-148",
+      "texte": "Quelle lumière me rend le plus audacieux(se) ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-149",
+      "texte": "Quel cadeau très intime j'aimerais recevoir ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-150",
+      "texte": "Comment j'aime me blottir après une nuit torride ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Sur ton torse",
+        "Dans tes bras",
+        "Dos contre toi",
+        "Face à face"
+      ],
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-151",
+      "texte": "Quel moment de tendresse j'aime juste après ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-152",
+      "texte": "Quel jeu de rôle me rendrait impatient(e) ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-153",
+      "texte": "Quel défi à deux me ferait rougir mais sourire ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-154",
+      "texte": "Quelle sensation je préfère sur la nuque ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Un souffle",
+        "Un baiser",
+        "Une main",
+        "Une mèche de cheveux"
+      ],
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-155",
+      "texte": "Quelle phrase de toi fait monter la température ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-156",
+      "texte": "Quelle tenue me met le plus en confiance pour te séduire ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-157",
+      "texte": "Quelle pièce de la maison j'aimerais transformer en cocon torride ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-158",
+      "texte": "Quel jeu d'avant-soirée je préfère ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Un massage",
+        "Des regards",
+        "Des mots doux",
+        "Des baisers"
+      ],
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-159",
+      "texte": "Quel souvenir de nous deux me fait encore sourire en secret ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-160",
+      "texte": "Quelle surprise sensuelle me ferait fondre ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-161",
+      "texte": "Quelle ambiance je veux pour notre prochain week-end intime ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-162",
+      "texte": "Qu'est-ce que j'aimerais te faire deviner les yeux fermés ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-163",
+      "texte": "Quel plat je prépare pour impressionner ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-164",
+      "texte": "Quel est mon endroit préféré chez nous ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-165",
+      "texte": "Quel artiste je pourrais écouter toute la journée ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-166",
+      "texte": "Quelle ville j'aimerais visiter en premier avec toi ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-167",
+      "texte": "Quel est mon plus grand défaut selon moi ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-168",
+      "texte": "Quelle série je regarderais en boucle ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-169",
+      "texte": "Quel fruit je préfère ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-170",
+      "texte": "Quel métier j'aurais rêvé de faire enfant ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-171",
+      "texte": "Quel café ou thé je commande d'habitude ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-172",
+      "texte": "Quel est mon moyen de transport préféré ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Le train",
+        "L'avion",
+        "La voiture",
+        "Le vélo"
+      ],
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-173",
+      "texte": "Quel est mon sport préféré à regarder ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-174",
+      "texte": "Quelle est ma plus grande manie ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-175",
+      "texte": "Quel est mon fromage préféré ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-176",
+      "texte": "De quoi ai-je le plus peur ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-177",
+      "texte": "Quelle chanson me met de bonne humeur ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-178",
+      "texte": "Quel est mon film d'enfance préféré ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-179",
+      "texte": "Quel jeu de société je choisis toujours ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-180",
+      "texte": "Quel souvenir de voyage je garde précieusement ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-181",
+      "texte": "Quelle est ma matière préférée à l'école ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-182",
+      "texte": "Quelle cuisine du monde je préfère ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Italienne",
+        "Asiatique",
+        "Française",
+        "Mexicaine"
+      ],
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-183",
+      "texte": "Quel est mon plus vieux souvenir ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-184",
+      "texte": "Quel est mon surnom d'enfance ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-185",
+      "texte": "Quelle personne m'inspire le plus ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-186",
+      "texte": "Quel est mon goût de glace préféré ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-187",
+      "texte": "Où est-ce que je rêve de vivre ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-188",
+      "texte": "Quel est mon moment de calme préféré ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-189",
+      "texte": "Quelle blague me fait toujours rire ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-190",
+      "texte": "Quel bonbon ou quelle gourmandise je ne refuse jamais ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-191",
+      "texte": "Quelle est ma plus belle photo de nous ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-192",
+      "texte": "Quel instrument j'aimerais savoir jouer ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-193",
+      "texte": "Quelle est ma tenue de détente préférée ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-194",
+      "texte": "Quel est le premier mot doux que je t'ai dit ?",
+      "type_reponse": "libre",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-195",
+      "texte": "Quelle activité je choisis pendant des vacances ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Plage",
+        "Randonnée",
+        "Visites",
+        "Repos total"
+      ],
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "quiz-196",
+      "texte": "Quel moment de la soirée je trouve le plus romantique ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-197",
+      "texte": "Quel détail de ton visage je préfère ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-198",
+      "texte": "Quel type de baiser me rend tout chose ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-199",
+      "texte": "Quelle tenue je préfère voir sur toi pour sortir ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-200",
+      "texte": "Quelle phrase me fait fondre au réveil ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-201",
+      "texte": "Quelle odeur me rappelle toi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-202",
+      "texte": "Quelle danse je voudrais faire avec toi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-203",
+      "texte": "Quelle zone j'aime que tu masses en premier ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-204",
+      "texte": "Quelle soirée j'aimerais que tu organises pour moi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-205",
+      "texte": "Quelle surprise me ferait fondre ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-206",
+      "texte": "Quel bain j'imagine avec toi ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Mousse et bougies",
+        "Eau chaude et musique",
+        "Bain de minuit",
+        "Douche à deux"
+      ],
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-207",
+      "texte": "Quel est mon moment préféré pour un câlin au lit ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Le matin",
+        "Le soir",
+        "L'après-midi",
+        "Au milieu de la nuit"
+      ],
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-208",
+      "texte": "Quel petit message de toi j'attends le plus ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-209",
+      "texte": "Quel dessert je voudrais partager avec toi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-210",
+      "texte": "Quelle chanson me donne envie de t'embrasser ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-211",
+      "texte": "Quel contact de ta peau je préfère ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-212",
+      "texte": "Quel regard me fait sourire malgré moi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-213",
+      "texte": "Quel déguisement léger j'aimerais voir sur toi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-214",
+      "texte": "Quel défi coquin je propose en premier ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-215",
+      "texte": "Quel vêtement de moi tu aimes le plus ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-216",
+      "texte": "Quel souvenir de nous deux me fait rougir ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-217",
+      "texte": "Quel repas romantique je rêve de partager ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-218",
+      "texte": "Quel lieu romantique j'aimerais visiter avec toi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-219",
+      "texte": "Quel côté du lit je préfère ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-220",
+      "texte": "Quel compliment me touche le plus venant de toi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-221",
+      "texte": "Quelle caresse je préfère sur mon visage ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-222",
+      "texte": "Quelle boisson j'aimerais partager avec toi aux chandelles ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-223",
+      "texte": "Quelle ambiance je préfère pour une soirée romantique ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Jazz et bougies",
+        "Cinéma et plaid",
+        "Danse et lumières",
+        "Silence et étoiles"
+      ],
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-224",
+      "texte": "Quelle matière de vêtement j'aime sentir contre moi ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-225",
+      "texte": "Quel mot doux j'aimerais lire sur un papier caché ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "ecriture"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-226",
+      "texte": "Quelle petite attention me fait chavirer ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-227",
+      "texte": "Quelle chanson j'aimerais que tu me dédies ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-228",
+      "texte": "Quelle musique j'aimerais pour notre prochain slow ?",
+      "type_reponse": "libre",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "quiz-229",
+      "texte": "Quel mot doux très osé me ferait rougir ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-230",
+      "texte": "Quelle zone de mon cou j'aime que tu embrasses ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-231",
+      "texte": "Quel moment au lit j'attends avec impatience ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-232",
+      "texte": "Quelle tenue de nuit me met le plus à l'aise pour te séduire ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-233",
+      "texte": "Quelle huile de massage je préfère ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Vanille",
+        "Monoï",
+        "Lavande",
+        "Ylang-ylang"
+      ],
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-234",
+      "texte": "Quel scénario sensuel me ferait sourire et rougir ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-235",
+      "texte": "Quelle caresse me fait fermer les yeux ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-236",
+      "texte": "Quel rythme je préfère quand on se rapproche ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-237",
+      "texte": "Quelle nuit de nous deux m'a le plus marqué(e) ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-238",
+      "texte": "Quelle ambiance je préfère pour une nuit torride ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-239",
+      "texte": "Quelle phrase j'aimerais t'entendre murmurer ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-240",
+      "texte": "Quel type de massage je rêve que tu me fasses ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-241",
+      "texte": "Quelle partie de ton corps me fait le plus craquer ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-242",
+      "texte": "Quel défi sensuel je relèverais ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-243",
+      "texte": "Quel moment après un câlin brûlant je préfère ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-244",
+      "texte": "Quel effleurement me fait frissonner ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-245",
+      "texte": "Quelle douche à deux me fait le plus rêver ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-246",
+      "texte": "Quelle surprise très intime me ferait fondre ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-247",
+      "texte": "Quel sous-vêtement j'aime te voir porter ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-248",
+      "texte": "Quelle sensation me fait fermer les yeux ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-249",
+      "texte": "Quel secret je t'avouerais à l'oreille ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-250",
+      "texte": "Quelle musique sensuelle me met dans l'ambiance ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-251",
+      "texte": "Quel réveil sensuel j'imagine ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-252",
+      "texte": "Quel rôle j'aimerais jouer pour une soirée ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-253",
+      "texte": "Quel est mon moment préféré d'une soirée torride ?",
+      "type_reponse": "choix",
+      "choix": [
+        "L'attente",
+        "Les premiers baisers",
+        "Le point culminant",
+        "Les câlins d'après"
+      ],
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-254",
+      "texte": "Quel endroit de mon corps j'aimerais que tu embrasses lentement ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-255",
+      "texte": "Quel mot j'aimerais que tu me répètes ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-256",
+      "texte": "Quelle position je préfère pour un câlin intense ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-257",
+      "texte": "Quel regard de toi me donne chaud ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-258",
+      "texte": "Quelle durée j'imagine pour une nuit idéale ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-259",
+      "texte": "Quel cadeau sensuel je rêve de recevoir ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-260",
+      "texte": "Qu'est-ce que je préfère : un baiser fougueux ou une caresse lente ?",
+      "type_reponse": "choix",
+      "choix": [
+        "Un baiser fougueux",
+        "Une caresse lente",
+        "Les deux",
+        "Ça dépend du moment"
+      ],
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "quiz-261",
+      "texte": "Quel souvenir coquin de nous deux me fait sourire en secret ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "quiz-262",
+      "texte": "Quelle surprise au lit me ferait craquer ?",
+      "type_reponse": "libre",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    }
+  ]
+}

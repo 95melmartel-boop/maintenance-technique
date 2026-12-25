@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "theme": "modèles de compte à rebours (doux, rien d'explicite)"
+ },
+ "items": [
+  {
+   "id": "cr-001",
+   "titre": "7 jours avant une date",
+   "cases": [
+    "Un petit mot glissé là où il sera trouvé.",
+    "Une chanson à écouter en pensant à nous.",
+    "Un souvenir de nous deux, raconté en une phrase.",
+    "Ce que j'aime dans ton sourire.",
+    "Un projet pour nous deux, rien que nous.",
+    "Le programme d'une soirée douce.",
+    "C'est demain : prépare-toi à être gâté(e)."
+   ]
+  },
+  {
+   "id": "cr-002",
+   "titre": "14 jours avant la Saint-Valentin ou un voyage",
+   "cases": [
+    "Un compliment inattendu.",
+    "Une photo de souvenir à retrouver ensemble.",
+    "Un mot doux à lire à voix haute.",
+    "Une chanson dédiée.",
+    "Une promesse de câlin.",
+    "Un souvenir de notre première rencontre.",
+    "Une attention pour demain matin.",
+    "Une danse lente, ce soir, dans le salon.",
+    "Un massage des mains, pour toi.",
+    "Un dîner préparé par moi.",
+    "Un secret que je n'ai jamais dit.",
+    "Un regard qui dure trois secondes de plus.",
+    "Ce que je prépare pour le grand jour.",
+    "Le jour J : tout ce que j'attendais de partager avec toi."
+   ]
+  }
+ ]
+}

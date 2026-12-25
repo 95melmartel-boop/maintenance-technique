@@ -1,0 +1,252 @@
+{
+ "meta": {
+  "theme": "signaux",
+  "description": "Signaux envoyés à l'autre",
+  "total": 26
+ },
+ "items": [
+  {
+   "id": "sig-001",
+   "texte": "J'ai envie d'un câlin, là, maintenant.",
+   "ton": "tendre",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "sig-002",
+   "texte": "Tu me manques.",
+   "ton": "tendre",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "sig-003",
+   "texte": "Ce soir… prépare-toi.",
+   "ton": "joueur",
+   "niveau": 2,
+   "tags": [
+    "surprise"
+   ]
+  },
+  {
+   "id": "sig-004",
+   "texte": "Je pense à toi, doucement.",
+   "ton": "tendre",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "sig-005",
+   "texte": "Viens me retrouver, j'ai une idée.",
+   "ton": "joueur",
+   "niveau": 2,
+   "tags": [
+    "surprise"
+   ]
+  },
+  {
+   "id": "sig-006",
+   "texte": "Tu as de la chance, j'ai le sourire ce soir.",
+   "ton": "joueur",
+   "niveau": 2,
+   "tags": [
+    "humour"
+   ]
+  },
+  {
+   "id": "sig-007",
+   "texte": "Je voudrais être dans tes bras.",
+   "ton": "tendre",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "sig-008",
+   "texte": "Pose ton téléphone et regarde-moi.",
+   "ton": "joueur",
+   "niveau": 2,
+   "tags": [
+    "regard"
+   ]
+  },
+  {
+   "id": "sig-009",
+   "texte": "J'ai pensé à toi dans des endroits très inattendus.",
+   "ton": "joueur",
+   "niveau": 2,
+   "tags": [
+    "humour",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "sig-010",
+   "texte": "Aujourd'hui, j'ai envie de te dévorer… de baisers.",
+   "ton": "joueur",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "humour"
+   ]
+  },
+  {
+   "id": "sig-011",
+   "texte": "Dépêche-toi de rentrer, j'ai des projets.",
+   "ton": "brulant",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "sig-012",
+   "texte": "J'ai envie de toi, tout simplement.",
+   "ton": "brulant",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "sig-013",
+   "texte": "Ton sourire d'hier me hante encore.",
+   "ton": "tendre",
+   "niveau": 1,
+   "tags": [
+    "regard"
+   ]
+  },
+  {
+   "id": "sig-014",
+   "texte": "Ce soir, je t'attends à la maison, rien de plus à porter que ton sourire.",
+   "ton": "brulant",
+   "niveau": 3,
+   "tags": [
+    "tenue",
+    "surprise"
+   ]
+  },
+  {
+   "id": "sig-015",
+   "texte": "Je t'emmène où tu veux, il suffit de me le demander.",
+   "ton": "joueur",
+   "niveau": 2,
+   "tags": [
+    "voyage",
+    "surprise"
+   ]
+  },
+  {
+   "id": "sig-016",
+   "texte": "Je voudrais te serrer très fort une heure.",
+   "ton": "tendre",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "sig-017",
+   "texte": "Tes mains me manquent.",
+   "ton": "brulant",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "sig-018",
+   "texte": "Mon cœur bat plus vite quand je lis ton prénom.",
+   "ton": "tendre",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "sig-019",
+   "texte": "Je t'ai gardé(e) une soirée entière.",
+   "ton": "joueur",
+   "niveau": 2,
+   "tags": [
+    "soiree",
+    "surprise"
+   ]
+  },
+  {
+   "id": "sig-020",
+   "texte": "Ne fais aucun projet pour ce soir.",
+   "ton": "brulant",
+   "niveau": 3,
+   "tags": [
+    "surprise",
+    "soiree"
+   ]
+  },
+  {
+   "id": "sig-021",
+   "texte": "Un baiser, c'est tout ce que je demande. Pour commencer.",
+   "ton": "joueur",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "humour"
+   ]
+  },
+  {
+   "id": "sig-022",
+   "texte": "Je suis fou / folle de toi, en toute discrétion.",
+   "ton": "brulant",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "sig-023",
+   "texte": "Merci d'être toi, simplement.",
+   "ton": "tendre",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "sig-024",
+   "texte": "J'ai pris de l'avance : tout est prêt pour toi à la maison.",
+   "ton": "joueur",
+   "niveau": 2,
+   "tags": [
+    "surprise"
+   ]
+  },
+  {
+   "id": "sig-025",
+   "texte": "Je veux sentir ta peau contre la mienne.",
+   "ton": "brulant",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "sig-026",
+   "texte": "Pense à moi, je pense à toi.",
+   "ton": "tendre",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  }
+ ]
+}

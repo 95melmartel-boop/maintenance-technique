@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "theme": "décors d'histoire à quatre mains"
+ },
+ "items": [
+  {
+   "id": "decor-001",
+   "texte": "Un train de nuit qui traverse les montagnes, un compartiment pour deux."
+  },
+  {
+   "id": "decor-002",
+   "texte": "Un hôtel au bord d'un lac, hors saison, où la pluie ne cesse pas."
+  },
+  {
+   "id": "decor-003",
+   "texte": "Une petite maison de pêcheur au bout d'une jetée, un soir de tempête."
+  },
+  {
+   "id": "decor-004",
+   "texte": "Une librairie qui ferme tard, et deux clients qui ne veulent pas partir."
+  },
+  {
+   "id": "decor-005",
+   "texte": "Un jardin d'été, une longue table, la nuit qui tombe."
+  },
+  {
+   "id": "decor-006",
+   "texte": "Un bateau à quai, un carnet de voyage, une lanterne."
+  },
+  {
+   "id": "decor-007",
+   "texte": "Un chalet isolé, la neige a tout recouvert."
+  },
+  {
+   "id": "decor-008",
+   "texte": "Un vieux cinéma de quartier, la dernière séance, deux fauteuils au fond."
+  }
+ ]
+}

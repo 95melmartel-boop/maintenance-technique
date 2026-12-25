@@ -1,0 +1,1595 @@
+{
+  "meta": {
+    "theme": "Tu préfères…",
+    "prefixe": "pref"
+  },
+  "items": [
+    {
+      "id": "pref-001",
+      "texte": "Tu préfères un dîner aux chandelles à la maison ou un pique-nique au coucher du soleil ?",
+      "choix_a": "un dîner aux chandelles à la maison",
+      "choix_b": "un pique-nique au coucher du soleil",
+      "niveau": 1,
+      "tags": [
+        "cuisine",
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-002",
+      "texte": "Tu préfères une lettre d'amour écrite à la main ou une chanson composée pour toi ?",
+      "choix_a": "une lettre d'amour écrite à la main",
+      "choix_b": "une chanson composée pour toi",
+      "niveau": 1,
+      "tags": [
+        "ecriture",
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-003",
+      "texte": "Tu préfères une balade main dans la main sous la pluie ou une soirée blottis sous un plaid ?",
+      "choix_a": "une balade main dans la main sous la pluie",
+      "choix_b": "une soirée blottis sous un plaid",
+      "niveau": 1,
+      "tags": [
+        "exterieur",
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-004",
+      "texte": "Tu préfères revoir le lieu de notre premier rendez-vous ou découvrir ensemble un lieu inconnu ?",
+      "choix_a": "revoir le lieu de notre premier rendez-vous",
+      "choix_b": "découvrir ensemble un lieu inconnu",
+      "niveau": 1,
+      "tags": [
+        "souvenirs",
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-005",
+      "texte": "Tu préfères un petit-déjeuner au lit ou un brunch en terrasse à deux ?",
+      "choix_a": "un petit-déjeuner au lit",
+      "choix_b": "un brunch en terrasse à deux",
+      "niveau": 1,
+      "tags": [
+        "cuisine",
+        "lit"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-006",
+      "texte": "Tu préfères une danse lente dans la cuisine ou un film romantique serrés l'un contre l'autre ?",
+      "choix_a": "une danse lente dans la cuisine",
+      "choix_b": "un film romantique serrés l'un contre l'autre",
+      "niveau": 1,
+      "tags": [
+        "danse",
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-007",
+      "texte": "Tu préfères recevoir un bouquet surprise ou recevoir un mot doux caché chaque jour ?",
+      "choix_a": "recevoir un bouquet surprise",
+      "choix_b": "recevoir un mot doux caché chaque jour",
+      "niveau": 1,
+      "tags": [
+        "cadeau",
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-008",
+      "texte": "Tu préfères regarder les étoiles ensemble ou regarder un lever de soleil ensemble ?",
+      "choix_a": "regarder les étoiles ensemble",
+      "choix_b": "regarder un lever de soleil ensemble",
+      "niveau": 1,
+      "tags": [
+        "regard",
+        "exterieur"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-009",
+      "texte": "Tu préfères un week-end à la mer ou un week-end à la montagne ?",
+      "choix_a": "un week-end à la mer",
+      "choix_b": "un week-end à la montagne",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-010",
+      "texte": "Tu préfères un album photo de nos souvenirs ou une vidéo-souvenir de nos meilleurs moments ?",
+      "choix_a": "un album photo de nos souvenirs",
+      "choix_b": "une vidéo-souvenir de nos meilleurs moments",
+      "niveau": 1,
+      "tags": [
+        "souvenirs",
+        "cadeau"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-011",
+      "texte": "Tu préfères cuisiner ensemble un plat de fête ou se laisser servir un repas surprise ?",
+      "choix_a": "cuisiner ensemble un plat de fête",
+      "choix_b": "se laisser servir un repas surprise",
+      "niveau": 1,
+      "tags": [
+        "cuisine",
+        "surprise"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-012",
+      "texte": "Tu préfères un massage des épaules après une longue journée ou un câlin silencieux de dix minutes ?",
+      "choix_a": "un massage des épaules après une longue journée",
+      "choix_b": "un câlin silencieux de dix minutes",
+      "niveau": 1,
+      "tags": [
+        "massage",
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-013",
+      "texte": "Tu préfères se dire trois qualités chaque soir ou se raconter un souvenir préféré chaque soir ?",
+      "choix_a": "se dire trois qualités chaque soir",
+      "choix_b": "se raconter un souvenir préféré chaque soir",
+      "niveau": 1,
+      "tags": [
+        "mots-doux",
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-014",
+      "texte": "Tu préfères une soirée jeux de société en tête-à-tête ou une soirée à écouter nos vieux disques ?",
+      "choix_a": "une soirée jeux de société en tête-à-tête",
+      "choix_b": "une soirée à écouter nos vieux disques",
+      "niveau": 1,
+      "tags": [
+        "soiree",
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-015",
+      "texte": "Tu préfères un bain à deux aux bougies ou une douche en duo ?",
+      "choix_a": "un bain à deux aux bougies",
+      "choix_b": "une douche en duo",
+      "niveau": 2,
+      "tags": [
+        "bain",
+        "sensoriel"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-016",
+      "texte": "Tu préfères un massage à l'huile parfumée ou un massage avec une plume ?",
+      "choix_a": "un massage à l'huile parfumée",
+      "choix_b": "un massage avec une plume",
+      "niveau": 2,
+      "tags": [
+        "massage",
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-017",
+      "texte": "Tu préfères un jeu de rôle séducteur ou une soirée déguisés ?",
+      "choix_a": "un jeu de rôle séducteur",
+      "choix_b": "une soirée déguisés",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role",
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-018",
+      "texte": "Tu préfères danser collés sur une musique lente ou danser en rythme sur un tube joyeux ?",
+      "choix_a": "danser collés sur une musique lente",
+      "choix_b": "danser en rythme sur un tube joyeux",
+      "niveau": 2,
+      "tags": [
+        "danse",
+        "musique"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-020",
+      "texte": "Tu préfères une tenue élégante qui fait tourner les têtes ou une tenue décontractée mais qui te rend irrésistible ?",
+      "choix_a": "une tenue élégante qui fait tourner les têtes",
+      "choix_b": "une tenue décontractée mais qui te rend irrésistible",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-021",
+      "texte": "Tu préfères un message coquin en pleine journée ou une surprise coquine en rentrant ?",
+      "choix_a": "un message coquin en pleine journée",
+      "choix_b": "une surprise coquine en rentrant",
+      "niveau": 2,
+      "tags": [
+        "mots-doux",
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-022",
+      "texte": "Tu préfères un dîner où l'on se nourrit à tour de rôle ou un dessert partagé à la même cuillère ?",
+      "choix_a": "un dîner où l'on se nourrit à tour de rôle",
+      "choix_b": "un dessert partagé à la même cuillère",
+      "niveau": 2,
+      "tags": [
+        "cuisine",
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-023",
+      "texte": "Tu préfères une chasse au trésor dans l'appartement ou un escape game maison pour deux ?",
+      "choix_a": "une chasse au trésor dans l'appartement",
+      "choix_b": "un escape game maison pour deux",
+      "niveau": 2,
+      "tags": [
+        "defi",
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-024",
+      "texte": "Tu préfères se faire des câlins devant la cheminée ou se faire des câlins sous la couette ?",
+      "choix_a": "se faire des câlins devant la cheminée",
+      "choix_b": "se faire des câlins sous la couette",
+      "niveau": 2,
+      "tags": [
+        "toucher",
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-025",
+      "texte": "Tu préfères un cocktail sans alcool façon duo ou un chocolat chaud à partager ?",
+      "choix_a": "un cocktail sans alcool façon duo",
+      "choix_b": "un chocolat chaud à partager",
+      "niveau": 2,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-026",
+      "texte": "Tu préfères une lettre aux sous-entendus appuyés ou un texto aux sous-entendus appuyés ?",
+      "choix_a": "une lettre aux sous-entendus appuyés",
+      "choix_b": "un texto aux sous-entendus appuyés",
+      "niveau": 2,
+      "tags": [
+        "ecriture",
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-027",
+      "texte": "Tu préfères un baiser volé dans la cuisine ou un baiser passionné au réveil ?",
+      "choix_a": "un baiser volé dans la cuisine",
+      "choix_b": "un baiser passionné au réveil",
+      "niveau": 2,
+      "tags": [
+        "toucher",
+        "lit"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-028",
+      "texte": "Tu préfères jouer à un jeu de cartes avec gages tendres ou jouer à vérité tendre ou action ?",
+      "choix_a": "jouer à un jeu de cartes avec gages tendres",
+      "choix_b": "jouer à vérité tendre ou action",
+      "niveau": 2,
+      "tags": [
+        "defi",
+        "humour"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-029",
+      "texte": "Tu préfères un strip-tease lent devant toi ou un strip-tease maladroit et très drôle ?",
+      "choix_a": "un strip-tease lent devant toi",
+      "choix_b": "un strip-tease maladroit et très drôle",
+      "niveau": 3,
+      "tags": [
+        "danse",
+        "humour"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-030",
+      "texte": "Tu préfères un massage qui se prolonge très tard ou une nuit entière sans parler, juste les gestes ?",
+      "choix_a": "un massage qui se prolonge très tard",
+      "choix_b": "une nuit entière sans parler, juste les gestes",
+      "niveau": 3,
+      "tags": [
+        "massage",
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-031",
+      "texte": "Tu préfères des baisers dans le cou ou des baisers au creux des reins ?",
+      "choix_a": "des baisers dans le cou",
+      "choix_b": "des baisers au creux des reins",
+      "niveau": 3,
+      "tags": [
+        "toucher",
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-032",
+      "texte": "Tu préfères une tenue en dentelle surprise ou une chemise de toi portée juste comme ça ?",
+      "choix_a": "une tenue en dentelle surprise",
+      "choix_b": "une chemise de toi portée juste comme ça",
+      "niveau": 3,
+      "tags": [
+        "tenue",
+        "surprise"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-033",
+      "texte": "Tu préfères se laisser mener les yeux bandés ou mener l'autre les yeux bandés ?",
+      "choix_a": "se laisser mener les yeux bandés",
+      "choix_b": "mener l'autre les yeux bandés",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role",
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-034",
+      "texte": "Tu préfères une douche à deux qui s'éternise ou un bain mousseux qui s'éternise ?",
+      "choix_a": "une douche à deux qui s'éternise",
+      "choix_b": "un bain mousseux qui s'éternise",
+      "niveau": 3,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-035",
+      "texte": "Tu préfères des chuchotements tout près de l'oreille ou des messages enflammés avant la soirée ?",
+      "choix_a": "des chuchotements tout près de l'oreille",
+      "choix_b": "des messages enflammés avant la soirée",
+      "niveau": 3,
+      "tags": [
+        "mots-doux",
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-036",
+      "texte": "Tu préfères un jeu de glaçons et de chaleur ou un jeu de chocolat fondu ?",
+      "choix_a": "un jeu de glaçons et de chaleur",
+      "choix_b": "un jeu de chocolat fondu",
+      "niveau": 3,
+      "tags": [
+        "sensoriel",
+        "cuisine"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-037",
+      "texte": "Tu préfères jouer le séducteur ou la séductrice d'un soir ou jouer l'inconnu(e) du bar ?",
+      "choix_a": "jouer le séducteur ou la séductrice d'un soir",
+      "choix_b": "jouer l'inconnu(e) du bar",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-038",
+      "texte": "Tu préfères une soirée lente et patiente ou une soirée spontanée et fougueuse ?",
+      "choix_a": "une soirée lente et patiente",
+      "choix_b": "une soirée spontanée et fougueuse",
+      "niveau": 3,
+      "tags": [
+        "soiree",
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-039",
+      "texte": "Tu préfères réveiller l'autre en douceur ou être réveillé(e) en douceur ?",
+      "choix_a": "réveiller l'autre en douceur",
+      "choix_b": "être réveillé(e) en douceur",
+      "niveau": 3,
+      "tags": [
+        "lit",
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-040",
+      "texte": "Tu préfères prendre les commandes ce soir ou laisser l'autre décider de tout ce soir ?",
+      "choix_a": "prendre les commandes ce soir",
+      "choix_b": "laisser l'autre décider de tout ce soir",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role",
+        "defi"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-041",
+      "texte": "Tu préfères une nuit d'hôtel improvisée ou une nuit à la maison avec toutes les bougies allumées ?",
+      "choix_a": "une nuit d'hôtel improvisée",
+      "choix_b": "une nuit à la maison avec toutes les bougies allumées",
+      "niveau": 3,
+      "tags": [
+        "voyage",
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-042",
+      "texte": "Tu préfères un dessert partagé dans le lit ou un film coupé toutes les cinq minutes par des câlins ?",
+      "choix_a": "un dessert partagé dans le lit",
+      "choix_b": "un film coupé toutes les cinq minutes par des câlins",
+      "niveau": 3,
+      "tags": [
+        "cuisine",
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-043",
+      "texte": "Tu préfères une balade main dans la main ou un film blotti(e) sous un plaid ?",
+      "choix_a": "une balade main dans la main",
+      "choix_b": "un film blotti(e) sous un plaid",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-044",
+      "texte": "Tu préfères un petit-déjeuner au lit ou un brunch en terrasse ?",
+      "choix_a": "un petit-déjeuner au lit",
+      "choix_b": "un brunch en terrasse",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-045",
+      "texte": "Tu préfères cuisiner ensemble ou commander et se blottir devant un film ?",
+      "choix_a": "cuisiner ensemble",
+      "choix_b": "commander et se blottir devant un film",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-046",
+      "texte": "Tu préfères une lettre d'amour écrite à la main ou un message vocal tendre ?",
+      "choix_a": "une lettre d'amour écrite à la main",
+      "choix_b": "un message vocal tendre",
+      "niveau": 1,
+      "tags": [
+        "ecriture"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-047",
+      "texte": "Tu préfères un voyage surprise organisé par l'autre ou un voyage planifié ensemble ?",
+      "choix_a": "un voyage surprise organisé par l'autre",
+      "choix_b": "un voyage planifié ensemble",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-048",
+      "texte": "Tu préfères danser dans le salon ou chanter à tue-tête sous la douche ?",
+      "choix_a": "danser dans le salon",
+      "choix_b": "chanter à tue-tête sous la douche",
+      "niveau": 1,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-049",
+      "texte": "Tu préfères un dîner au restaurant chic ou un dîner improvisé à la maison ?",
+      "choix_a": "un dîner au restaurant chic",
+      "choix_b": "un dîner improvisé à la maison",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-050",
+      "texte": "Tu préfères recevoir des fleurs ou recevoir un petit mot caché ?",
+      "choix_a": "recevoir des fleurs",
+      "choix_b": "recevoir un petit mot caché",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-051",
+      "texte": "Tu préfères un feu de cheminée ou une soirée sous les étoiles ?",
+      "choix_a": "un feu de cheminée",
+      "choix_b": "une soirée sous les étoiles",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-052",
+      "texte": "Tu préfères regarder le lever du soleil ou regarder le coucher du soleil ?",
+      "choix_a": "regarder le lever du soleil",
+      "choix_b": "regarder le coucher du soleil",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-053",
+      "texte": "Tu préfères un câlin de dix minutes ou un baiser d'une minute ?",
+      "choix_a": "un câlin de dix minutes",
+      "choix_b": "un baiser d'une minute",
+      "niveau": 1,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-054",
+      "texte": "Tu préfères revoir nos photos de voyage ou relire nos anciens messages ?",
+      "choix_a": "revoir nos photos de voyage",
+      "choix_b": "relire nos anciens messages",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-055",
+      "texte": "Tu préfères un jeu de société à deux ou un jeu vidéo à deux ?",
+      "choix_a": "un jeu de société à deux",
+      "choix_b": "un jeu vidéo à deux",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-056",
+      "texte": "Tu préfères un pique-nique ou un goûter à la maison ?",
+      "choix_a": "un pique-nique",
+      "choix_b": "un goûter à la maison",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-057",
+      "texte": "Tu préfères une soirée tranquille ou une soirée remplie de rires ?",
+      "choix_a": "une soirée tranquille",
+      "choix_b": "une soirée remplie de rires",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-058",
+      "texte": "Tu préfères des vacances en ville ou des vacances à la campagne ?",
+      "choix_a": "des vacances en ville",
+      "choix_b": "des vacances à la campagne",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-059",
+      "texte": "Tu préfères un cadeau fait main ou un cadeau surprise acheté en boutique ?",
+      "choix_a": "un cadeau fait main",
+      "choix_b": "un cadeau surprise acheté en boutique",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-060",
+      "texte": "Tu préfères un massage des pieds ou un massage des épaules ?",
+      "choix_a": "un massage des pieds",
+      "choix_b": "un massage des épaules",
+      "niveau": 1,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-061",
+      "texte": "Tu préfères un film romantique ou une comédie ?",
+      "choix_a": "un film romantique",
+      "choix_b": "une comédie",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-062",
+      "texte": "Tu préfères un chocolat chaud en hiver ou une glace partagée en été ?",
+      "choix_a": "un chocolat chaud en hiver",
+      "choix_b": "une glace partagée en été",
+      "niveau": 1,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-063",
+      "texte": "Tu préfères un week-end sans programme ou un week-end très organisé ?",
+      "choix_a": "un week-end sans programme",
+      "choix_b": "un week-end très organisé",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-064",
+      "texte": "Tu préfères un déjeuner sur l'herbe ou un dîner aux chandelles ?",
+      "choix_a": "un déjeuner sur l'herbe",
+      "choix_b": "un dîner aux chandelles",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-065",
+      "texte": "Tu préfères une chanson dédiée ou un poème écrit pour toi ?",
+      "choix_a": "une chanson dédiée",
+      "choix_b": "un poème écrit pour toi",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-066",
+      "texte": "Tu préfères un matin câlin ou une nuit étoilée ?",
+      "choix_a": "un matin câlin",
+      "choix_b": "une nuit étoilée",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-067",
+      "texte": "Tu préfères un surnom tendre ou un surnom rigolo ?",
+      "choix_a": "un surnom tendre",
+      "choix_b": "un surnom rigolo",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-068",
+      "texte": "Tu préfères une photo de nous encadrée ou un album souvenir fait à deux ?",
+      "choix_a": "une photo de nous encadrée",
+      "choix_b": "un album souvenir fait à deux",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-069",
+      "texte": "Tu préfères un bain moussant à deux ou une balade sous la pluie ?",
+      "choix_a": "un bain moussant à deux",
+      "choix_b": "une balade sous la pluie",
+      "niveau": 1,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-070",
+      "texte": "Tu préfères une soirée jeux ou une soirée cinéma ?",
+      "choix_a": "une soirée jeux",
+      "choix_b": "une soirée cinéma",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-071",
+      "texte": "Tu préfères un petit-déjeuner préparé par l'autre ou un dîner préparé par l'autre ?",
+      "choix_a": "un petit-déjeuner préparé par l'autre",
+      "choix_b": "un dîner préparé par l'autre",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-072",
+      "texte": "Tu préfères découvrir un nouveau pays ou retourner dans notre endroit préféré ?",
+      "choix_a": "découvrir un nouveau pays",
+      "choix_b": "retourner dans notre endroit préféré",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-073",
+      "texte": "Tu préfères une surprise le matin ou une surprise le soir ?",
+      "choix_a": "une surprise le matin",
+      "choix_b": "une surprise le soir",
+      "niveau": 1,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "pref-074",
+      "texte": "Tu préfères un long baiser sous la pluie ou un long câlin sous la couette ?",
+      "choix_a": "un long baiser sous la pluie",
+      "choix_b": "un long câlin sous la couette",
+      "niveau": 1,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-075",
+      "texte": "Tu préfères un massage à l'huile chaude ou une séance de câlins sans fin ?",
+      "choix_a": "un massage à l'huile chaude",
+      "choix_b": "une séance de câlins sans fin",
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-076",
+      "texte": "Tu préfères des baisers dans le cou ou des baisers sur les mains ?",
+      "choix_a": "des baisers dans le cou",
+      "choix_b": "des baisers sur les mains",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-077",
+      "texte": "Tu préfères une tenue élégante pour un dîner ou une tenue décontractée pour un câlin ?",
+      "choix_a": "une tenue élégante pour un dîner",
+      "choix_b": "une tenue décontractée pour un câlin",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-078",
+      "texte": "Tu préfères un slow collé-serré ou une danse endiablée ?",
+      "choix_a": "un slow collé-serré",
+      "choix_b": "une danse endiablée",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-079",
+      "texte": "Tu préfères une douche à deux ou un bain aux bougies ?",
+      "choix_a": "une douche à deux",
+      "choix_b": "un bain aux bougies",
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-080",
+      "texte": "Tu préfères des mots doux dans l'oreille ou des petits mots cachés dans la maison ?",
+      "choix_a": "des mots doux dans l'oreille",
+      "choix_b": "des petits mots cachés dans la maison",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-081",
+      "texte": "Tu préfères un jeu de séduction par messages ou un jeu de séduction par regards ?",
+      "choix_a": "un jeu de séduction par messages",
+      "choix_b": "un jeu de séduction par regards",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-082",
+      "texte": "Tu préfères un week-end en amoureux dans un chalet ou un week-end dans un hôtel avec spa ?",
+      "choix_a": "un week-end en amoureux dans un chalet",
+      "choix_b": "un week-end dans un hôtel avec spa",
+      "niveau": 2,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-083",
+      "texte": "Tu préfères se faire réveiller par des baisers ou se faire réveiller par un petit-déjeuner au lit ?",
+      "choix_a": "se faire réveiller par des baisers",
+      "choix_b": "se faire réveiller par un petit-déjeuner au lit",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-084",
+      "texte": "Tu préfères un jeu de rôle léger ou un défi coquin ?",
+      "choix_a": "un jeu de rôle léger",
+      "choix_b": "un défi coquin",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-085",
+      "texte": "Tu préfères un cadeau en dentelle ou un cadeau gourmand ?",
+      "choix_a": "un cadeau en dentelle",
+      "choix_b": "un cadeau gourmand",
+      "niveau": 2,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-086",
+      "texte": "Tu préfères un dîner en tête-à-tête aux chandelles ou un apéro dînatoire sur le canapé ?",
+      "choix_a": "un dîner en tête-à-tête aux chandelles",
+      "choix_b": "un apéro dînatoire sur le canapé",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-087",
+      "texte": "Tu préfères t'embrasser longtemps ou te câliner longtemps ?",
+      "choix_a": "t'embrasser longtemps",
+      "choix_b": "te câliner longtemps",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-088",
+      "texte": "Tu préfères une soirée sous les étoiles ou une soirée sous la couette ?",
+      "choix_a": "une soirée sous les étoiles",
+      "choix_b": "une soirée sous la couette",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-089",
+      "texte": "Tu préfères des mains qui se frôlent ou des regards qui s'attardent ?",
+      "choix_a": "des mains qui se frôlent",
+      "choix_b": "des regards qui s'attardent",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-090",
+      "texte": "Tu préfères un massage du dos ou un massage des pieds ?",
+      "choix_a": "un massage du dos",
+      "choix_b": "un massage des pieds",
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-091",
+      "texte": "Tu préfères une soirée cocktails à deux ou une soirée chocolat chaud ?",
+      "choix_a": "une soirée cocktails à deux",
+      "choix_b": "une soirée chocolat chaud",
+      "niveau": 2,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-092",
+      "texte": "Tu préfères un parfum envoûtant ou un doux parfum de vanille ?",
+      "choix_a": "un parfum envoûtant",
+      "choix_b": "un doux parfum de vanille",
+      "niveau": 2,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-093",
+      "texte": "Tu préfères une soirée lumière tamisée ou une soirée à la lueur des bougies ?",
+      "choix_a": "une soirée lumière tamisée",
+      "choix_b": "une soirée à la lueur des bougies",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-094",
+      "texte": "Tu préfères te surprendre en tenue de soirée ou être surpris(e) par ta tenue de soirée ?",
+      "choix_a": "te surprendre en tenue de soirée",
+      "choix_b": "être surpris(e) par ta tenue de soirée",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-095",
+      "texte": "Tu préfères un jeu de cartes coquin ou un jeu de dés coquin ?",
+      "choix_a": "un jeu de cartes coquin",
+      "choix_b": "un jeu de dés coquin",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-096",
+      "texte": "Tu préfères un baiser volé ou un baiser longuement attendu ?",
+      "choix_a": "un baiser volé",
+      "choix_b": "un baiser longuement attendu",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-097",
+      "texte": "Tu préfères des frissons dans le cou ou des frissons dans le dos ?",
+      "choix_a": "des frissons dans le cou",
+      "choix_b": "des frissons dans le dos",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-098",
+      "texte": "Tu préfères une soirée pyjama à deux ou une soirée habillée comme pour un gala ?",
+      "choix_a": "une soirée pyjama à deux",
+      "choix_b": "une soirée habillée comme pour un gala",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-099",
+      "texte": "Tu préfères une nuit à discuter ou une nuit à se câliner ?",
+      "choix_a": "une nuit à discuter",
+      "choix_b": "une nuit à se câliner",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-100",
+      "texte": "Tu préfères un message coquin dans la journée ou un appel à voix basse le soir ?",
+      "choix_a": "un message coquin dans la journée",
+      "choix_b": "un appel à voix basse le soir",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-101",
+      "texte": "Tu préfères un bain à quatre mains ou un massage à quatre mains ?",
+      "choix_a": "un bain à quatre mains",
+      "choix_b": "un massage à quatre mains",
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-102",
+      "texte": "Tu préfères un rendez-vous surprise ou un rendez-vous préparé ensemble ?",
+      "choix_a": "un rendez-vous surprise",
+      "choix_b": "un rendez-vous préparé ensemble",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-103",
+      "texte": "Tu préfères un petit défi sensoriel les yeux fermés ou un petit défi gourmand ?",
+      "choix_a": "un petit défi sensoriel les yeux fermés",
+      "choix_b": "un petit défi gourmand",
+      "niveau": 2,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-104",
+      "texte": "Tu préfères des draps en soie ou des draps de coton bien chauds ?",
+      "choix_a": "des draps en soie",
+      "choix_b": "des draps de coton bien chauds",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-105",
+      "texte": "Tu préfères un baiser au réveil ou un baiser avant d'éteindre la lumière ?",
+      "choix_a": "un baiser au réveil",
+      "choix_b": "un baiser avant d'éteindre la lumière",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-106",
+      "texte": "Tu préfères un moment de tendresse intense ou un moment de complicité qui fait rire ?",
+      "choix_a": "un moment de tendresse intense",
+      "choix_b": "un moment de complicité qui fait rire",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-107",
+      "texte": "Tu préfères une danse en tête-à-tête ou une chanson chuchotée ?",
+      "choix_a": "une danse en tête-à-tête",
+      "choix_b": "une chanson chuchotée",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "pref-108",
+      "texte": "Tu préfères un massage qui devient sensuel ou une douche qui s'éternise ?",
+      "choix_a": "un massage qui devient sensuel",
+      "choix_b": "une douche qui s'éternise",
+      "niveau": 3,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-109",
+      "texte": "Tu préfères t'embrasser partout ou être embrassé(e) partout ?",
+      "choix_a": "t'embrasser partout",
+      "choix_b": "être embrassé(e) partout",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-110",
+      "texte": "Tu préfères mener la danse ou te laisser mener la danse ?",
+      "choix_a": "mener la danse",
+      "choix_b": "te laisser mener la danse",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-111",
+      "texte": "Tu préfères des préliminaires très longs ou une passion immédiate ?",
+      "choix_a": "des préliminaires très longs",
+      "choix_b": "une passion immédiate",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-112",
+      "texte": "Tu préfères un rendez-vous en lingerie fine ou un rendez-vous en chemise ouverte ?",
+      "choix_a": "un rendez-vous en lingerie fine",
+      "choix_b": "un rendez-vous en chemise ouverte",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-113",
+      "texte": "Tu préfères une nuit torride à la maison ou une nuit torride à l'hôtel ?",
+      "choix_a": "une nuit torride à la maison",
+      "choix_b": "une nuit torride à l'hôtel",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-114",
+      "texte": "Tu préfères des caresses lentes ou des baisers fougueux ?",
+      "choix_a": "des caresses lentes",
+      "choix_b": "des baisers fougueux",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-115",
+      "texte": "Tu préfères la lumière allumée ou la pénombre ?",
+      "choix_a": "la lumière allumée",
+      "choix_b": "la pénombre",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-116",
+      "texte": "Tu préfères des mots audacieux ou des mots très tendres ?",
+      "choix_a": "des mots audacieux",
+      "choix_b": "des mots très tendres",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-117",
+      "texte": "Tu préfères un jeu de rôle sensuel ou un jeu de défis sensuels ?",
+      "choix_a": "un jeu de rôle sensuel",
+      "choix_b": "un jeu de défis sensuels",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-118",
+      "texte": "Tu préfères un massage avec des plumes ou un massage avec des glaçons ?",
+      "choix_a": "un massage avec des plumes",
+      "choix_b": "un massage avec des glaçons",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-119",
+      "texte": "Tu préfères être surpris(e) au réveil ou surprendre l'autre au réveil ?",
+      "choix_a": "être surpris(e) au réveil",
+      "choix_b": "surprendre l'autre au réveil",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-120",
+      "texte": "Tu préfères un bain à deux, verre à la main ou une douche à deux, savonnée lentement ?",
+      "choix_a": "un bain à deux, verre à la main",
+      "choix_b": "une douche à deux, savonnée lentement",
+      "niveau": 3,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-121",
+      "texte": "Tu préfères un baiser interminable ou mille petits baisers ?",
+      "choix_a": "un baiser interminable",
+      "choix_b": "mille petits baisers",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-122",
+      "texte": "Tu préfères te regarder te dévoiler lentement ou me dévoiler lentement devant toi ?",
+      "choix_a": "te regarder te dévoiler lentement",
+      "choix_b": "me dévoiler lentement devant toi",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-123",
+      "texte": "Tu préfères un fantasme avoué ou un fantasme deviné ?",
+      "choix_a": "un fantasme avoué",
+      "choix_b": "un fantasme deviné",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-124",
+      "texte": "Tu préfères une soirée de lenteur ou une soirée de passion ?",
+      "choix_a": "une soirée de lenteur",
+      "choix_b": "une soirée de passion",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-125",
+      "texte": "Tu préfères une musique lente ou le silence total ?",
+      "choix_a": "une musique lente",
+      "choix_b": "le silence total",
+      "niveau": 3,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-126",
+      "texte": "Tu préfères te taquiner pendant des heures ou être taquiné(e) pendant des heures ?",
+      "choix_a": "te taquiner pendant des heures",
+      "choix_b": "être taquiné(e) pendant des heures",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-127",
+      "texte": "Tu préfères une nuit entière à deux ou une matinée entière à deux ?",
+      "choix_a": "une nuit entière à deux",
+      "choix_b": "une matinée entière à deux",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-128",
+      "texte": "Tu préfères une tenue de dentelle ou une tenue de soie ?",
+      "choix_a": "une tenue de dentelle",
+      "choix_b": "une tenue de soie",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-129",
+      "texte": "Tu préfères le défi de tenir sans te toucher une heure ou le défi de tenir sans parler une heure ?",
+      "choix_a": "le défi de tenir sans te toucher une heure",
+      "choix_b": "le défi de tenir sans parler une heure",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-130",
+      "texte": "Tu préfères un baiser dans le creux du cou ou un baiser derrière l'oreille ?",
+      "choix_a": "un baiser dans le creux du cou",
+      "choix_b": "un baiser derrière l'oreille",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-131",
+      "texte": "Tu préfères un moment les yeux fermés où je devine tes gestes ou un moment les yeux ouverts où je te regarde ?",
+      "choix_a": "un moment les yeux fermés où je devine tes gestes",
+      "choix_b": "un moment les yeux ouverts où je te regarde",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-132",
+      "texte": "Tu préfères une soirée très douce ou une soirée très intense ?",
+      "choix_a": "une soirée très douce",
+      "choix_b": "une soirée très intense",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-133",
+      "texte": "Tu préfères te dire « viens » du regard ou te le murmurer à l'oreille ?",
+      "choix_a": "te dire « viens » du regard",
+      "choix_b": "te le murmurer à l'oreille",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-134",
+      "texte": "Tu préfères un week-end au lit ou un week-end dans un jacuzzi ?",
+      "choix_a": "un week-end au lit",
+      "choix_b": "un week-end dans un jacuzzi",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-135",
+      "texte": "Tu préfères une nuit qui n'en finit pas ou un réveil qui n'en finit pas ?",
+      "choix_a": "une nuit qui n'en finit pas",
+      "choix_b": "un réveil qui n'en finit pas",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-136",
+      "texte": "Tu préfères être séduit(e) comme au premier jour ou séduire comme au premier jour ?",
+      "choix_a": "être séduit(e) comme au premier jour",
+      "choix_b": "séduire comme au premier jour",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-137",
+      "texte": "Tu préfères des câlins avant ou des câlins après ?",
+      "choix_a": "des câlins avant",
+      "choix_b": "des câlins après",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-138",
+      "texte": "Tu préfères un massage sensuel suivi d'un bain ou un bain suivi d'un massage sensuel ?",
+      "choix_a": "un massage sensuel suivi d'un bain",
+      "choix_b": "un bain suivi d'un massage sensuel",
+      "niveau": 3,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-139",
+      "texte": "Tu préfères un souffle chaud sur la nuque ou un baiser léger sur la nuque ?",
+      "choix_a": "un souffle chaud sur la nuque",
+      "choix_b": "un baiser léger sur la nuque",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-140",
+      "texte": "Tu préfères une nuit improvisée ou une nuit préparée depuis des jours ?",
+      "choix_a": "une nuit improvisée",
+      "choix_b": "une nuit préparée depuis des jours",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "pref-141",
+      "texte": "Tu préfères des sous-vêtements assortis pour toi ou des sous-vêtements assortis pour moi ?",
+      "choix_a": "des sous-vêtements assortis pour toi",
+      "choix_b": "des sous-vêtements assortis pour moi",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "pref-142",
+      "texte": "Tu préfères un dimanche de câlins sous la couette ou un dimanche de balades au grand air ?",
+      "choix_a": "un dimanche de câlins sous la couette",
+      "choix_b": "un dimanche de balades au grand air",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    }
+  ]
+}

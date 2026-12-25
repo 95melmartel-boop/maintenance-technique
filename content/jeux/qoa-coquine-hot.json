@@ -1,0 +1,2320 @@
+{
+ "meta": {
+  "theme": "Question ou action",
+  "prefixe": "qoa-ch",
+  "ambiances": [
+   "coquine",
+   "hot"
+  ],
+  "note": "Chaque élément peut être passé sans justification."
+ },
+ "items": [
+  {
+   "id": "qoa-ch-001",
+   "texte": "Quel est le premier détail de moi qui t'a fait craquer, et que tu n'as jamais avoué ?",
+   "niveau": 2,
+   "tags": [
+    "regard",
+    "souvenirs"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-002",
+   "texte": "Quel vêtement à moi te donne le plus envie de me taquiner ?",
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "humour"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-003",
+   "texte": "Quelle est la phrase que je pourrais te murmurer pour te faire sourire tout de suite ?",
+   "niveau": 2,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-004",
+   "texte": "Dans quelle pièce de la maison aimerais-tu qu'on se fasse des clins d'œil toute la soirée ?",
+   "niveau": 2,
+   "tags": [
+    "soiree",
+    "regard"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-005",
+   "texte": "Quel est le baiser dont tu te souviens le mieux de nous deux ?",
+   "niveau": 2,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-006",
+   "texte": "Si je te séduisais ce soir comme au premier jour, par quoi devrais-je commencer ?",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "jeu-de-role"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-007",
+   "texte": "Quelle partie de mon cou ou de mon épaule préfères-tu effleurer ?",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-008",
+   "texte": "Quel parfum, sur moi, te fait perdre le fil de ce que tu dis ?",
+   "niveau": 2,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-009",
+   "texte": "Quel est le compliment que tu rêves que je te fasse plus souvent ?",
+   "niveau": 2,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-010",
+   "texte": "À quel moment de la journée me trouves-tu le plus irrésistible ?",
+   "niveau": 2,
+   "tags": [
+    "regard"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-011",
+   "texte": "Quelle chanson te donne instantanément envie de danser tout contre moi ?",
+   "niveau": 2,
+   "tags": [
+    "musique",
+    "danse"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-012",
+   "texte": "Quel est le geste de tendresse un peu coquin que tu aimerais que je tente ?",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-013",
+   "texte": "Quel souvenir de nous deux te fait encore rougir en secret ?",
+   "niveau": 2,
+   "tags": [
+    "souvenirs",
+    "humour"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-014",
+   "texte": "Si on devait jouer deux personnages qui se draguent dans un bar, qui serions-nous ?",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-015",
+   "texte": "Quelle tenue de ma garde-robe voudrais-tu me voir porter rien que pour toi ?",
+   "niveau": 2,
+   "tags": [
+    "tenue"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-016",
+   "texte": "Quel sous-entendu t'a le plus fait rire entre nous ?",
+   "niveau": 2,
+   "tags": [
+    "humour"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-017",
+   "texte": "Où aimerais-tu qu'on se vole un baiser sans prévenir ?",
+   "niveau": 2,
+   "tags": [
+    "surprise"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-018",
+   "texte": "Quelle est ta façon préférée de me réveiller un dimanche matin ?",
+   "niveau": 2,
+   "tags": [
+    "lit",
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-019",
+   "texte": "Qu'est-ce qui te fait fondre : un regard, une main dans le dos ou un mot glissé à l'oreille ?",
+   "niveau": 2,
+   "tags": [
+    "regard",
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-020",
+   "texte": "Quel petit défi coquin pourrait-on se lancer pour pimenter la semaine ?",
+   "niveau": 2,
+   "tags": [
+    "defi"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-021",
+   "texte": "Quelle est la chose la plus audacieuse que tu aies pensée à mon sujet aujourd'hui ?",
+   "niveau": 2,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-022",
+   "texte": "Quel dessert aimerais-tu goûter sur mes lèvres ?",
+   "niveau": 2,
+   "tags": [
+    "cuisine",
+    "sensoriel"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-023",
+   "texte": "Quel est le plus beau message que tu aimerais recevoir de moi en pleine journée ?",
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-024",
+   "texte": "Quelle ambiance (lumière, musique, odeur) te met immédiatement dans l'humeur câline ?",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "musique"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-025",
+   "texte": "Quelle partie de notre routine du soir pourrait devenir plus joueuse ?",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-026",
+   "texte": "À quel moment as-tu eu envie de m'attirer à toi sans oser ?",
+   "niveau": 2,
+   "tags": [
+    "regard",
+    "souvenirs"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-027",
+   "texte": "Quel surnom un peu osé aimerais-tu que je te donne en privé ?",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "humour"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-028",
+   "texte": "Quel est ton plus grand talent de séducteur ou séductrice ?",
+   "niveau": 2,
+   "tags": [
+    "humour"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-029",
+   "texte": "Si je te bandais les yeux pour une surprise douce, qu'espérerais-tu ?",
+   "niveau": 2,
+   "tags": [
+    "surprise",
+    "sensoriel"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-030",
+   "texte": "Quel film nous donnerait envie de nous blottir plus que de regarder l'écran ?",
+   "niveau": 2,
+   "tags": [
+    "soiree",
+    "lit"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-031",
+   "texte": "Quelle est la plus belle façon de t'embrasser dans le cou selon toi ?",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-032",
+   "texte": "Quelle taquinerie de ma part te fait lever les yeux au ciel mais sourire ?",
+   "niveau": 2,
+   "tags": [
+    "humour"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-033",
+   "texte": "Quel moment de notre dernier voyage voudrais-tu rejouer, version plus coquine ?",
+   "niveau": 2,
+   "tags": [
+    "voyage",
+    "souvenirs"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-034",
+   "texte": "Qu'aimes-tu le plus quand je te regarde sans rien dire ?",
+   "niveau": 2,
+   "tags": [
+    "regard"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-035",
+   "texte": "Quel est le détail de ma voix qui te fait frissonner ?",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-036",
+   "texte": "Préfères-tu être séduit(e) en douceur ou par surprise ? Raconte-moi un exemple.",
+   "niveau": 2,
+   "tags": [
+    "surprise"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-037",
+   "texte": "Quelle danse lente aimerais-tu partager avec moi ce soir ?",
+   "niveau": 2,
+   "tags": [
+    "danse",
+    "musique"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-038",
+   "texte": "Quel endroit de la maison cache, selon toi, le plus de souvenirs complices ?",
+   "niveau": 2,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-039",
+   "texte": "Quel jeu de société pourrait devenir bien plus intéressant avec un gage coquin ?",
+   "niveau": 2,
+   "tags": [
+    "defi",
+    "humour"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-040",
+   "texte": "Quelle est la dernière fois où tu m'as trouvé(e) incroyablement sexy sans me le dire ?",
+   "niveau": 2,
+   "tags": [
+    "regard",
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-041",
+   "texte": "Quelle texture te donne envie de caresses : soie, laine douce, peau ?",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-042",
+   "texte": "Quelle lettre d'amour un peu espiègle aimerais-tu trouver sous ton oreiller ?",
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "surprise",
+    "lit"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-043",
+   "texte": "Quel look de ma part te ferait me suivre dans toute la maison ?",
+   "niveau": 2,
+   "tags": [
+    "tenue"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-044",
+   "texte": "Si nous étions seuls au monde une heure, comment la passerais-tu avec moi ?",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-045",
+   "texte": "Quel geste très simple de ma part te met aussitôt de bonne humeur câline ?",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-046",
+   "texte": "Quel est le plus long baiser que tu aies envie de me donner ?",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-047",
+   "texte": "Qu'est-ce qui te donne envie de me retenir un peu plus longtemps le matin ?",
+   "niveau": 2,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-048",
+   "texte": "Quelle mélodie aimerais-tu qu'on fredonne ensemble en nous frôlant ?",
+   "niveau": 2,
+   "tags": [
+    "musique"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-049",
+   "texte": "Quelle phrase de film te donnerait envie de me la dire face à face ?",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "regard"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-050",
+   "texte": "Quel secret de séduction n'as-tu jamais osé me révéler ?",
+   "niveau": 2,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-051",
+   "texte": "Chuchote-moi trois compliments très doux à l'oreille, en frôlant mon cou.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-052",
+   "texte": "Danse un slow avec moi pendant une chanson, joue contre joue.",
+   "niveau": 2,
+   "tags": [
+    "danse",
+    "musique"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-053",
+   "texte": "Donne-moi un baiser dans le cou, lentement, puis fais comme si de rien n'était.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-054",
+   "texte": "Écris un petit mot coquin sur un papier et glisse-le dans ma poche.",
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-055",
+   "texte": "Masse-moi les épaules pendant deux minutes avec tes mains tièdes.",
+   "niveau": 2,
+   "tags": [
+    "massage"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-056",
+   "texte": "Regarde-moi droit dans les yeux pendant trente secondes sans rire.",
+   "niveau": 2,
+   "tags": [
+    "regard",
+    "defi"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-057",
+   "texte": "Prépare-moi une boisson sans alcool et sers-la-moi avec un regard charmeur.",
+   "niveau": 2,
+   "tags": [
+    "boisson"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-058",
+   "texte": "Imite ma manière de te séduire, en exagérant un peu.",
+   "niveau": 2,
+   "tags": [
+    "humour",
+    "jeu-de-role"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-059",
+   "texte": "Trace du bout du doigt un mot doux dans mon dos, je dois le deviner.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "ecriture"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-060",
+   "texte": "Fais-moi ta meilleure déclaration de séducteur ou séductrice de film.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "humour"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-061",
+   "texte": "Choisis une chanson et chante-la-moi en me regardant, version dramatique.",
+   "niveau": 2,
+   "tags": [
+    "musique",
+    "humour"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-062",
+   "texte": "Retire-moi doucement un vêtement de ton choix, puis rends-le-moi avec un sourire.",
+   "niveau": 2,
+   "tags": [
+    "tenue"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-063",
+   "texte": "Embrasse-moi quinze fois sur quinze endroits différents du visage et des mains.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-064",
+   "texte": "Offre-moi un défilé improvisé de ta tenue la plus flatteuse.",
+   "niveau": 2,
+   "tags": [
+    "tenue"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-065",
+   "texte": "Prends mes mains et lis les lignes en inventant un avenir très coquin.",
+   "niveau": 2,
+   "tags": [
+    "humour",
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-066",
+   "texte": "Dessine un cœur dans mon cou avec tes lèvres.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-067",
+   "texte": "Raconte-moi à voix basse le souvenir de nous deux qui te fait le plus sourire.",
+   "niveau": 2,
+   "tags": [
+    "souvenirs",
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-068",
+   "texte": "Fais-moi découvrir un morceau de fruit en me le glissant du bout des doigts.",
+   "niveau": 2,
+   "tags": [
+    "cuisine",
+    "sensoriel"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-069",
+   "texte": "Donne-moi un baiser surprise dans la cuisine, comme si on se croisait par hasard.",
+   "niveau": 2,
+   "tags": [
+    "surprise",
+    "cuisine"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-070",
+   "texte": "Fais-moi un clin d'œil appuyé à chaque fois que nos regards se croisent pendant cinq minutes.",
+   "niveau": 2,
+   "tags": [
+    "regard",
+    "defi"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-071",
+   "texte": "Souffle un mot doux sur ma nuque, très près, puis éloigne-toi en souriant.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "sensoriel"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-072",
+   "texte": "Je ferme les yeux : fais-moi deviner par le toucher léger qui tu es en trois gestes.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-073",
+   "texte": "Joue le rôle d'un inconnu séduisant qui m'aborde dans le salon.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-074",
+   "texte": "Allume quelques bougies et dis-moi ce que tu aimes dans cette ambiance.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "soiree"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-075",
+   "texte": "Coiffe mes cheveux ou caresse-les doucement pendant que je ferme les yeux.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-076",
+   "texte": "Lance-moi un défi coquin (gentil !) pour cette soirée, et je le tiens.",
+   "niveau": 2,
+   "tags": [
+    "defi",
+    "soiree"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-077",
+   "texte": "Mime une scène de séduction sans parler, je dois deviner le film.",
+   "niveau": 2,
+   "tags": [
+    "humour",
+    "jeu-de-role"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-078",
+   "texte": "Offre-moi un massage des mains avec une crème parfumée.",
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-079",
+   "texte": "Prends-moi par la taille et fais-moi tourner une fois, comme dans un bal.",
+   "niveau": 2,
+   "tags": [
+    "danse"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-080",
+   "texte": "Raconte-moi ce que tu me ferais comme surprise si on avait un week-end entier.",
+   "niveau": 2,
+   "tags": [
+    "voyage",
+    "surprise"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-081",
+   "texte": "Cache un petit mot doux dans la maison et fais-moi mener l'enquête.",
+   "niveau": 2,
+   "tags": [
+    "surprise",
+    "ecriture"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-082",
+   "texte": "Dis-moi ce que tu portes de plus joli en ce moment, avec un sourire taquin.",
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "humour"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-083",
+   "texte": "Mets une chanson sensuelle et marche vers moi comme si j'étais ta destination.",
+   "niveau": 2,
+   "tags": [
+    "musique",
+    "regard"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-084",
+   "texte": "Fais une pause d'une minute pour me serrer dans tes bras, sans rien dire.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-085",
+   "texte": "Murmure-moi un compliment dans une langue étrangère, même inventée.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "humour"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-086",
+   "texte": "Aide-moi à enfiler ma veste ou mon peignoir avec un maximum de galanterie.",
+   "niveau": 2,
+   "tags": [
+    "tenue"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-087",
+   "texte": "Passe un glaçon ou un tissu frais sur le bout de mes doigts pendant que je ferme les yeux.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-088",
+   "texte": "Écris-moi trois mots qui me décrivent, avec un petit dessin à côté.",
+   "niveau": 2,
+   "tags": [
+    "ecriture"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-089",
+   "texte": "Emmène-moi dans le salon et propose-moi un câlin sur le canapé avec une couverture.",
+   "niveau": 2,
+   "tags": [
+    "soiree",
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-090",
+   "texte": "Fais-moi rire en inventant un conte de séduction avec nous deux en héros.",
+   "niveau": 2,
+   "tags": [
+    "humour",
+    "jeu-de-role"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-091",
+   "texte": "Embrasse-moi comme si on se retrouvait après un an de séparation.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "souvenirs"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-092",
+   "texte": "Prépare une petite collation à deux et nourris-moi du bout de tes doigts.",
+   "niveau": 2,
+   "tags": [
+    "cuisine",
+    "sensoriel"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-093",
+   "texte": "Mets-moi une musique douce et propose-moi un câlin de dix minutes, pas plus.",
+   "niveau": 2,
+   "tags": [
+    "musique",
+    "lit"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-094",
+   "texte": "Dis-moi à quel moment de la journée tu as pensé à moi, sans détour.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-095",
+   "texte": "Passe-moi la main dans les cheveux pendant que tu me racontes ta journée.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-096",
+   "texte": "Choisis un de mes accessoires préférés et fais-moi un compliment à son sujet.",
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-097",
+   "texte": "Invite-moi à danser au milieu de la cuisine, même sans musique.",
+   "niveau": 2,
+   "tags": [
+    "danse",
+    "cuisine"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-098",
+   "texte": "Fais-moi un baiser sur la main, comme un chevalier galant.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-099",
+   "texte": "Dessine sur ma paume un petit symbole secret, c'est notre code de la soirée.",
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "toucher"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-100",
+   "texte": "Murmure un petit surnom coquin à mon oreille et observe ma réaction.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "coquine",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-101",
+   "texte": "Quelle envie aimerais-tu que je devine, sans que tu aies besoin de la dire ?",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-102",
+   "texte": "Quel moment de notre intimité te revient le plus souvent en tête ?",
+   "niveau": 3,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-103",
+   "texte": "Quelle ambiance (lumière, musique, parfum) te rend le plus réceptif/réceptive à moi ?",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "musique"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-104",
+   "texte": "Quel endroit sur ta peau voudrais-tu que je frôle plus longtemps ?",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-105",
+   "texte": "Si tu devais composer une soirée sensuelle pour nous deux, quelles seraient les trois étapes ?",
+   "niveau": 3,
+   "tags": [
+    "soiree"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-106",
+   "texte": "Quel mot doux à l'oreille te fait frissonner jusqu'au bout des doigts ?",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-107",
+   "texte": "Quelle tenue de ma part ferait grimper la température ?",
+   "niveau": 3,
+   "tags": [
+    "tenue"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-108",
+   "texte": "Quel scénario de rencontre imaginaire t'attire le plus ?",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-109",
+   "texte": "Quelle caresse voudrais-tu que je prenne le temps de t'offrir ce soir ?",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "massage"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-110",
+   "texte": "Quel est l'instant où tu me désires le plus, sans me le dire ?",
+   "niveau": 3,
+   "tags": [
+    "regard"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-111",
+   "texte": "Quelle fantaisie douce n'as-tu jamais osé me confier ?",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-112",
+   "texte": "Quel bain à deux imagines-tu : bougies, musique, mousse ?",
+   "niveau": 3,
+   "tags": [
+    "bain",
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-113",
+   "texte": "À quoi pense ton esprit quand je te regarde dans les yeux trop longtemps ?",
+   "niveau": 3,
+   "tags": [
+    "regard"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-114",
+   "texte": "Quelle musique voudrais-tu comme bande-son d'une nuit parfaite ?",
+   "niveau": 3,
+   "tags": [
+    "musique"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-115",
+   "texte": "Quelle partie du jeu de séduction préfères-tu : l'attente, le frôlement ou l'aveu ?",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-116",
+   "texte": "Si je te faisais tout un massage, par quelle zone voudrais-tu que je commence ?",
+   "niveau": 3,
+   "tags": [
+    "massage"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-117",
+   "texte": "Quel baiser a été, pour toi, le plus intense entre nous ?",
+   "niveau": 3,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-118",
+   "texte": "Quel détail de ma peau ou de mon odeur te hante en mon absence ?",
+   "niveau": 3,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-119",
+   "texte": "Quelle atmosphère de chambre te donne envie de prolonger la nuit ?",
+   "niveau": 3,
+   "tags": [
+    "lit",
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-120",
+   "texte": "Quel rôle voudrais-tu me voir jouer le temps d'une soirée ?",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-121",
+   "texte": "Quelle promesse sensuelle aimerais-tu que je te fasse pour demain ?",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-122",
+   "texte": "Quel mot ou quelle phrase te donne chaud quand je te la souffle ?",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-123",
+   "texte": "Qu'est-ce qui, dans mon regard, t'invite le plus à me rejoindre ?",
+   "niveau": 3,
+   "tags": [
+    "regard"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-124",
+   "texte": "Quelle lingerie ou quelle tenue de nuit te rend le plus à l'aise et le plus séduisant(e) ?",
+   "niveau": 3,
+   "tags": [
+    "tenue"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-125",
+   "texte": "Quel moment de la nuit préfères-tu : le début, le cœur, ou le calme après ?",
+   "niveau": 3,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-126",
+   "texte": "Quelle caresse sur ton dos ou tes bras te fait fermer les yeux ?",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-127",
+   "texte": "Quelle surprise sensuelle aimerais-tu trouver en rentrant ?",
+   "niveau": 3,
+   "tags": [
+    "surprise"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-128",
+   "texte": "Quel lieu de la maison (hors chambre) te fait fantasmer, avec nos volets bien fermés ?",
+   "niveau": 3,
+   "tags": [
+    "soiree"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-129",
+   "texte": "Quelle huile ou quelle crème te donne envie de masser ou d'être massé(e) ?",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-130",
+   "texte": "Comment aimerais-tu que je te dise « je te désire » sans utiliser ces mots ?",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-131",
+   "texte": "Quel rituel du soir te donne le plus envie de ne jamais t'arrêter ?",
+   "niveau": 3,
+   "tags": [
+    "soiree"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-132",
+   "texte": "Quel souvenir de nous, très tendre et brûlant, voudrais-tu qu'on rejoue ?",
+   "niveau": 3,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-133",
+   "texte": "Quelle partie de moi aimerais-tu admirer plus longtemps à la lueur d'une bougie ?",
+   "niveau": 3,
+   "tags": [
+    "regard",
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-134",
+   "texte": "Qu'est-ce qui te fait perdre ta retenue avec moi ?",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-135",
+   "texte": "Quelle danse lente voudrais-tu qu'on se permette dans le noir ?",
+   "niveau": 3,
+   "tags": [
+    "danse",
+    "musique"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-136",
+   "texte": "Quel jeu de rôle sensuel te donne un petit frisson d'avance ?",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-137",
+   "texte": "Quelle voix aimerais-tu m'entendre prendre pour te souffler des mots brûlants ?",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-138",
+   "texte": "Quel élément (soie, plume, glaçon, souffle) aimerais-tu essayer sur ta peau ?",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-139",
+   "texte": "Quelle lettre sensuelle aimerais-tu recevoir de moi, et à quel endroit ?",
+   "niveau": 3,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-140",
+   "texte": "Après une longue journée, quelle attention de ma part te rallume instantanément ?",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-141",
+   "texte": "Quel moment de notre intimité t'a donné le plus de confiance en nous ?",
+   "niveau": 3,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-142",
+   "texte": "Quel fantasme tendre aimerais-tu qu'on écrive ensemble, mot après mot ?",
+   "niveau": 3,
+   "tags": [
+    "ecriture",
+    "jeu-de-role"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-143",
+   "texte": "Quelle posture de câlin te rend le plus tendre et le plus envieux/envieuse ?",
+   "niveau": 3,
+   "tags": [
+    "lit",
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-144",
+   "texte": "Quelle odeur de mon corps ou de mes cheveux préfères-tu ?",
+   "niveau": 3,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-145",
+   "texte": "Si on s'accordait une nuit rien qu'à nous, quel serait ton programme du soir au matin ?",
+   "niveau": 3,
+   "tags": [
+    "soiree",
+    "lit"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-146",
+   "texte": "Quelle phrase dirais-tu à l'oreille de l'autre pour tout faire basculer ?",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-147",
+   "texte": "Que ressens-tu quand je te regarde me déshabiller des yeux ?",
+   "niveau": 3,
+   "tags": [
+    "regard"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-148",
+   "texte": "Quelle tendre audace voudrais-tu qu'on ose cette semaine ?",
+   "niveau": 3,
+   "tags": [
+    "defi"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-149",
+   "texte": "Quelle ambiance lumineuse aimerais-tu : bougies, guirlandes, obscurité complète ?",
+   "niveau": 3,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-150",
+   "texte": "Quelle partie de ton corps aimerais-tu que j'embrasse avant toutes les autres ?",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "question",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-151",
+   "texte": "Embrasse-moi le long du cou, lentement, pendant une minute entière.",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-152",
+   "texte": "Masse-moi le dos avec de l'huile tiède, en prenant ton temps, pendant cinq minutes.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-153",
+   "texte": "Chuchote-moi à l'oreille ce que tu as envie de me faire ce soir, sans être cru(e).",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-154",
+   "texte": "Déboutonne ma chemise ou défais mon peignoir très lentement, sans jamais me quitter des yeux.",
+   "niveau": 3,
+   "tags": [
+    "tenue",
+    "regard"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-155",
+   "texte": "Passe un glaçon sur mon épaule et suis-le d'un baiser.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-156",
+   "texte": "Danse devant moi sur une chanson sensuelle pendant trois minutes.",
+   "niveau": 3,
+   "tags": [
+    "danse",
+    "musique"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-157",
+   "texte": "Bande-moi les yeux avec un foulard et raconte-moi, à voix basse, ce que tu comptes faire ensuite.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "jeu-de-role"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-158",
+   "texte": "Fais courir tes doigts le long de mon bras, puis de mon dos, sans un mot.",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-159",
+   "texte": "Assieds-toi tout près de moi, ferme les yeux, et laisse-moi t'embrasser où je veux, doucement.",
+   "niveau": 3,
+   "tags": [
+    "lit",
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-160",
+   "texte": "Murmure-moi trois choses que tu aimes sur mon corps.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-161",
+   "texte": "Sers-moi un thé ou un jus et approche-le de mes lèvres en me tenant le regard.",
+   "niveau": 3,
+   "tags": [
+    "boisson",
+    "regard"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-162",
+   "texte": "Allume des bougies et propose-moi un bain de cinq minutes à deux, bras contre bras.",
+   "niveau": 3,
+   "tags": [
+    "bain",
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-163",
+   "texte": "Coiffe-moi les cheveux avec tes doigts en me frôlant la nuque et les oreilles.",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-164",
+   "texte": "Mets-toi dans une tenue de nuit de ton choix et fais-moi ton entrée comme une apparition.",
+   "niveau": 3,
+   "tags": [
+    "tenue",
+    "jeu-de-role"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-165",
+   "texte": "Embrasse-moi sur tous les endroits où tu rêves de m'embrasser, pendant deux minutes.",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-166",
+   "texte": "Mène la danse : guide-moi pendant un slow en me serrant fort contre toi.",
+   "niveau": 3,
+   "tags": [
+    "danse"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-167",
+   "texte": "Caresse ma main comme si c'était la première fois, en prenant ton temps.",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-168",
+   "texte": "Écris-moi un petit billet brûlant, plie-le et glisse-le dans mon col ou mon sac.",
+   "niveau": 3,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-169",
+   "texte": "Dis-moi à voix basse un fantasme tendre, et je te dirai lequel des deux me fait le plus vibrer.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-170",
+   "texte": "Fais-moi sentir ton souffle dans mon cou en me murmurant un compliment.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-171",
+   "texte": "Choisis un massage de mon visage et de mon cuir chevelu, lent, de cinq minutes.",
+   "niveau": 3,
+   "tags": [
+    "massage"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-172",
+   "texte": "Joue une scène : deux inconnus qui se désirent dans un salon feutré. Qui commence ?",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-173",
+   "texte": "Prends mon visage dans tes mains et embrasse-moi lentement, sans rien d'autre pendant une minute.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "regard"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-174",
+   "texte": "Pose ta main dans mon dos et guide-moi jusqu'au lit, sans parler.",
+   "niveau": 3,
+   "tags": [
+    "lit",
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-175",
+   "texte": "Raconte-moi, les yeux dans les yeux, ce qui t'a marqué(e) le plus dans notre dernière nuit.",
+   "niveau": 3,
+   "tags": [
+    "souvenirs",
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-176",
+   "texte": "Fais-moi deviner avec les yeux fermés trois textures que tu fais glisser sur ma peau.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-177",
+   "texte": "Détache mes cheveux ou défais mon col, et dis-moi ce que tu ressens.",
+   "niveau": 3,
+   "tags": [
+    "tenue",
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-178",
+   "texte": "Mets de la musique douce et masse-moi les pieds et les mollets pendant quelques minutes.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "musique"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-179",
+   "texte": "Offre-moi un baiser dont la durée est un compte à rebours de trente secondes.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-180",
+   "texte": "Allonge-toi près de moi, contre moi, et respire en rythme avec moi pendant deux minutes.",
+   "niveau": 3,
+   "tags": [
+    "lit",
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-181",
+   "texte": "Lis-moi à voix basse un court texte sensuel de ton choix.",
+   "niveau": 3,
+   "tags": [
+    "ecriture",
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-182",
+   "texte": "Habille-moi d'un seul mot doux chaque fois que tu me frôles pendant cinq minutes.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-183",
+   "texte": "Embrasse la paume de ma main, puis mon poignet, puis le creux de mon bras.",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-184",
+   "texte": "Mets une chanson et suis du doigt le contour de mon visage en rythme.",
+   "niveau": 3,
+   "tags": [
+    "musique",
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-185",
+   "texte": "Fais-moi une promesse de nuit en me tenant le regard, sans détour.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-186",
+   "texte": "Habille-toi d'un de mes vêtements et viens me taquiner, très proche.",
+   "niveau": 3,
+   "tags": [
+    "tenue",
+    "humour"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-187",
+   "texte": "Choisis un foulard, effleure ma peau avec, doucement, pendant trois minutes.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-188",
+   "texte": "Dis-moi, avec tes mots à toi, ce que tu aimes dans la façon dont je t'étreins.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-189",
+   "texte": "Mets-toi derrière moi, entoure-moi de tes bras et souffle-moi tes envies dans l'oreille.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-190",
+   "texte": "Prépare un petit plateau de fruits et nourris-moi, un à un, dans la pénombre.",
+   "niveau": 3,
+   "tags": [
+    "cuisine",
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-191",
+   "texte": "Cherche mes zones sensibles en les frôlant du bout des doigts, sans insister, et note mes réactions.",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-192",
+   "texte": "Dessine du bout du doigt une promesse sur ma peau, je devine laquelle.",
+   "niveau": 3,
+   "tags": [
+    "ecriture",
+    "toucher"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-193",
+   "texte": "Étends-toi sur le lit et laisse-moi te masser doucement pendant que tu choisis la musique.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "musique",
+    "lit"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-194",
+   "texte": "Fais-moi une déclaration brûlante en trente secondes, chrono en main.",
+   "niveau": 3,
+   "tags": [
+    "defi",
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-195",
+   "texte": "Rapproche-toi de moi sur le canapé et pose ta tête sur mon torse ou mon épaule, c'est tout.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "soiree"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-196",
+   "texte": "Défais-moi mon col, ma ceinture de peignoir ou mon nœud de cheveux avec lenteur.",
+   "niveau": 3,
+   "tags": [
+    "tenue"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-197",
+   "texte": "Joue le rôle d'un amant mystérieux qui m'écrit une lettre et me la lit.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "ecriture"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-198",
+   "texte": "Embrasse-moi à la lueur d'une bougie, les yeux ouverts, sans te presser.",
+   "niveau": 3,
+   "tags": [
+    "regard",
+    "sensoriel"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-199",
+   "texte": "Murmure-moi un compliment sur chaque partie de ma silhouette que tu veux, sans en oublier.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  },
+  {
+   "id": "qoa-ch-200",
+   "texte": "Termine la soirée en me racontant la nuit que tu imagines pour nous demain.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "hot",
+   "type": "action",
+   "a_la_maison": true
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr" style="background:#0e0709">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="referrer" content="no-referrer" />
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'" />
+    <link rel="icon" type="image/png" href="./icons/logo-192.png" />
+    <link rel="apple-touch-icon" href="./icons/logo-192.png" />
+    <title>Calendrier</title>
+    <style>
+      /* Écran d'ouverture : même logo, même place, même fond (#0e0709) que l'écran de démarrage de Chrome. */
+      html, body { margin: 0; background: #0e0709; }
+      #splash { position: fixed; inset: 0; z-index: 100; background: #0e0709; display: grid; place-items: center; overflow: hidden; touch-action: manipulation; }
+      #splash[hidden] { display: none; }
+      .sp__logo { width: var(--logo, 128px); height: var(--logo, 128px); display: block; grid-area: 1 / 1; }
+      .sp__logo .sp__beat { transform-origin: 256px 290px; animation: sp-beat 1.1s ease-in-out infinite; }
+      @keyframes sp-beat { 0%, 100% { transform: scale(1); } 14% { transform: scale(1.14); } 28% { transform: scale(1); } 42% { transform: scale(1.09); } 70% { transform: scale(1); } }
+      @media (prefers-reduced-motion: reduce) { .sp__logo .sp__beat { animation: none; } }
+    </style>
+  </head>
+  <body>
+    <div id="splash" data-testid="splash" aria-hidden="true">
+      <svg class="sp__logo" viewBox="0 0 512 512" width="128" height="128">
+        <defs>
+          <radialGradient id="sp-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#2a1218" /><stop offset="1" stop-color="#0e0709" /></radialGradient>
+          <linearGradient id="sp-page" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf4ee" /><stop offset="1" stop-color="#efe2d8" /></linearGradient>
+          <radialGradient id="sp-heart" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#ff4b5c" /><stop offset="0.6" stop-color="#d90f2b" /><stop offset="1" stop-color="#8e0618" /></radialGradient>
+        </defs>
+        <g class="sp__pagegrp">
+          <rect width="512" height="512" fill="url(#sp-bg)" />
+          <rect x="136" y="150" width="240" height="226" rx="26" fill="url(#sp-page)" />
+          <path d="M136 176a26 26 0 0 1 26-26h188a26 26 0 0 1 26 26v28H136z" fill="#b30c25" />
+          <rect x="186" y="128" width="18" height="48" rx="9" fill="#e9d9cc" stroke="#0e0709" stroke-width="4" />
+          <rect x="308" y="128" width="18" height="48" rx="9" fill="#e9d9cc" stroke="#0e0709" stroke-width="4" />
+        </g>
+        <g class="sp__beat">
+          <path d="M256 352c-6 0-60-36-80-66-16-24-12-56 14-66 20-8 44 0 66 26 22-26 46-34 66-26 26 10 30 42 14 66-20 30-74 66-80 66z" fill="url(#sp-heart)" />
+          <ellipse cx="214" cy="246" rx="14" ry="9" fill="#fff" opacity=".35" transform="rotate(-30 214 246)" />
+        </g>
+      </svg>
+    </div>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

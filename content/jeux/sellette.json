@@ -1,0 +1,1538 @@
+{
+  "meta": {
+    "theme": "Sellette : rafales de questions rapides (60 secondes)",
+    "prefixe": "sel"
+  },
+  "items": [
+    {
+      "id": "sel-001",
+      "texte": "Ton film préféré ?",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-002",
+      "texte": "Ta chanson du moment ?",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-003",
+      "texte": "Ton souvenir de nous préféré ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-004",
+      "texte": "Ton plat favori ?",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-005",
+      "texte": "Ta couleur du moment ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-006",
+      "texte": "Une destination de rêve ?",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-007",
+      "texte": "Ta plus belle qualité selon toi ?",
+      "niveau": 1,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-008",
+      "texte": "Ton parfum préféré ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-009",
+      "texte": "Le moment de la journée où tu penses à moi ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-010",
+      "texte": "Ton endroit préféré à la maison ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-011",
+      "texte": "Un surnom que tu aimes ?",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-012",
+      "texte": "Ta saison préférée ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-013",
+      "texte": "Un mot qui te fait sourire ?",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-014",
+      "texte": "Ton premier souvenir de moi ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-015",
+      "texte": "Ton dessert idéal ?",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-016",
+      "texte": "Une qualité que tu admires chez moi ?",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-017",
+      "texte": "Ta boisson préférée ?",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-018",
+      "texte": "Une habitude de moi qui te fait rire ?",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-019",
+      "texte": "Un endroit où tu veux m'emmener ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-020",
+      "texte": "Ton dimanche idéal ?",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-021",
+      "texte": "Ma tenue préférée sur toi ?",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-022",
+      "texte": "Un compliment que tu rêves d'entendre ?",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-023",
+      "texte": "Ton geste tendre préféré ?",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-024",
+      "texte": "Ton moment préféré pour un câlin ?",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-025",
+      "texte": "Une chanson pour danser collés ?",
+      "niveau": 2,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-026",
+      "texte": "Ce qui te fait craquer chez moi ?",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-027",
+      "texte": "Une soirée idéale à deux en trois mots ?",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-028",
+      "texte": "Ton ambiance préférée : bougies ou lumière tamisée ?",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-029",
+      "texte": "Un endroit où tu aimerais un massage ?",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-030",
+      "texte": "Un défi tendre que tu relèverais ?",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-031",
+      "texte": "Le baiser le plus marquant ?",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-032",
+      "texte": "Ton regard préféré chez moi ?",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-033",
+      "texte": "Un jeu de rôle qui te ferait rire ?",
+      "niveau": 2,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-034",
+      "texte": "Un mot doux à glisser à mon oreille ?",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-035",
+      "texte": "Ta tenue de nuit idéale ?",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-036",
+      "texte": "Ce que tu fais pour me séduire ?",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-037",
+      "texte": "Un cadeau coquin mais tendre ?",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-038",
+      "texte": "Ton plus beau frisson ?",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-039",
+      "texte": "Un endroit pour un baiser surprise ?",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-040",
+      "texte": "Ce qui te met dans l'ambiance ?",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-041",
+      "texte": "Un mot qui te fait fondre quand je le murmure ?",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-042",
+      "texte": "Ton moment préféré de la nuit ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-043",
+      "texte": "Une tenue qui te ferait perdre le fil ?",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-044",
+      "texte": "Un endroit de ton cou que j'oublie parfois ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-045",
+      "texte": "Un fantasme romantique avoué ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-046",
+      "texte": "Une soirée sans écran, ça donne quoi ?",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-047",
+      "texte": "Ce que tu aimes que je fasse en premier ?",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-048",
+      "texte": "Le plus beau frisson de notre histoire ?",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-049",
+      "texte": "Une idée de scénario pour ce soir ?",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-050",
+      "texte": "Un geste qui te fait perdre tes moyens ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-051",
+      "texte": "Ce que tu aimes sentir sur ta peau ?",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-052",
+      "texte": "Une phrase à glisser à l'oreille ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-053",
+      "texte": "Ton rythme idéal : lent ou fougueux ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-054",
+      "texte": "Un souvenir brûlant de nous ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-055",
+      "texte": "Un lieu inattendu de la maison pour s'embrasser ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-056",
+      "texte": "Ce que je fais qui te rend fou/folle ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-057",
+      "texte": "Le massage idéal en trois mots ?",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-058",
+      "texte": "Une audace que tu oserais ce soir ?",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-059",
+      "texte": "Ce que tu garderais de cette nuit ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-060",
+      "texte": "Ton mot de passe pour une nuit réussie ?",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-061",
+      "texte": "Ton plat préféré ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-062",
+      "texte": "Ton plus beau souvenir de nous ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-063",
+      "texte": "Ton endroit de rêve pour des vacances ?",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-064",
+      "texte": "Ton animal préféré ?",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-065",
+      "texte": "Ton film culte ?",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-066",
+      "texte": "Ton plus grand rêve ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-067",
+      "texte": "Ton petit défaut qui me fait craquer ?",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-068",
+      "texte": "Ta plus grande peur ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-069",
+      "texte": "Ton moment préféré de la journée ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-070",
+      "texte": "Ta boisson du soir ?",
+      "niveau": 1,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-071",
+      "texte": "Ton héros ou héroïne d'enfance ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-072",
+      "texte": "Ton objet porte-bonheur ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-073",
+      "texte": "Ton plus beau cadeau reçu ?",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-074",
+      "texte": "Ton talent caché ?",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-075",
+      "texte": "Ta destination de rêve avec moi ?",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-076",
+      "texte": "Ta qualité préférée chez moi ?",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-077",
+      "texte": "Ton plus gros fou rire ?",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-078",
+      "texte": "Le plat que tu détestes ?",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-079",
+      "texte": "Ton livre préféré ?",
+      "niveau": 1,
+      "tags": [
+        "ecriture"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-080",
+      "texte": "Ton activité détente ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-081",
+      "texte": "Ta série du moment ?",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-082",
+      "texte": "Ta première impression de moi ?",
+      "niveau": 1,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-083",
+      "texte": "Ton endroit préféré chez nous ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-084",
+      "texte": "Ton rituel du matin ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-085",
+      "texte": "Ton souvenir d'enfance préféré ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-086",
+      "texte": "Ton surnom pour moi ?",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-087",
+      "texte": "Ton moment idéal pour un câlin ?",
+      "niveau": 1,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-088",
+      "texte": "La chanson de notre histoire ?",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-089",
+      "texte": "Ton plus beau baiser ?",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-090",
+      "texte": "Ta tenue préférée sur moi ?",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-091",
+      "texte": "Le geste qui te trouble le plus ?",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-092",
+      "texte": "Ton massage rêvé ?",
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-093",
+      "texte": "Ton parfum préféré sur moi ?",
+      "niveau": 2,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-094",
+      "texte": "La phrase qui te fait rougir ?",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-095",
+      "texte": "Ton endroit préféré pour un baiser ?",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-096",
+      "texte": "Ton rendez-vous romantique idéal ?",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-097",
+      "texte": "Ta chanson pour un slow collé ?",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-098",
+      "texte": "Ton moment de séduction préféré ?",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-099",
+      "texte": "Ton jeu coquin préféré ?",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-100",
+      "texte": "Le regard de moi que tu préfères ?",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-101",
+      "texte": "Ta tenue de nuit idéale sur moi ?",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-102",
+      "texte": "Ton petit nom coquin préféré ?",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-103",
+      "texte": "Ton heure favorite pour un câlin ?",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-104",
+      "texte": "Ta lumière idéale pour une soirée intime ?",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-105",
+      "texte": "Ton ambiance sonore idéale ?",
+      "niveau": 2,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-106",
+      "texte": "Ton défi coquin le plus drôle ?",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-107",
+      "texte": "Ta première pensée en me voyant en tenue de soirée ?",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-108",
+      "texte": "Ton cadeau coquin rêvé ?",
+      "niveau": 2,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-109",
+      "texte": "L'endroit de mon visage que tu préfères embrasser ?",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-110",
+      "texte": "Ton bain idéal à deux ?",
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-111",
+      "texte": "Ton premier frisson avec moi ?",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-112",
+      "texte": "Ton dessert pour un tête-à-tête ?",
+      "niveau": 2,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-113",
+      "texte": "Ton moment le plus tendre ?",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-114",
+      "texte": "Ta façon préférée de te réveiller avec moi ?",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-115",
+      "texte": "Ton mot doux préféré ?",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-116",
+      "texte": "Ton jeu de rôle le plus drôle ?",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-117",
+      "texte": "Ta soirée parfaite à la maison ?",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-118",
+      "texte": "Le plus beau compliment que je t'ai fait ?",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-119",
+      "texte": "Ton coup de cœur chez moi ?",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-120",
+      "texte": "Ta danse préférée avec moi ?",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-121",
+      "texte": "Ton fantasme le plus doux ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-122",
+      "texte": "Ta zone la plus sensible ?",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-123",
+      "texte": "Ton moment brûlant préféré ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-124",
+      "texte": "Le mot qui te fait fondre ?",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-125",
+      "texte": "La tenue qui t'affole chez moi ?",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-126",
+      "texte": "Ta caresse préférée ?",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-127",
+      "texte": "Ton rythme idéal ?",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-128",
+      "texte": "Ton scénario du soir ?",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-129",
+      "texte": "L'endroit de chez nous le plus torride ?",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-130",
+      "texte": "Ta position préférée pour un câlin brûlant ?",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-131",
+      "texte": "Ton souvenir le plus chaud de nous deux ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-132",
+      "texte": "Ta sensation préférée sur la peau ?",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-133",
+      "texte": "Ton massage le plus sensuel ?",
+      "niveau": 3,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-134",
+      "texte": "Ton envie secrète de ce soir ?",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-135",
+      "texte": "Ton défi le plus osé ?",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-136",
+      "texte": "Ton rôle de rêve pour un jeu ?",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-137",
+      "texte": "Ton heure préférée pour t'abandonner ?",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-138",
+      "texte": "Ta chanson la plus sensuelle ?",
+      "niveau": 3,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-139",
+      "texte": "Ta phrase de séduction préférée ?",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-140",
+      "texte": "Ta plus grande audace avec moi ?",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-141",
+      "texte": "Ton mot murmuré préféré ?",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-142",
+      "texte": "Ton accessoire sensuel préféré ?",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-143",
+      "texte": "Ta lumière idéale pour une nuit torride ?",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-144",
+      "texte": "Ton moment préféré juste après ?",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-145",
+      "texte": "Ton baiser le plus intense ?",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-146",
+      "texte": "Ton idée pour pimenter notre prochaine soirée ?",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-147",
+      "texte": "Ta tenue idéale pour me séduire ?",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-148",
+      "texte": "Ta meilleure surprise sensuelle ?",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-149",
+      "texte": "L'endroit de mon corps que tu préfères embrasser ?",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-150",
+      "texte": "Ta douche ou ton bain idéal à deux ?",
+      "niveau": 3,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-151",
+      "texte": "Ton souvenir sensuel le plus doux ?",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-152",
+      "texte": "Ta nuit idéale en trois mots ?",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-153",
+      "texte": "Ton plus grand désir pour ce week-end ?",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-154",
+      "texte": "Ton plus beau voyage ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-155",
+      "texte": "Ta plus grande maladresse ?",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-156",
+      "texte": "Ta tradition préférée ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-157",
+      "texte": "Ta recette fétiche ?",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-158",
+      "texte": "Ton artiste préféré ?",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-159",
+      "texte": "Ton mot tendre du jour ?",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-160",
+      "texte": "Ton geste le plus brûlant ?",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-161",
+      "texte": "Quel mot doux aimerais-tu entendre le plus souvent ?",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-162",
+      "texte": "Quel est notre souvenir le plus tendre selon toi ?",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-163",
+      "texte": "Quel voyage à deux te fait le plus rêver ?",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "sel-164",
+      "texte": "Quelle est la chose la plus drôle que j'ai faite pour toi ?",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-165",
+      "texte": "Qu'est-ce que tu lis dans mon regard en ce moment ?",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-166",
+      "texte": "Où aimes-tu le plus être touché(e) avec douceur ?",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-167",
+      "texte": "Quel mot aimerais-tu que j'écrive sur ta peau ?",
+      "niveau": 2,
+      "tags": [
+        "ecriture"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "sel-168",
+      "texte": "Quel petit défi sensuel accepterais-tu ce soir ?",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "sel-169",
+      "texte": "Quelle position te rend le plus détendu(e) dans le lit ?",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "sel-170",
+      "texte": "Quelle ambiance préfères-tu pour une soirée à deux ?",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    }
+  ]
+}

@@ -1,0 +1,581 @@
+{
+ "meta": {
+  "theme": "jeux au lit",
+  "champs_specifiques": [
+   "duree_min",
+   "materiel"
+  ]
+ },
+ "items": [
+  {
+   "id": "lit-001",
+   "texte": "Massage guidé à la minute : une minute les épaules, une minute la nuque, une minute le dos. Au signal, on échange les rôles.",
+   "niveau": 1,
+   "tags": [
+    "massage",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": [
+    "huile de massage"
+   ]
+  },
+  {
+   "id": "lit-002",
+   "texte": "Devine où je te touche : yeux fermés, un doigt se pose sur ta peau. Tu pointes l'endroit sur ton corps. Trois essais chacun.",
+   "niveau": 1,
+   "tags": [
+    "toucher",
+    "lit",
+    "jeu-de-role"
+   ],
+   "duree_min": 10,
+   "materiel": [
+    "bandeau"
+   ]
+  },
+  {
+   "id": "lit-003",
+   "texte": "Chuchote-lui trois choses que tu as remarquées chez lui aujourd'hui, sans qu'il ouvre les yeux.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "duree_min": 5,
+   "materiel": []
+  },
+  {
+   "id": "lit-004",
+   "texte": "Dis-moi ce que tu préfères : chacun cite à tour de rôle un geste tendre qu'il adore recevoir. Dix tours, sans répéter.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-005",
+   "texte": "Les paumes dans les paumes, allongés face à face : respirez ensemble en silence pendant trois minutes, puis souriez.",
+   "niveau": 1,
+   "tags": [
+    "sensoriel",
+    "lit",
+    "regard"
+   ],
+   "duree_min": 5,
+   "materiel": []
+  },
+  {
+   "id": "lit-006",
+   "texte": "Massage des mains : cinq minutes chacun, en prenant le temps de chaque doigt, avec une crème parfumée.",
+   "niveau": 1,
+   "tags": [
+    "massage",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": [
+    "crème pour les mains"
+   ]
+  },
+  {
+   "id": "lit-007",
+   "texte": "Raconte le souvenir de nous qui te fait encore sourire, en chuchotant, la tête sur son épaule.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "lit",
+    "mots-doux"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-008",
+   "texte": "Lecture à voix basse : choisis un passage d'un livre qui te plaît et lis-le tout contre son oreille.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "duree_min": 15,
+   "materiel": [
+    "un livre"
+   ]
+  },
+  {
+   "id": "lit-009",
+   "texte": "Dessine du bout du doigt un mot doux dans son dos ; il doit le deviner. Puis on inverse.",
+   "niveau": 1,
+   "tags": [
+    "toucher",
+    "lit",
+    "ecriture"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-010",
+   "texte": "Caresse du cuir chevelu : dix minutes de doigts dans les cheveux, sans un mot, jusqu'à ce qu'elle s'endorme presque.",
+   "niveau": 1,
+   "tags": [
+    "massage",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-011",
+   "texte": "Compliment en cascade : chacun enchaîne un compliment sur l'autre sans hésiter, jusqu'à ce que l'un des deux rie.",
+   "niveau": 1,
+   "tags": [
+    "humour",
+    "mots-doux",
+    "lit"
+   ],
+   "duree_min": 5,
+   "materiel": []
+  },
+  {
+   "id": "lit-012",
+   "texte": "Les yeux fermés, reconnais-moi au toucher : je pose ma main, mon front, mon coude. Qu'est-ce que c'est ?",
+   "niveau": 1,
+   "tags": [
+    "toucher",
+    "lit",
+    "humour"
+   ],
+   "duree_min": 5,
+   "materiel": [
+    "bandeau"
+   ]
+  },
+  {
+   "id": "lit-013",
+   "texte": "Cuillère à cuillère : restez enlacés en silence le temps d'une chanson entière, puis dites chacun ce que vous avez ressenti.",
+   "niveau": 1,
+   "tags": [
+    "musique",
+    "sensoriel",
+    "lit"
+   ],
+   "duree_min": 5,
+   "materiel": [
+    "une playlist douce"
+   ]
+  },
+  {
+   "id": "lit-014",
+   "texte": "Pose-lui trois questions que tu n'as jamais osé poser sur ses envies de voyage. Réponses chuchotées.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "voyage",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-015",
+   "texte": "Massage des pieds à tour de rôle, trois minutes chacun, pendant que l'autre raconte sa journée idéale.",
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": [
+    "huile de massage"
+   ]
+  },
+  {
+   "id": "lit-016",
+   "texte": "Bandeau sur les yeux, elle reçoit une surprise sensorielle : plume, glaçon, souffle tiède. Elle devine chaque sensation.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "lit",
+    "surprise"
+   ],
+   "duree_min": 15,
+   "materiel": [
+    "bandeau",
+    "une plume",
+    "un glaçon"
+   ]
+  },
+  {
+   "id": "lit-017",
+   "texte": "Dis-moi ce que tu préfères, version audacieuse : à tour de rôle, avoue un geste qui te fait frissonner. Interdit de rougir.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "lit",
+    "defi"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-018",
+   "texte": "Mots chuchotés : glisse à son oreille une phrase de ton choix, de plus en plus suggestive à chaque tour. On arrête quand on veut.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-019",
+   "texte": "Carte au trésor sur la peau : trace du doigt un chemin du poignet à l'épaule. Il doit dire où il s'arrête.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-020",
+   "texte": "Massage à la minute, version lente : chaque minute change de zone, l'autre annonce « plus doucement » ou « encore ».",
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "lit"
+   ],
+   "duree_min": 15,
+   "materiel": [
+    "huile de massage",
+    "minuteur"
+   ]
+  },
+  {
+   "id": "lit-021",
+   "texte": "Souffle chaud : approche-toi de son cou et souffle trois fois à des endroits différents. Elle choisit sa préférée.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "lit",
+    "toucher"
+   ],
+   "duree_min": 5,
+   "materiel": []
+  },
+  {
+   "id": "lit-022",
+   "texte": "Les yeux bandés, il goûte des fruits ou du chocolat que tu lui donnes à la main, puis il t'offre un baiser pour chaque bonne réponse.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "cuisine",
+    "lit"
+   ],
+   "duree_min": 15,
+   "materiel": [
+    "bandeau",
+    "fruits",
+    "chocolat"
+   ]
+  },
+  {
+   "id": "lit-023",
+   "texte": "Défi du silence : pendant cinq minutes, communiquez uniquement par caresses. Qui craque et parle en premier perd un gage tendre.",
+   "niveau": 2,
+   "tags": [
+    "defi",
+    "toucher",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-024",
+   "texte": "Gage du dé coquin version câlin : le perdant d'un pierre-feuille-ciseaux offre un baiser dans le cou au choix du gagnant.",
+   "niveau": 2,
+   "tags": [
+    "defi",
+    "humour",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-025",
+   "texte": "Massage du dos à la bougie de massage tiédie : écris ton prénom en gouttes puis efface-le du bout des doigts.",
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "sensoriel",
+    "lit"
+   ],
+   "duree_min": 15,
+   "materiel": [
+    "bougie de massage"
+   ]
+  },
+  {
+   "id": "lit-026",
+   "texte": "Interview intime : pose cinq questions sur ce qui lui plaît le plus dans vos soirées, elle répond en chuchotant.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "lit",
+    "jeu-de-role"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-027",
+   "texte": "Plume et fantaisie : promène une plume le long de son bras, de son épaule à ses doigts, en racontant une histoire à voix basse.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "lit",
+    "mots-doux"
+   ],
+   "duree_min": 10,
+   "materiel": [
+    "une plume"
+   ]
+  },
+  {
+   "id": "lit-028",
+   "texte": "Compte à rebours câlin : dix baisers, chacun à un endroit différent, annoncés à l'oreille juste avant.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "lit",
+    "mots-doux"
+   ],
+   "duree_min": 5,
+   "materiel": []
+  },
+  {
+   "id": "lit-029",
+   "texte": "Marque ta place : chacun à son tour pose un baiser, l'autre dit « chaud » ou « froid » pour deviner l'endroit visé la fois suivante.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "lit",
+    "humour"
+   ],
+   "duree_min": 10,
+   "materiel": [
+    "bandeau"
+   ]
+  },
+  {
+   "id": "lit-030",
+   "texte": "Danse allongée : sans quitter le lit, laissez la musique guider vos mains et vos épaules, front contre front.",
+   "niveau": 2,
+   "tags": [
+    "danse",
+    "musique",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": [
+    "une playlist"
+   ]
+  },
+  {
+   "id": "lit-031",
+   "texte": "Lenteur imposée : pendant dix minutes, aucun geste ne doit durer moins de dix secondes. Le rythme décide du reste.",
+   "niveau": 3,
+   "tags": [
+    "defi",
+    "sensoriel",
+    "lit"
+   ],
+   "duree_min": 15,
+   "materiel": [
+    "minuteur"
+   ]
+  },
+  {
+   "id": "lit-032",
+   "texte": "Dis-moi ce que tu préfères, version brûlante : chuchote le geste que tu rêves de recevoir ce soir, sans détour mais sans gros mots.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-033",
+   "texte": "Massage à l'huile chaude de la nuque jusqu'au creux des reins, très lentement, avec comme seule consigne : ne pas s'arrêter.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel",
+    "lit"
+   ],
+   "duree_min": 20,
+   "materiel": [
+    "huile chauffée"
+   ]
+  },
+  {
+   "id": "lit-034",
+   "texte": "Bandeau et glaçon : chaque trace froide est suivie d'un souffle chaud ; elle indique quelle sensation elle veut prolonger.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "lit",
+    "toucher"
+   ],
+   "duree_min": 15,
+   "materiel": [
+    "bandeau",
+    "un glaçon"
+   ]
+  },
+  {
+   "id": "lit-035",
+   "texte": "Chuchote-lui une scène que tu imagines pour le week-end prochain, en détails sensuels, et laisse-le réagir sans parler.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-036",
+   "texte": "Maître du tempo : un seul pilote pendant cinq minutes, l'autre n'a qu'à dire « stop » ou « continue ». On inverse ensuite.",
+   "niveau": 3,
+   "tags": [
+    "defi",
+    "lit",
+    "toucher"
+   ],
+   "duree_min": 15,
+   "materiel": [
+    "minuteur"
+   ]
+  },
+  {
+   "id": "lit-037",
+   "texte": "Les mains seulement : explorez-vous du bout des doigts, yeux fermés, en annonçant ce que vous aimez le plus. Dix minutes.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "sensoriel",
+    "lit"
+   ],
+   "duree_min": 15,
+   "materiel": [
+    "bandeau"
+   ]
+  },
+  {
+   "id": "lit-038",
+   "texte": "Confidence de minuit : avoue à l'oreille un fantasme tendre que tu n'as jamais raconté. L'autre répond uniquement par un baiser.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "lit",
+    "surprise"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-039",
+   "texte": "Le jeu du chaud-froid sur la peau : de la souffle chaud à la paume fraîche, découvre où elle frissonne le plus.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "lit",
+    "toucher"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-040",
+   "texte": "Mini-pause lumière : une seule bougie, aucun mot, juste vos regards et vos mains qui s'attardent pendant une chanson entière.",
+   "niveau": 3,
+   "tags": [
+    "regard",
+    "musique",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": [
+    "une bougie",
+    "une chanson"
+   ]
+  },
+  {
+   "id": "lit-041",
+   "texte": "Dîner au lit : nourris-le bouchée par bouchée, avec des fruits ou du fromage, et chaque bouchée mérite un compliment.",
+   "niveau": 2,
+   "tags": [
+    "cuisine",
+    "lit",
+    "sensoriel"
+   ],
+   "duree_min": 20,
+   "materiel": [
+    "fruits",
+    "petite assiette"
+   ]
+  },
+  {
+   "id": "lit-042",
+   "texte": "Duel de caresses : trois minutes chacun, l'autre note sur dix, et l'écart des notes décide de la boisson du lendemain matin.",
+   "niveau": 2,
+   "tags": [
+    "defi",
+    "humour",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": [
+    "minuteur"
+   ]
+  },
+  {
+   "id": "lit-043",
+   "texte": "Lettre sur la peau : écris du doigt une phrase dans son dos, mot par mot, et laisse-le la lire à voix haute.",
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "toucher",
+    "lit"
+   ],
+   "duree_min": 10,
+   "materiel": []
+  },
+  {
+   "id": "lit-044",
+   "texte": "Réveil en douceur : pose un baiser chaque fois que la minuterie sonne, au rythme de plus en plus rapproché.",
+   "niveau": 3,
+   "tags": [
+    "surprise",
+    "lit",
+    "toucher"
+   ],
+   "duree_min": 10,
+   "materiel": [
+    "minuteur"
+   ]
+  }
+ ]
+}

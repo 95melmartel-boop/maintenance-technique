@@ -1,0 +1,680 @@
+{
+ "meta": {
+  "theme": "defis-media",
+  "description": "Paires de défis avec photo ou vidéo de soi uniquement; le receveur n'a aucune mission média; tout à la maison."
+ },
+ "items": [
+  {
+   "id": "med-001",
+   "niveau": 2,
+   "theme": "Tenue du soir",
+   "mission_monsieur": "Prépare une surprise pour son retour, ou pour quand il aura fini ce qu'il fait : une lumière, une musique, un geste.",
+   "mission_madame": "Prends une photo de toi dans la tenue que tu portes ce soir, chez vous, et envoie-la à ton partenaire quand tu le décides.",
+   "revelation": "Une photo de la tenue, une surprise prête à l'arrivée : l'attente a duré juste ce qu'il fallait.",
+   "texte": "Une photo de la tenue, une surprise prête à l'arrivée : l'attente a duré juste ce qu'il fallait.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Prépare l'ambiance avant la fin de la journée.",
+   "indice_neutre_madame": "Un message pourrait t'arriver dans la soirée.",
+   "tags": [
+    "photo",
+    "tenue",
+    "surprise"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-002",
+   "niveau": 2,
+   "theme": "Miroir de la chambre",
+   "mission_monsieur": "Prends une photo de toi en chemise ouverte devant le miroir de la chambre, seul, et envoie-la quand tu te sens à l'aise.",
+   "mission_madame": "Pendant que tu es dans une autre pièce, prépare la chambre : un parfum, des bougies, un plaid doux.",
+   "revelation": "Une photo dans le miroir, une chambre prête : la porte s'ouvre sur ce que l'image promettait.",
+   "texte": "Une photo dans le miroir, une chambre prête : la porte s'ouvre sur ce que l'image promettait.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Un petit signe peut t'arriver.",
+   "indice_neutre_madame": "Fais la chambre belle sans rien dire.",
+   "tags": [
+    "photo",
+    "tenue",
+    "surprise"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-003",
+   "niveau": 2,
+   "theme": "Sourire du matin",
+   "mission_monsieur": "Prépare un petit-déjeuner lent, pour deux, et garde-le au chaud jusqu'à ce que ta partenaire apparaisse.",
+   "mission_madame": "Prends au réveil une photo de ton sourire ensommeillé, sous la couette, et envoie-la à ton partenaire déjà levé.",
+   "revelation": "Un sourire sous la couette, un petit-déjeuner au chaud : le matin a été doux.",
+   "texte": "Un sourire sous la couette, un petit-déjeuner au chaud : le matin a été doux.",
+   "moment": "week-end",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Ce matin, garde les assiettes au chaud.",
+   "indice_neutre_madame": "Ce matin, il y a peut-être un signe à l'étage.",
+   "tags": [
+    "photo",
+    "surprise",
+    "cuisine"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-004",
+   "niveau": 3,
+   "theme": "Vidéo surprise",
+   "mission_monsieur": "Enregistre une courte vidéo de toi (15 secondes max) à lui dire ce que tu as envie de lui faire ce soir, sans être cru, et envoie-la sans prévenir.",
+   "mission_madame": "Dans l'après-midi, glisse un mot ou un objet inattendu dans son sac ou sa veste, avant qu'il ne rentre.",
+   "revelation": "Une vidéo reçue sans prévenir, un petit objet trouvé sans le chercher : la soirée est partie très tôt.",
+   "texte": "Une vidéo reçue sans prévenir, un petit objet trouvé sans le chercher : la soirée est partie très tôt.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Il pourrait y avoir une notification inattendue.",
+   "indice_neutre_madame": "Un petit objet se cache dans ta journée.",
+   "tags": [
+    "video",
+    "surprise",
+    "mots-doux"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-005",
+   "niveau": 3,
+   "theme": "Message vidéo du soir",
+   "mission_monsieur": "Prépare le salon pour son retour : lumière douce, boisson fraîche, musique lente, sans lui en parler.",
+   "mission_madame": "Filme-toi 20 secondes en train de lui souffler un mot doux et envoie-le-lui juste avant son retour, sans prévenir.",
+   "revelation": "Un message soufflé avant qu'il rentre, un salon déjà prêt : il n'a même pas eu le temps de poser ses clés.",
+   "texte": "Un message soufflé avant qu'il rentre, un salon déjà prêt : il n'a même pas eu le temps de poser ses clés.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Garde la maison prête.",
+   "indice_neutre_madame": "Garde ton téléphone chargé.",
+   "tags": [
+    "video",
+    "surprise",
+    "soiree"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-006",
+   "niveau": 2,
+   "theme": "Robe du week-end",
+   "mission_monsieur": "Réserve-toi un moment pour préparer un petit rituel : douche, parfum, chemise propre.",
+   "mission_madame": "Prends une photo de toi dans la robe ou la tenue que tu portes pour la soirée, sans visage si tu préfères, et envoie-la quand tu veux.",
+   "revelation": "Une photo de la robe, un rituel de préparation : le rendez-vous avait déjà commencé avant d'avoir lieu.",
+   "texte": "Une photo de la robe, un rituel de préparation : le rendez-vous avait déjà commencé avant d'avoir lieu.",
+   "moment": "week-end",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Il y a un petit rituel à te réserver.",
+   "indice_neutre_madame": "Prends ton temps pour te préparer.",
+   "tags": [
+    "photo",
+    "tenue",
+    "soiree"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-007",
+   "niveau": 2,
+   "theme": "Ombre du couloir",
+   "mission_monsieur": "Prends une photo de ton ombre dans le couloir de la maison, éclairée par une bougie, et envoie-la sans commentaire.",
+   "mission_madame": "Garde la soirée libre et prépare un petit mot manuscrit, un seul, à glisser quelque part dans la maison.",
+   "revelation": "Une ombre dans un couloir, un petit mot glissé dans la maison : une porte entrouverte a fait le reste.",
+   "texte": "Une ombre dans un couloir, un petit mot glissé dans la maison : une porte entrouverte a fait le reste.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Ton téléphone pourrait te surprendre.",
+   "indice_neutre_madame": "Garde un œil sur ton téléphone.",
+   "tags": [
+    "photo",
+    "surprise",
+    "regard"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-008",
+   "niveau": 3,
+   "theme": "Signature sur la peau",
+   "mission_monsieur": "Ce soir, écris à la main un petit mot doux sur le support de ton choix et laisse-le à un endroit où il le trouvera.",
+   "mission_madame": "Écris au marqueur lavable un mot doux sur ton avant-bras, prends-le en photo et envoie-le-lui, sans que tu aies à montrer plus que ton bras.",
+   "revelation": "Un mot sur un avant-bras, un mot laissé dans la maison : le stylo n'a pas fini de servir.",
+   "texte": "Un mot sur un avant-bras, un mot laissé dans la maison : le stylo n'a pas fini de servir.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Garde de quoi écrire à portée de main.",
+   "indice_neutre_madame": "Un stylo trouvera son chemin ce soir.",
+   "tags": [
+    "photo",
+    "ecriture",
+    "mots-doux"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-009",
+   "niveau": 2,
+   "theme": "Selfie de la douche",
+   "mission_monsieur": "Prends un selfie de toi, cheveux mouillés et serviette sur les épaules, et envoie-le juste après ta douche.",
+   "mission_madame": "En fin de soirée, prépare une boisson fraîche pour deux et attends-le en souriant.",
+   "revelation": "Un selfie après la douche, une boisson prête : la soirée a pris un air de vacances.",
+   "texte": "Un selfie après la douche, une boisson prête : la soirée a pris un air de vacances.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Une photo pourrait t'arriver après la douche.",
+   "indice_neutre_madame": "Garde une boisson fraîche en réserve.",
+   "tags": [
+    "photo",
+    "bain",
+    "surprise"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-010",
+   "niveau": 2,
+   "theme": "Clin d'œil animé",
+   "mission_monsieur": "Ce soir, prépare un geste complice à lui offrir sans prévenir : un baiser soufflé, un petit mot, un clin d'œil.",
+   "mission_madame": "Filme-toi 10 secondes en train de faire un clin d'œil et un sourire, et envoie la vidéo à ton partenaire sans prévenir.",
+   "revelation": "Un clin d'œil envoyé, un baiser soufflé : la soirée avait ses codes.",
+   "texte": "Un clin d'œil envoyé, un baiser soufflé : la soirée avait ses codes.",
+   "moment": "soiree",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Prépare un geste complice.",
+   "indice_neutre_madame": "Prépare-toi à recevoir un petit signe.",
+   "tags": [
+    "video",
+    "humour",
+    "regard"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-011",
+   "niveau": 3,
+   "theme": "Danse en solo",
+   "mission_monsieur": "Filme-toi 15 secondes en train de danser sur un air lent dans le salon, seul, et envoie la vidéo avant qu'elle ne rentre.",
+   "mission_madame": "Garde la chanson la plus tendre de ta playlist à portée de l'enceinte, et prépare-toi à danser quand il sera là.",
+   "revelation": "Une vidéo de danse envoyée avant le retour, une chanson prête : le premier pas était déjà esquissé.",
+   "texte": "Une vidéo de danse envoyée avant le retour, une chanson prête : le premier pas était déjà esquissé.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Pense à une chanson.",
+   "indice_neutre_madame": "Garde une chanson sous la main.",
+   "tags": [
+    "video",
+    "danse",
+    "musique"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-012",
+   "niveau": 3,
+   "theme": "Dos nu au miroir",
+   "mission_monsieur": "Pendant ce temps, prépare l'huile de massage tiède et un grand plaid sur le lit.",
+   "mission_madame": "Prends une photo de ton dos dans le miroir, vêtue d'un peignoir ouvert ou d'une chemise, et envoie-la quand tu te sens à l'aise. Tu choisis le cadrage.",
+   "revelation": "Un dos dans un miroir, une huile tiède prête : la chambre s'est transformée en salle de repos.",
+   "texte": "Un dos dans un miroir, une huile tiède prête : la chambre s'est transformée en salle de repos.",
+   "moment": "nuit",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Ce soir, tu pourrais être très attendue.",
+   "indice_neutre_madame": "Prépare quelque chose de tiède.",
+   "tags": [
+    "photo",
+    "massage",
+    "sensoriel"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-013",
+   "niveau": 2,
+   "theme": "Chemise du soir",
+   "mission_monsieur": "Prends une photo de toi dans ta chemise préférée, le premier bouton défait, et envoie-la quand elle ne s'y attend pas.",
+   "mission_madame": "Prépare un dîner simple et aux chandelles pour deux, à l'heure où il sera prêt à t'en parler.",
+   "revelation": "Une chemise, un bouton défait, un dîner aux chandelles : la table avait deux invités.",
+   "texte": "Une chemise, un bouton défait, un dîner aux chandelles : la table avait deux invités.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Garde ton téléphone chargé.",
+   "indice_neutre_madame": "Garde du temps pour un dîner.",
+   "tags": [
+    "photo",
+    "tenue",
+    "cuisine"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-014",
+   "niveau": 3,
+   "theme": "Poème filmé",
+   "mission_monsieur": "Choisis un petit livre ou un poème que tu aimerais lire à voix haute ce soir.",
+   "mission_madame": "Enregistre une vidéo de 20 secondes où tu lis un petit poème sensuel, avec ta plus belle voix, et envoie-la en fin de journée.",
+   "revelation": "Un poème lu en vidéo, un livre lu en retour : la soirée est devenue un récital à deux voix.",
+   "texte": "Un poème lu en vidéo, un livre lu en retour : la soirée est devenue un récital à deux voix.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Cherche un beau texte.",
+   "indice_neutre_madame": "Pense à un texte que tu aimes.",
+   "tags": [
+    "video",
+    "ecriture",
+    "mots-doux"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-015",
+   "niveau": 2,
+   "theme": "Tenue de nuit",
+   "mission_monsieur": "Prends une photo de toi dans la tenue de nuit que tu portes ce soir, prêt à te coucher, et envoie-la avant d'éteindre.",
+   "mission_madame": "Ce soir, prépare un petit geste ou un mot tendre à lui offrir avant de dormir.",
+   "revelation": "Une tenue de nuit en photo, un geste tendre préparé : le sommeil attendra.",
+   "texte": "Une tenue de nuit en photo, un geste tendre préparé : le sommeil attendra.",
+   "moment": "nuit",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Ton téléphone vibrera avant de dormir.",
+   "indice_neutre_madame": "Reste éveillée un peu plus tard.",
+   "tags": [
+    "photo",
+    "tenue",
+    "lit"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-016",
+   "niveau": 2,
+   "theme": "Salut de la cuisine",
+   "mission_monsieur": "Dans la soirée, viens lui donner un baiser à l'improviste, là où elle ne s'y attend pas.",
+   "mission_madame": "Filme-toi 10 secondes en train de lui lancer un baiser avec un tablier ou un torchon sur l'épaule, et envoie-le sans prévenir.",
+   "revelation": "Un baiser lancé en vidéo, un baiser donné en vrai : la maison a eu un parfum de fête.",
+   "texte": "Un baiser lancé en vidéo, un baiser donné en vrai : la maison a eu un parfum de fête.",
+   "moment": "soiree",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Prépare-toi à faire un détour par la cuisine.",
+   "indice_neutre_madame": "Il y aura peut-être une surprise en cuisine.",
+   "tags": [
+    "video",
+    "cuisine",
+    "humour"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-017",
+   "niveau": 3,
+   "theme": "Reflet dans le bain",
+   "mission_monsieur": "Prends une photo de la vapeur et de tes épaules dans le bain, sans montrer plus, et envoie-la en y ajoutant un « tu viens ? ».",
+   "mission_madame": "Prévois un moment libre ce soir et décide librement de ce qui te fait envie, y compris de ne rien faire de particulier.",
+   "revelation": "Une photo pleine de vapeur, un soir libre : le bain a accueilli un deuxième invité, ou un simple compagnon de conversation.",
+   "texte": "Une photo pleine de vapeur, un soir libre : le bain a accueilli un deuxième invité, ou un simple compagnon de conversation.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "indice_neutre_monsieur": "Quelque chose pourrait t'arriver pendant la soirée.",
+   "indice_neutre_madame": "Garde-toi un moment libre ce soir.",
+   "tags": [
+    "photo",
+    "bain",
+    "mots-doux"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-018",
+   "niveau": 2,
+   "theme": "Petite robe, grand sourire",
+   "mission_monsieur": "Prépare une boisson, un plaid et une surprise pour la soirée, puis fais comme si de rien n'était.",
+   "mission_madame": "Prends une photo de toi avec une robe que tu n'as pas mise depuis longtemps, juste pour lui, et envoie-la quand tu te sens belle.",
+   "revelation": "Une robe retrouvée, une surprise discrète : la soirée a rouvert un tiroir de souvenirs.",
+   "texte": "Une robe retrouvée, une surprise discrète : la soirée a rouvert un tiroir de souvenirs.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Pense à ce qui rendra la soirée plus douce.",
+   "indice_neutre_madame": "Pense à une tenue oubliée.",
+   "tags": [
+    "photo",
+    "tenue",
+    "souvenirs"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-019",
+   "niveau": 3,
+   "theme": "Murmure filmé",
+   "mission_monsieur": "Filme-toi 15 secondes en train de murmurer à l'objectif une phrase tendre et un peu audacieuse, puis envoie-la sans prévenir.",
+   "mission_madame": "Prépare un petit mot écrit à la main, à glisser sur son oreiller ou son bureau au moment de ton choix.",
+   "revelation": "Un murmure filmé, un mot déposé : la maison s'est mise à parler à voix basse.",
+   "texte": "Un murmure filmé, un mot déposé : la maison s'est mise à parler à voix basse.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Ce soir, tu pourrais recevoir un signe.",
+   "indice_neutre_madame": "Garde un bout de papier près de toi.",
+   "tags": [
+    "video",
+    "mots-doux",
+    "surprise"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-020",
+   "niveau": 3,
+   "theme": "Coup de chaud du dimanche",
+   "mission_monsieur": "Ce dimanche, prévois un après-midi tranquille : volets mi-clos, thé chaud et plaid pour deux.",
+   "mission_madame": "Prends une photo de ton épaule dénudée sous un pull trop large, seule et sans visage, et envoie-la quand tu en as envie.",
+   "revelation": "Une épaule sous un grand pull, un après-midi préparé : la sieste a été tout sauf sage.",
+   "texte": "Une épaule sous un grand pull, un après-midi préparé : la sieste a été tout sauf sage.",
+   "moment": "week-end",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Réserve ton dimanche après-midi.",
+   "indice_neutre_madame": "Garde l'après-midi libre.",
+   "tags": [
+    "photo",
+    "sensoriel",
+    "lit"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-021",
+   "niveau": 2,
+   "theme": "Chanson dédiée",
+   "mission_monsieur": "Enregistre une vidéo de toi chantant, même faux, un refrain qui te fait penser à elle, et envoie-la sans prévenir.",
+   "mission_madame": "Cherche une chanson qui te fait penser à ton partenaire et garde-la pour la soirée.",
+   "revelation": "Un refrain chanté faux, une chanson choisie : le salon est devenu une scène à deux.",
+   "texte": "Un refrain chanté faux, une chanson choisie : le salon est devenu une scène à deux.",
+   "moment": "soiree",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Garde la voix en forme.",
+   "indice_neutre_madame": "Garde une chanson dans ta manche.",
+   "tags": [
+    "video",
+    "musique",
+    "humour"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-022",
+   "niveau": 2,
+   "theme": "Lueur de bougie",
+   "mission_monsieur": "Éteins les écrans à l'heure du crépuscule et laisse la maison s'assombrir doucement.",
+   "mission_madame": "Prends une photo de toi à la lueur de deux bougies, en pull ou en robe douce, et envoie-la à l'heure du crépuscule.",
+   "revelation": "Une photo à la lueur d'une bougie, une maison qui s'assombrit : le soir est tombé en douceur.",
+   "texte": "Une photo à la lueur d'une bougie, une maison qui s'assombrit : le soir est tombé en douceur.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Laisse venir le soir.",
+   "indice_neutre_madame": "Au crépuscule, la lumière change.",
+   "tags": [
+    "photo",
+    "soiree",
+    "sensoriel"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-023",
+   "niveau": 2,
+   "theme": "Tutoriel de baiser",
+   "mission_monsieur": "Filme-toi 10 secondes en train d'expliquer très sérieusement comment embrasser ta partenaire, avec un clin d'œil, et envoie la vidéo.",
+   "mission_madame": "Dans la soirée, viens lui demander un moment rien que pour vous deux, avec un air malicieux.",
+   "revelation": "Un tutoriel de baiser vidéo, un cours pratique réclamé : tout le monde est sorti de l'école avec une excellente note.",
+   "texte": "Un tutoriel de baiser vidéo, un cours pratique réclamé : tout le monde est sorti de l'école avec une excellente note.",
+   "moment": "soiree",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Garde la bonne humeur pour ce soir.",
+   "indice_neutre_madame": "Garde le sourire pour une leçon.",
+   "tags": [
+    "video",
+    "humour",
+    "toucher"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-024",
+   "niveau": 3,
+   "theme": "Jambe croisée",
+   "mission_monsieur": "Ce soir, prépare un massage de pieds ou de jambes : huile tiède, serviette, musique douce.",
+   "mission_madame": "Prends une photo de tes jambes croisées sur le canapé, en robe ou en pyjama doux, sans visage, et envoie-la quand tu y penses.",
+   "revelation": "Des jambes croisées sur un canapé, un massage préparé : la soirée avait ses meilleurs plans.",
+   "texte": "Des jambes croisées sur un canapé, un massage préparé : la soirée avait ses meilleurs plans.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Garde les mains chaudes pour ce soir.",
+   "indice_neutre_madame": "Garde l'huile à portée.",
+   "tags": [
+    "photo",
+    "massage",
+    "soiree"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-025",
+   "niveau": 3,
+   "theme": "Au bord du lit",
+   "mission_monsieur": "Prends une photo de toi assis au bord du lit, chemise ouverte, regardant l'objectif, et envoie-la sans prévenir.",
+   "mission_madame": "En fin de soirée, prends dix minutes pour te préparer avec soin, puis rejoins-le à ton rythme.",
+   "revelation": "Une photo au bord du lit, dix minutes de préparation : la porte de la chambre s'est refermée derrière vous.",
+   "texte": "Une photo au bord du lit, dix minutes de préparation : la porte de la chambre s'est refermée derrière vous.",
+   "moment": "nuit",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Prépare ton téléphone.",
+   "indice_neutre_madame": "Laisse-toi un peu de temps avant de répondre.",
+   "tags": [
+    "photo",
+    "lit",
+    "regard"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-026",
+   "niveau": 2,
+   "theme": "Ruban rouge",
+   "mission_monsieur": "Prépare un petit cadeau-surprise (un mot, un chocolat, un massage offert) pour la soirée.",
+   "mission_madame": "Prends une photo de toi avec un ruban rouge noué autour du poignet ou du cou, comme un cadeau, et envoie-la avec un mot : « à déballer ».",
+   "revelation": "Un ruban rouge, un cadeau préparé : chacun avait un emballage et l'a ouvert avec soin.",
+   "texte": "Un ruban rouge, un cadeau préparé : chacun avait un emballage et l'a ouvert avec soin.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Un petit cadeau t'attend peut-être.",
+   "indice_neutre_madame": "Un ruban pourrait traverser ta soirée.",
+   "tags": [
+    "photo",
+    "cadeau",
+    "surprise"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-027",
+   "niveau": 2,
+   "theme": "Vidéo au réveil",
+   "mission_monsieur": "Filme-toi 10 secondes au réveil, cheveux en bataille, en lui disant « bonjour » à ta façon, et envoie-le à ta partenaire encore au lit.",
+   "mission_madame": "Prépare un café et un petit mot sur le plateau, pendant que le message arrive.",
+   "revelation": "Un bonjour filmé, un plateau préparé : le dimanche matin a pris l'allure d'une longue conversation.",
+   "texte": "Un bonjour filmé, un plateau préparé : le dimanche matin a pris l'allure d'une longue conversation.",
+   "moment": "week-end",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Ce matin, ton téléphone vibrera peut-être.",
+   "indice_neutre_madame": "Ce matin, quelque chose se prépare à la cuisine.",
+   "tags": [
+    "video",
+    "cuisine",
+    "mots-doux"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-028",
+   "niveau": 3,
+   "theme": "Tour de taille",
+   "mission_monsieur": "Ce soir, prépare une surprise comestible : un fruit, un chocolat, une bouchée à partager.",
+   "mission_madame": "Filme-toi en train de nouer un ruban de soie à ta taille, de la taille aux genoux seulement, et envoie la vidéo si tu as envie.",
+   "revelation": "Un ruban noué en vidéo, une bouchée préparée : la soirée a commencé par un nœud et s'est terminée par un fruit.",
+   "texte": "Un ruban noué en vidéo, une bouchée préparée : la soirée a commencé par un nœud et s'est terminée par un fruit.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Garde une bouchée en réserve.",
+   "indice_neutre_madame": "Garde un petit ruban dans ta soirée.",
+   "tags": [
+    "video",
+    "tenue",
+    "cuisine"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-029",
+   "niveau": 2,
+   "theme": "Sourire nocturne",
+   "mission_monsieur": "Prends une photo de ton sourire dans la pénombre de la chambre, et envoie-la quand tu entends ton partenaire dans l'autre pièce.",
+   "mission_madame": "Avant de te coucher, apporte-lui un verre d'eau et un baiser dans la chambre.",
+   "revelation": "Un sourire dans la pénombre, un verre d'eau apporté : la nuit s'est faite très tendre.",
+   "texte": "Un sourire dans la pénombre, un verre d'eau apporté : la nuit s'est faite très tendre.",
+   "moment": "nuit",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Quelque chose pourrait te surprendre à l'heure du coucher.",
+   "indice_neutre_madame": "Prépare-toi à faire un petit détour avant de dormir.",
+   "tags": [
+    "photo",
+    "lit",
+    "mots-doux"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-030",
+   "niveau": 3,
+   "theme": "Mannequin d'un soir",
+   "mission_monsieur": "Prépare des petites étiquettes avec des notes de 1 à 10 et garde-les pour un jeu de ce soir.",
+   "mission_madame": "Prends trois photos de toi en essayant trois tenues devant le miroir, et envoie-lui seulement celle que tu préfères, sans les autres.",
+   "revelation": "Trois tenues essayées, une seule photo envoyée, des notes de 1 à 10 : le jury a été indulgent.",
+   "texte": "Trois tenues essayées, une seule photo envoyée, des notes de 1 à 10 : le jury a été indulgent.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Prépare des notes pour une cérémonie.",
+   "indice_neutre_madame": "Garde un crayon et du papier.",
+   "tags": [
+    "photo",
+    "tenue",
+    "jeu-de-role"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  },
+  {
+   "id": "med-031",
+   "niveau": 3,
+   "theme": "Compte à rebours",
+   "mission_monsieur": "Filme-toi 15 secondes en lui annonçant le compte à rebours de ton retour à la maison, avec un air de défi, et envoie-la.",
+   "mission_madame": "Ce soir, prépare ta propre arrivée à l'heure prévue : lumière, parfum, un détail qu'on remarque.",
+   "revelation": "Un compte à rebours filmé, une arrivée préparée : à zéro, la porte s'est ouverte sur une pièce qui n'attendait que ça.",
+   "texte": "Un compte à rebours filmé, une arrivée préparée : à zéro, la porte s'est ouverte sur une pièce qui n'attendait que ça.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Une heure précise pourrait t'être annoncée.",
+   "indice_neutre_madame": "Prépare quelque chose avant son retour.",
+   "tags": [
+    "video",
+    "surprise",
+    "regard"
+   ],
+   "media": "video",
+   "sur": "soi",
+   "qui_capture": "monsieur"
+  },
+  {
+   "id": "med-032",
+   "niveau": 3,
+   "theme": "Dentelle en ombre",
+   "mission_monsieur": "Dessine ou écris quelque chose sur le mur de la chambre avec la lumière d'une lampe : un message, un cœur, une ombre.",
+   "mission_madame": "Prends une photo de l'ombre de ta silhouette sur le mur, avec une lampe de chevet, vêtue d'une tenue légère, et envoie-la sans visage.",
+   "revelation": "Une ombre sur le mur, un message de lumière : les deux ont dansé sur la même paroi.",
+   "texte": "Une ombre sur le mur, un message de lumière : les deux ont dansé sur la même paroi.",
+   "moment": "nuit",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Une lampe pourrait raconter quelque chose.",
+   "indice_neutre_madame": "Une lampe pourrait être utile.",
+   "tags": [
+    "photo",
+    "sensoriel",
+    "regard"
+   ],
+   "media": "photo",
+   "sur": "soi",
+   "qui_capture": "madame"
+  }
+ ]
+}

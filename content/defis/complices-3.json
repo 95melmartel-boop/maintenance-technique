@@ -1,0 +1,1463 @@
+{
+ "meta": {
+  "theme": "defis-complices",
+  "niveau": 3,
+  "description": "Paires de missions secrètes complémentaires, toutes à la maison, sans photo ni vidéo."
+ },
+ "items": [
+  {
+   "id": "dc3-001",
+   "niveau": 3,
+   "theme": "Regard appuyé",
+   "mission_monsieur": "Pendant le dîner, soutiens son regard trois secondes de plus que d'habitude chaque fois qu'elle te parle.",
+   "mission_madame": "Au dessert, laisse tomber ta serviette et prends tout ton temps pour la ramasser.",
+   "revelation": "Regards qui s'attardent, serviette tombée : vous jouiez le même jeu. Le dessert peut attendre.",
+   "texte": "Regards qui s'attardent, serviette tombée : vous jouiez le même jeu. Le dessert peut attendre.",
+   "moment": "soiree",
+   "duree_prevue": "1 dîner",
+   "indice_neutre_monsieur": "Ce soir, sois attentif aux petits détails.",
+   "indice_neutre_madame": "Ce soir, prends ton temps, il y a de la lumière à savourer.",
+   "tags": [
+    "regard",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-002",
+   "niveau": 3,
+   "theme": "Rendez-vous sous l'oreiller",
+   "mission_monsieur": "Glisse sous l'oreiller de ta partenaire un mot avec une heure et trois mots doux, sans la prévenir.",
+   "mission_madame": "Ce soir, monte te coucher quelques minutes plus tôt que d'habitude, parfumée, la lampe de chevet allumée.",
+   "revelation": "Le mot donnait rendez-vous, et elle t'attendait déjà. À l'heure dite, il ne reste qu'à vous retrouver.",
+   "texte": "Le mot donnait rendez-vous, et elle t'attendait déjà. À l'heure dite, il ne reste qu'à vous retrouver.",
+   "moment": "nuit",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Prévois un petit papier et un stylo discret.",
+   "indice_neutre_madame": "Ce soir, couche-toi un peu plus tôt, juste pour le plaisir.",
+   "tags": [
+    "surprise",
+    "lit",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-003",
+   "niveau": 3,
+   "theme": "Playlist cachée",
+   "mission_monsieur": "Compose en secret une playlist de dix morceaux qui te donnent envie d'elle, et garde-la prête sur l'enceinte.",
+   "mission_madame": "Choisis la tenue que tu portes à la maison ce soir avec un soin particulier, comme pour un rendez-vous.",
+   "revelation": "La playlist démarre au moment où elle apparaît dans sa tenue choisie : la soirée a sa bande-son.",
+   "texte": "La playlist démarre au moment où elle apparaît dans sa tenue choisie : la soirée a sa bande-son.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Prépare un petit quelque chose pour l'oreille.",
+   "indice_neutre_madame": "Soigne ton allure, sans te l'expliquer.",
+   "tags": [
+    "musique",
+    "tenue"
+   ]
+  },
+  {
+   "id": "dc3-004",
+   "niveau": 3,
+   "theme": "Parfum choisi",
+   "mission_monsieur": "Dépose une goutte de ton parfum préféré à l'intérieur de ton poignet et ne dis rien.",
+   "mission_madame": "Sans commentaire, approche-toi de lui à un moment de la soirée et ferme les yeux une seconde, comme pour deviner quelque chose.",
+   "revelation": "Elle a reconnu le parfum les yeux fermés. Il suffit désormais de se rapprocher encore.",
+   "texte": "Elle a reconnu le parfum les yeux fermés. Il suffit désormais de se rapprocher encore.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Un détail que seuls les proches repèrent t'attend.",
+   "indice_neutre_madame": "Fie-toi à ton odorat ce soir.",
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ]
+  },
+  {
+   "id": "dc3-005",
+   "niveau": 3,
+   "theme": "Bain préparé",
+   "mission_monsieur": "Ce soir, fais couler un bain chaud avec des bougies, mais ne dis rien : attends qu'elle remarque la lumière sous la porte.",
+   "mission_madame": "Ce soir, garde un moment sans question ni écran, au cas où l'on t'inviterait quelque part.",
+   "revelation": "Le bain l'attendait, elle n'a rien demandé. Il y a de la place pour deux, si l'envie se présente.",
+   "texte": "Le bain l'attendait, elle n'a rien demandé. Il y a de la place pour deux, si l'envie se présente.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Prévois des bougies et une serviette bien chaude.",
+   "indice_neutre_madame": "Respire, ne pose pas de questions ce soir.",
+   "tags": [
+    "bain",
+    "surprise",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "dc3-006",
+   "niveau": 3,
+   "theme": "Huile tiède",
+   "mission_monsieur": "Réchauffe un flacon d'huile de massage entre tes mains pendant quelques minutes, puis pose-le discrètement sur la table de chevet.",
+   "mission_madame": "Annonce simplement que ton dos est un peu noué, à voix basse, au moment de te coucher.",
+   "revelation": "Dos noué, flacon tiède : le massage commence sans qu'il ait été demandé à voix haute.",
+   "texte": "Dos noué, flacon tiède : le massage commence sans qu'il ait été demandé à voix haute.",
+   "moment": "nuit",
+   "duree_prevue": "45 min",
+   "indice_neutre_monsieur": "Pense à réchauffer quelque chose avant le coucher.",
+   "indice_neutre_madame": "Tu as le droit de dire que tu es fatiguée.",
+   "tags": [
+    "massage",
+    "toucher",
+    "lit"
+   ]
+  },
+  {
+   "id": "dc3-007",
+   "niveau": 3,
+   "theme": "Dîner aux chandelles",
+   "mission_monsieur": "Éteins l'éclairage principal quand elle passe à table et allume deux bougies, comme si c'était évident.",
+   "mission_madame": "Mets une tenue différente de celle que tu avais prévue pour le dîner, juste avant de passer à table.",
+   "revelation": "La lumière douce et la tenue changée : vous avez fait de la table un rendez-vous galant.",
+   "texte": "La lumière douce et la tenue changée : vous avez fait de la table un rendez-vous galant.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "indice_neutre_monsieur": "Pense à l'ambiance de la pièce.",
+   "indice_neutre_madame": "Pense à ce que tu portes, dix minutes avant le repas.",
+   "tags": [
+    "soiree",
+    "cuisine",
+    "surprise"
+   ]
+  },
+  {
+   "id": "dc3-008",
+   "niveau": 3,
+   "theme": "Couloir illuminé",
+   "mission_monsieur": "Dispose des petites bougies LED le long du couloir, de l'entrée jusqu'à la chambre, pendant qu'elle est occupée ailleurs.",
+   "mission_madame": "Ce soir, observe ta maison avec des yeux neufs : si quelque chose t'attire, tu es libre de le suivre ou de passer ton chemin.",
+   "revelation": "Un chemin de lumière, une invitée qui le suit en silence : le couloir mène exactement où vous le vouliez.",
+   "texte": "Un chemin de lumière, une invitée qui le suit en silence : le couloir mène exactement où vous le vouliez.",
+   "moment": "nuit",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Garde quelques points de lumière en réserve.",
+   "indice_neutre_madame": "Ce soir, suis ce qui brille.",
+   "tags": [
+    "surprise",
+    "soiree",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "dc3-009",
+   "niveau": 3,
+   "theme": "Mot sur le miroir",
+   "mission_monsieur": "Écris un petit mot au marqueur effaçable sur le miroir de la salle de bains, de façon qu'elle le voie en se coiffant.",
+   "mission_madame": "Ce soir, garde un marqueur effaçable à portée de main, au cas où l'envie d'écrire te viendrait.",
+   "revelation": "Le miroir est devenu un échange de mots tendres : la conversation continue, de plus en plus près.",
+   "texte": "Le miroir est devenu un échange de mots tendres : la conversation continue, de plus en plus près.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Un feutre trouvera sa place sur ton chemin.",
+   "indice_neutre_madame": "Si un message t'attend, tu sauras quoi répondre.",
+   "tags": [
+    "ecriture",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-010",
+   "niveau": 3,
+   "theme": "Chemise empruntée",
+   "mission_monsieur": "Laisse ta chemise préférée posée sur une chaise de la chambre, déboutonnée à moitié, avec un air innocent.",
+   "mission_madame": "Pendant la soirée, mets la chemise de ton partenaire sans rien dire et reviens t'asseoir près de lui.",
+   "revelation": "Sa chemise lui allait mieux qu'à lui. Elle l'a gardée et il n'a pas réclamé.",
+   "texte": "Sa chemise lui allait mieux qu'à lui. Elle l'a gardée et il n'a pas réclamé.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Tu as une chemise à mettre en valeur.",
+   "indice_neutre_madame": "Cherche le vêtement le plus doux de la maison.",
+   "tags": [
+    "tenue",
+    "humour",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-011",
+   "niveau": 3,
+   "theme": "Chaud et froid",
+   "mission_monsieur": "Guide-la à travers la maison sans la toucher, en répondant seulement « chaud » ou « froid » à chaque pas, jusqu'à un objet caché.",
+   "mission_madame": "Ce soir, garde un moment libre et ta curiosité intacte, sans poser de question.",
+   "revelation": "L'objet caché était un petit cadeau, et la voix qui t'y menait avait tout planifié.",
+   "texte": "L'objet caché était un petit cadeau, et la voix qui t'y menait avait tout planifié.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Garde l'esprit joueur, ce soir.",
+   "indice_neutre_madame": "Prête l'oreille quand il te parlera.",
+   "tags": [
+    "jeu-de-role",
+    "cadeau",
+    "surprise"
+   ]
+  },
+  {
+   "id": "dc3-012",
+   "niveau": 3,
+   "theme": "Bandeau doux",
+   "mission_monsieur": "Prépare un foulard en soie et attends qu'elle te donne son accord pour le lui proposer en jeu, jamais par surprise.",
+   "mission_madame": "Garde ce soir une envie de découverte douce : tu peux dire oui, non ou plus tard à toute idée, et le jeu s'arrête avec le sourire.",
+   "revelation": "Un foulard, un oui sincère, des sens aiguisés : le jeu ne durera que ce que vous voulez.",
+   "texte": "Un foulard, un oui sincère, des sens aiguisés : le jeu ne durera que ce que vous voulez.",
+   "moment": "nuit",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Une étoffe douce attend peut-être son moment.",
+   "indice_neutre_madame": "Tu restes maîtresse de chaque proposition.",
+   "tags": [
+    "sensoriel",
+    "jeu-de-role",
+    "toucher"
+   ]
+  },
+  {
+   "id": "dc3-013",
+   "niveau": 3,
+   "theme": "Danse au salon",
+   "mission_monsieur": "Pousse la table basse, mets une musique lente et tends-lui la main sans un mot, comme dans un bal.",
+   "mission_madame": "Ce soir, mets un vêtement dans lequel tu te sens belle et laisse la musique de la maison te mettre en mouvement.",
+   "revelation": "Un bal improvisé dans le salon : vous êtes restés enlacés bien après la dernière note.",
+   "texte": "Un bal improvisé dans le salon : vous êtes restés enlacés bien après la dernière note.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Dégage un peu d'espace dans la pièce.",
+   "indice_neutre_madame": "Sois prête à te laisser inviter.",
+   "tags": [
+    "danse",
+    "musique",
+    "toucher"
+   ]
+  },
+  {
+   "id": "dc3-014",
+   "niveau": 3,
+   "theme": "Thé de minuit",
+   "mission_monsieur": "À minuit, prépare deux tasses de thé et apporte-les au lit avec un seul sourire.",
+   "mission_madame": "À minuit, si tu es éveillée, ne te cache pas derrière un écran : laisse ton livre ou ton téléphone de côté et dis simplement ce dont tu as besoin.",
+   "revelation": "Le thé a refroidi : la phrase dite à voix basse a tout emporté.",
+   "texte": "Le thé a refroidi : la phrase dite à voix basse a tout emporté.",
+   "moment": "nuit",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Ne t'endors pas trop vite.",
+   "indice_neutre_madame": "À minuit, garde un moment libre.",
+   "tags": [
+    "boisson",
+    "lit",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-015",
+   "niveau": 3,
+   "theme": "Tenue suspendue",
+   "mission_monsieur": "Accroche à la porte de l'armoire une tenue que tu aimerais lui voir porter ce soir, accompagnée d'un mot : « pour moi ».",
+   "mission_madame": "Ce soir, choisis toi-même une tenue qui te donne envie de te regarder dans le miroir, et garde-la pour toi jusqu'au moment qui te plaira.",
+   "revelation": "Tenue suggérée, tenue portée : elle l'a fait sienne et il en est resté sans voix.",
+   "texte": "Tenue suggérée, tenue portée : elle l'a fait sienne et il en est resté sans voix.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Ouvre l'armoire avec un œil curieux.",
+   "indice_neutre_madame": "Aucune tenue ne t'est imposée, jamais.",
+   "tags": [
+    "tenue",
+    "surprise",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-016",
+   "niveau": 3,
+   "theme": "Trois envies",
+   "mission_monsieur": "Écris trois envies pour ce soir sur des papiers pliés et glisse-les dans un bol sur la table de chevet.",
+   "mission_madame": "Tire un papier du bol à un moment de ton choix. Tu peux le remettre si tu préfères en choisir un autre.",
+   "revelation": "Trois envies, un tirage : le hasard n'avait rien de hasardeux.",
+   "texte": "Trois envies, un tirage : le hasard n'avait rien de hasardeux.",
+   "moment": "nuit",
+   "duree_prevue": "40 min",
+   "indice_neutre_monsieur": "Plie, cache, patiente.",
+   "indice_neutre_madame": "Tire au sort et laisse faire le hasard.",
+   "tags": [
+    "jeu-de-role",
+    "ecriture",
+    "defi"
+   ]
+  },
+  {
+   "id": "dc3-017",
+   "niveau": 3,
+   "theme": "Petit-déjeuner au lit",
+   "mission_monsieur": "Prépare un petit-déjeuner pour deux et apporte-le au lit en silence, un mot caché sous l'assiette.",
+   "mission_madame": "Ce matin, reste au lit quelques minutes de plus que d'habitude, même si tu es réveillée.",
+   "revelation": "Plateau, mot et draps encore chauds : le matin n'a pas voulu commencer tout de suite.",
+   "texte": "Plateau, mot et draps encore chauds : le matin n'a pas voulu commencer tout de suite.",
+   "moment": "week-end",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Réveille-toi un peu avant elle.",
+   "indice_neutre_madame": "Offre-toi un matin sans te presser.",
+   "tags": [
+    "cuisine",
+    "lit",
+    "surprise"
+   ]
+  },
+  {
+   "id": "dc3-018",
+   "niveau": 3,
+   "theme": "Lettre de 22 h",
+   "mission_monsieur": "Cache une lettre dans le tiroir de la table de nuit avec la consigne : « à ouvrir à 22 h précises ».",
+   "mission_madame": "À 22 h tapantes, regarde ta table de nuit et ouvre ce qui s'y trouve, même si tu es en plein film.",
+   "revelation": "À 22 h pile, la lettre disait tout. Le film est resté en pause.",
+   "texte": "À 22 h pile, la lettre disait tout. Le film est resté en pause.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Reste attentif à l'heure qu'il est.",
+   "indice_neutre_madame": "Tu auras rendez-vous avec la pendule.",
+   "tags": [
+    "ecriture",
+    "surprise",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-019",
+   "niveau": 3,
+   "theme": "Pétales",
+   "mission_monsieur": "Sème quelques pétales sur le lit pendant qu'elle prend sa douche, et range le reste avant qu'elle sorte.",
+   "mission_madame": "En sortant de la douche, prends ton temps pour te sécher, et avance jusqu'à la chambre sans te presser.",
+   "revelation": "Les pétales étaient pour elle, la lenteur pour lui. Le lit a été le point d'arrivée.",
+   "texte": "Les pétales étaient pour elle, la lenteur pour lui. Le lit a été le point d'arrivée.",
+   "moment": "nuit",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Garde un petit secret dans la chambre.",
+   "indice_neutre_madame": "Pas de précipitation en sortant de la douche.",
+   "tags": [
+    "surprise",
+    "lit",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "dc3-020",
+   "niveau": 3,
+   "theme": "Pique-nique au salon",
+   "mission_monsieur": "Étale une couverture sur le tapis du salon avec des petits plats à picorer, et allume une bougie.",
+   "mission_madame": "Dès que tu vois la couverture, enlève tes chaussures et assieds-toi sans commentaire, comme si c'était une clairière.",
+   "revelation": "Une clairière imaginaire dans le salon : les petits plats ont fini par se manger du bout des doigts.",
+   "texte": "Une clairière imaginaire dans le salon : les petits plats ont fini par se manger du bout des doigts.",
+   "moment": "week-end",
+   "duree_prevue": "1 h 30",
+   "indice_neutre_monsieur": "Quelque chose se prépare au salon.",
+   "indice_neutre_madame": "Garde l'appétit pour le soir.",
+   "tags": [
+    "cuisine",
+    "soiree",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "dc3-021",
+   "niveau": 3,
+   "theme": "Massage des pieds",
+   "mission_monsieur": "Propose un massage des pieds au moment où elle s'assoit, sans en faire un événement.",
+   "mission_madame": "Ce soir, installe-toi confortablement, pieds nus si tu en as envie, et prends le temps de souffler.",
+   "revelation": "Un massage des pieds qui remonte doucement : la conversation s'est arrêtée là où les mains ont continué.",
+   "texte": "Un massage des pieds qui remonte doucement : la conversation s'est arrêtée là où les mains ont continué.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Tes mains seront peut-être utiles.",
+   "indice_neutre_madame": "Tes pieds t'en remercieront.",
+   "tags": [
+    "massage",
+    "toucher",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-022",
+   "niveau": 3,
+   "theme": "Slow à la cuisine",
+   "mission_monsieur": "Pendant qu'elle cuisine, lance un air lent depuis ton téléphone et viens poser les mains sur sa taille, deux minutes seulement.",
+   "mission_madame": "Pendant que tu cuisines, laisse la casserole mijoter dès que l'envie te prend de t'arrêter une minute et de profiter de lui.",
+   "revelation": "Une danse volée entre deux casseroles : le plat attendra, le baiser ne voulait pas.",
+   "texte": "Une danse volée entre deux casseroles : le plat attendra, le baiser ne voulait pas.",
+   "moment": "soiree",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Garde une chanson à portée de main.",
+   "indice_neutre_madame": "Il y a un tempo à suivre aux fourneaux.",
+   "tags": [
+    "danse",
+    "cuisine",
+    "musique"
+   ]
+  },
+  {
+   "id": "dc3-023",
+   "niveau": 3,
+   "theme": "Dégustation à l'aveugle",
+   "mission_monsieur": "Prépare cinq bouchées (fruit, chocolat, fromage...) et propose-lui de deviner les yeux fermés, avec ta main pour la guider.",
+   "mission_madame": "Ce soir, aiguise tes sens : goûte lentement chaque chose que tu manges et dis en un mot ce que tu ressens.",
+   "revelation": "Cinq bouchées, les yeux fermés : la dernière n'avait rien d'un aliment et le jeu s'est arrêté là.",
+   "texte": "Cinq bouchées, les yeux fermés : la dernière n'avait rien d'un aliment et le jeu s'est arrêté là.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Garde un petit plateau en réserve.",
+   "indice_neutre_madame": "Ce soir, tu fais confiance à ton palais.",
+   "tags": [
+    "sensoriel",
+    "cuisine",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "dc3-024",
+   "niveau": 3,
+   "theme": "Chuchotement",
+   "mission_monsieur": "Pendant une activité banale (télé, vaisselle), glisse-lui à l'oreille une phrase que tu n'as jamais osé dire, une seule.",
+   "mission_madame": "Pendant une activité banale ce soir, prends le temps de chuchoter une phrase tendre à son oreille, une seule.",
+   "revelation": "Un murmure, cinq secondes de silence, une réponse chuchotée : le bruit de la maison n'existait plus.",
+   "texte": "Un murmure, cinq secondes de silence, une réponse chuchotée : le bruit de la maison n'existait plus.",
+   "moment": "soiree",
+   "duree_prevue": "5 min",
+   "indice_neutre_monsieur": "Garde une phrase en réserve.",
+   "indice_neutre_madame": "Écoute ce qui se murmure.",
+   "tags": [
+    "mots-doux",
+    "toucher",
+    "regard"
+   ]
+  },
+  {
+   "id": "dc3-025",
+   "niveau": 3,
+   "theme": "Cinéma maison",
+   "mission_monsieur": "Choisis un film romantique, installe des coussins et une couverture pour deux, et prévois de ne regarder que la première moitié.",
+   "mission_madame": "Pendant le film, pose ta tête sur ses genoux ou son épaule, et laisse ta main se promener sur son bras.",
+   "revelation": "Le film s'est arrêté au milieu : la seconde moitié ne figurait pas au programme.",
+   "texte": "Le film s'est arrêté au milieu : la seconde moitié ne figurait pas au programme.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "indice_neutre_monsieur": "Un film t'attend, peut-être.",
+   "indice_neutre_madame": "Sois câline devant l'écran.",
+   "tags": [
+    "soiree",
+    "toucher",
+    "lit"
+   ]
+  },
+  {
+   "id": "dc3-026",
+   "niveau": 3,
+   "theme": "Mot de passe",
+   "mission_monsieur": "Dès qu'elle prononce le mot « velours » ce soir, embrasse-la aussitôt, sans rien expliquer.",
+   "mission_madame": "Place le mot « velours » dans une phrase à un moment de ton choix.",
+   "revelation": "Le mot de passe a fini par sortir : un baiser, immédiatement, sans discuter. Il a été répété plusieurs fois.",
+   "texte": "Le mot de passe a fini par sortir : un baiser, immédiatement, sans discuter. Il a été répété plusieurs fois.",
+   "moment": "soiree",
+   "duree_prevue": "1 soirée",
+   "indice_neutre_monsieur": "Un mot peut avoir un pouvoir.",
+   "indice_neutre_madame": "Il y a des mots qui ouvrent des portes.",
+   "tags": [
+    "jeu-de-role",
+    "defi",
+    "humour"
+   ]
+  },
+  {
+   "id": "dc3-027",
+   "niveau": 3,
+   "theme": "Douche à deux",
+   "mission_monsieur": "Annonce simplement « j'ai envie de te laver le dos » pendant qu'elle prépare la salle de bains, puis attends sa réponse.",
+   "mission_madame": "Ce soir, laisse ton emploi du temps respirer : un « plus tard » suffit toujours, sans justification.",
+   "revelation": "Une proposition en douceur, une réponse libre : l'eau chaude s'est occupée du reste.",
+   "texte": "Une proposition en douceur, une réponse libre : l'eau chaude s'est occupée du reste.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Un geste simple peut changer la soirée.",
+   "indice_neutre_madame": "Tu es libre de dire oui, non ou plus tard.",
+   "tags": [
+    "bain",
+    "toucher",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "dc3-028",
+   "niveau": 3,
+   "theme": "Cartes taquines",
+   "mission_monsieur": "Prépare un jeu de cartes où chaque couleur correspond à un gage tendre (baiser, compliment, caresse), sans lui montrer les règles.",
+   "mission_madame": "Ce soir, prépare un petit pari en cachette : choisis un gage tendre que tu aimerais gagner et garde-le pour toi.",
+   "revelation": "Chaque couleur cachait un gage : tout le monde a perdu avec plaisir.",
+   "texte": "Chaque couleur cachait un gage : tout le monde a perdu avec plaisir.",
+   "moment": "soiree",
+   "duree_prevue": "40 min",
+   "indice_neutre_monsieur": "Sors un jeu de cartes de ton chapeau.",
+   "indice_neutre_madame": "Prépare-toi à jouer pour de vrai.",
+   "tags": [
+    "jeu-de-role",
+    "defi",
+    "humour"
+   ]
+  },
+  {
+   "id": "dc3-029",
+   "niveau": 3,
+   "theme": "Chasseur de bisous",
+   "mission_monsieur": "Compte en silence chaque baiser que tu lui donnes dans la soirée, et tâche d'en atteindre dix avant minuit.",
+   "mission_madame": "Garde en tête combien de fois tu l'embrasses spontanément ce soir, sans compter à voix haute.",
+   "revelation": "Deux comptes secrets, deux totaux : vous avez dépassé dix chacun et recompté jusqu'à l'aube.",
+   "texte": "Deux comptes secrets, deux totaux : vous avez dépassé dix chacun et recompté jusqu'à l'aube.",
+   "moment": "soiree",
+   "duree_prevue": "1 soirée",
+   "indice_neutre_monsieur": "Ce soir, il y a des chiffres dans l'air.",
+   "indice_neutre_madame": "Ce soir, aie la bouche joueuse.",
+   "tags": [
+    "defi",
+    "humour",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-030",
+   "niveau": 3,
+   "theme": "Canapé fort",
+   "mission_monsieur": "Construis un fort de coussins et de plaids sur le canapé et invite-la à y entrer, rideau tiré.",
+   "mission_madame": "Ce soir, ramène de quoi t'installer confortablement au salon : un plaid et ton plus beau sourire.",
+   "revelation": "Le fort a tenu toute la nuit, ou presque. Les coussins ont fini par servir d'oreillers.",
+   "texte": "Le fort a tenu toute la nuit, ou presque. Les coussins ont fini par servir d'oreillers.",
+   "moment": "nuit",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Quelque chose s'installe au salon.",
+   "indice_neutre_madame": "Garde ton plaid près de toi.",
+   "tags": [
+    "soiree",
+    "lit",
+    "humour"
+   ]
+  },
+  {
+   "id": "dc3-031",
+   "niveau": 3,
+   "theme": "Rituel inversé",
+   "mission_monsieur": "Ce soir, prends en charge le coucher : tisane, lumière douce, brossage de cheveux, sans rien laisser faire.",
+   "mission_madame": "Ce soir, offre-toi un moment de calme avant de dormir, sans te presser.",
+   "revelation": "Chacun s'est occupé de l'autre : le coucher est devenu un cérémonial pour deux.",
+   "texte": "Chacun s'est occupé de l'autre : le coucher est devenu un cérémonial pour deux.",
+   "moment": "nuit",
+   "duree_prevue": "45 min",
+   "indice_neutre_monsieur": "Prépare le coucher pour la soirée.",
+   "indice_neutre_madame": "Garde un moment calme pour ce soir.",
+   "tags": [
+    "toucher",
+    "soiree",
+    "lit"
+   ]
+  },
+  {
+   "id": "dc3-032",
+   "niveau": 3,
+   "theme": "Serveur mystère",
+   "mission_monsieur": "Joue le serveur d'un restaurant chic : menu écrit à la main, serviette sur le bras, et ne sors jamais du personnage.",
+   "mission_madame": "Prépare un personnage haut en couleur pour une soirée jeu de rôle, et garde-le jusqu'au bout.",
+   "revelation": "Un restaurant imaginaire dans la cuisine : la cliente a laissé un pourboire qui n'était pas d'argent.",
+   "texte": "Un restaurant imaginaire dans la cuisine : la cliente a laissé un pourboire qui n'était pas d'argent.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "indice_neutre_monsieur": "Habille-toi comme pour sortir.",
+   "indice_neutre_madame": "Habille-toi pour un grand soir et prépare un personnage.",
+   "tags": [
+    "jeu-de-role",
+    "cuisine",
+    "humour"
+   ]
+  },
+  {
+   "id": "dc3-033",
+   "niveau": 3,
+   "theme": "Détective du parfum",
+   "mission_monsieur": "Pendant la journée, glisse dans la maison trois indices olfactifs qui mènent à toi (parfum, fleur, savon).",
+   "mission_madame": "Suis une trace de parfum dans la maison pour trouver ce qui t'attend à l'autre bout, sans te presser.",
+   "revelation": "Trois indices, une enquête olfactive : le coupable se tenait à l'arrivée, les bras ouverts.",
+   "texte": "Trois indices, une enquête olfactive : le coupable se tenait à l'arrivée, les bras ouverts.",
+   "moment": "week-end",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Une odeur pourrait s'installer chez toi.",
+   "indice_neutre_madame": "Fais confiance à ton nez.",
+   "tags": [
+    "sensoriel",
+    "jeu-de-role",
+    "surprise"
+   ]
+  },
+  {
+   "id": "dc3-034",
+   "niveau": 3,
+   "theme": "Hôtel imaginaire",
+   "mission_monsieur": "Transforme la chambre en chambre d'hôtel : valise ouverte, « ne pas déranger » à la porte, petits chocolats sur l'oreiller.",
+   "mission_madame": "Arrive dans la chambre comme une voyageuse qui découvre une suite de luxe, avec ton sac et ton plus beau sourire.",
+   "revelation": "L'hôtel n'existait que dans la chambre, et la suite s'est révélée plus luxueuse que prévu.",
+   "texte": "L'hôtel n'existait que dans la chambre, et la suite s'est révélée plus luxueuse que prévu.",
+   "moment": "week-end",
+   "duree_prevue": "2 h",
+   "indice_neutre_monsieur": "Prépare ta valise pour un voyage immobile.",
+   "indice_neutre_madame": "Prépare un sac pour un petit voyage.",
+   "tags": [
+    "jeu-de-role",
+    "voyage",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-035",
+   "niveau": 3,
+   "theme": "Inconnue du bar",
+   "mission_monsieur": "Installe un coin bar au salon et attends : à son arrivée, présente-toi comme si vous ne vous connaissiez pas.",
+   "mission_madame": "Entre dans le salon comme dans un bar où tu ne connais personne, et laisse l'inconnu venir te parler.",
+   "revelation": "Vous vous êtes rencontrés une seconde fois, comme au premier jour, et la soirée a recommencé.",
+   "texte": "Vous vous êtes rencontrés une seconde fois, comme au premier jour, et la soirée a recommencé.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Une scène se prépare près du salon.",
+   "indice_neutre_madame": "Entre comme dans un lieu où l'on se rencontre.",
+   "tags": [
+    "jeu-de-role",
+    "boisson",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "dc3-036",
+   "niveau": 3,
+   "theme": "Professeur de danse",
+   "mission_monsieur": "Propose-lui un cours particulier de danse, avec un air très sérieux et des mains bien placées.",
+   "mission_madame": "Joue l'élève maladroite qui a besoin de conseils précis sur les gestes, la posture et la distance.",
+   "revelation": "Le cours de danse a perdu son sérieux dès la deuxième leçon : les élèves se sont rapprochés.",
+   "texte": "Le cours de danse a perdu son sérieux dès la deuxième leçon : les élèves se sont rapprochés.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Une leçon pourrait t'être donnée.",
+   "indice_neutre_madame": "Sois une élève pleine de curiosité.",
+   "tags": [
+    "danse",
+    "jeu-de-role",
+    "humour"
+   ]
+  },
+  {
+   "id": "dc3-037",
+   "niveau": 3,
+   "theme": "Masseuse imaginaire",
+   "mission_monsieur": "Annonce-toi comme professionnel du bien-être à domicile, avec une serviette sur l'épaule et une voix de spa.",
+   "mission_madame": "Prépare une serviette et choisis la pièce la plus chaude de la maison pour t'y installer tranquillement ce soir.",
+   "revelation": "Le spa à domicile a ouvert ses portes : la cliente a réservé une deuxième séance sur place.",
+   "texte": "Le spa à domicile a ouvert ses portes : la cliente a réservé une deuxième séance sur place.",
+   "moment": "nuit",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Prépare ton personnage pour ce soir.",
+   "indice_neutre_madame": "Réserve-toi un moment de détente.",
+   "tags": [
+    "massage",
+    "jeu-de-role",
+    "toucher"
+   ]
+  },
+  {
+   "id": "dc3-038",
+   "niveau": 3,
+   "theme": "Rendez-vous interdit",
+   "mission_monsieur": "Envoie-lui un message écrit : « rendez-vous interdit dans la chambre dans 10 minutes, viens seule ». Elle est dans l'autre pièce.",
+   "mission_madame": "Garde ton téléphone à portée de main ce soir, et réponds aux messages comme tu veux, ou pas du tout.",
+   "revelation": "Le rendez-vous interdit n'a rien d'interdit : il était même attendu. La porte s'est refermée.",
+   "texte": "Le rendez-vous interdit n'a rien d'interdit : il était même attendu. La porte s'est refermée.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Surveille ton téléphone.",
+   "indice_neutre_madame": "Surveille ton téléphone ce soir.",
+   "tags": [
+    "ecriture",
+    "jeu-de-role",
+    "surprise"
+   ]
+  },
+  {
+   "id": "dc3-039",
+   "niveau": 3,
+   "theme": "Glaçons et soie",
+   "mission_monsieur": "Mets un glaçon dans un verre d'eau et garde-le près du lit, avec un morceau de soie à portée.",
+   "mission_madame": "Ce soir, laisse ta peau se souvenir d'une sensation : une boisson fraîche, une douche chaude, un tissu doux, et dis ce que tu préfères.",
+   "revelation": "Le froid d'un glaçon, la douceur de la soie : un jeu de contrastes qui a laissé la peau en alerte.",
+   "texte": "Le froid d'un glaçon, la douceur de la soie : un jeu de contrastes qui a laissé la peau en alerte.",
+   "moment": "nuit",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Une sensation ne vient jamais seule.",
+   "indice_neutre_madame": "Prépare ta peau à une découverte.",
+   "tags": [
+    "sensoriel",
+    "toucher",
+    "boisson"
+   ]
+  },
+  {
+   "id": "dc3-040",
+   "niveau": 3,
+   "theme": "Fruit partagé",
+   "mission_monsieur": "Rapporte un fruit mûr (fraise, figue, pêche) et propose-lui de le partager sans couverts, en le tenant pour elle.",
+   "mission_madame": "Ce soir, dis en un mot ce que tu penses de chaque saveur que tu goûtes, comme une critique gourmande.",
+   "revelation": "Un seul fruit pour deux, sans couverts : le jus a coulé et l'on a ri.",
+   "texte": "Un seul fruit pour deux, sans couverts : le jus a coulé et l'on a ri.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Un fruit pourrait être de la partie.",
+   "indice_neutre_madame": "Laisse-toi nourrir.",
+   "tags": [
+    "cuisine",
+    "sensoriel",
+    "toucher"
+   ]
+  },
+  {
+   "id": "dc3-041",
+   "niveau": 3,
+   "theme": "Miroir complice",
+   "mission_monsieur": "Place-toi derrière elle devant le miroir de l'entrée, pose les mains sur ses épaules et dis-lui ce que tu vois de plus beau.",
+   "mission_madame": "Regarde-toi dans un miroir ce soir et reconnais, sans te dérober, ce que tu y trouves de beau.",
+   "revelation": "Le miroir a servi de complice : chacun a vu l'autre avec les yeux de l'autre.",
+   "texte": "Le miroir a servi de complice : chacun a vu l'autre avec les yeux de l'autre.",
+   "moment": "soiree",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Un reflet pourrait te rendre service.",
+   "indice_neutre_madame": "Accepte les compliments sans les détourner.",
+   "tags": [
+    "regard",
+    "mots-doux",
+    "toucher"
+   ]
+  },
+  {
+   "id": "dc3-042",
+   "niveau": 3,
+   "theme": "Chasse aux post-its",
+   "mission_monsieur": "Cache dix post-its doux dans la maison (tiroirs, miroir, frigo), le dernier dans la chambre sur ton oreiller.",
+   "mission_madame": "Ramasse les post-its que tu trouves dans la maison, un à un, sans en parler, et suis-les jusqu'au dernier.",
+   "revelation": "Dix post-its, un chemin : le dernier disait « me voilà ».",
+   "texte": "Dix post-its, un chemin : le dernier disait « me voilà ».",
+   "moment": "week-end",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Cherche les petits papiers.",
+   "indice_neutre_madame": "Fais attention aux petits papiers.",
+   "tags": [
+    "ecriture",
+    "surprise",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-043",
+   "niveau": 3,
+   "theme": "Jeu des compliments",
+   "mission_monsieur": "Fais-lui un compliment par pièce traversée, de plus en plus précis, jusqu'à la chambre.",
+   "mission_madame": "Ce soir, trouve le compliment le plus sincère que tu aies pour ton partenaire et garde-le pour le bon moment.",
+   "revelation": "Le salon, la cuisine, le couloir : la chambre est arrivée au bout de dix compliments.",
+   "texte": "Le salon, la cuisine, le couloir : la chambre est arrivée au bout de dix compliments.",
+   "moment": "soiree",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Fais travailler ton vocabulaire.",
+   "indice_neutre_madame": "Garde en réserve quelques mots à rendre.",
+   "tags": [
+    "mots-doux",
+    "jeu-de-role",
+    "humour"
+   ]
+  },
+  {
+   "id": "dc3-044",
+   "niveau": 3,
+   "theme": "Conte du soir",
+   "mission_monsieur": "Lis-lui un conte pour adultes que tu as écrit toi-même sur vous deux, avec la voix la plus douce que tu aies.",
+   "mission_madame": "Garde ce soir un moment calme, loin des écrans, pour t'installer confortablement.",
+   "revelation": "Un conte écrit pour elle, lu à voix basse : l'histoire est devenue leur histoire du soir.",
+   "texte": "Un conte écrit pour elle, lu à voix basse : l'histoire est devenue leur histoire du soir.",
+   "moment": "nuit",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Un récit pourrait t'être offert.",
+   "indice_neutre_madame": "Écoute avec toute ton attention.",
+   "tags": [
+    "ecriture",
+    "lit",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-045",
+   "niveau": 3,
+   "theme": "Feu de cheminée",
+   "mission_monsieur": "Allume la cheminée, ou un feu de bougies, et installe une couverture épaisse devant, sans rien dire.",
+   "mission_madame": "Viens t'allonger près du feu sans te faire prier, un verre d'eau ou de vin à la main.",
+   "revelation": "Une lueur, une couverture, deux corps tout près : le feu n'était pas le seul à brûler.",
+   "texte": "Une lueur, une couverture, deux corps tout près : le feu n'était pas le seul à brûler.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Pense à créer de la chaleur.",
+   "indice_neutre_madame": "Cherche la chaleur de la maison.",
+   "tags": [
+    "soiree",
+    "boisson",
+    "toucher"
+   ]
+  },
+  {
+   "id": "dc3-046",
+   "niveau": 3,
+   "theme": "Brossage de cheveux",
+   "mission_monsieur": "Prépare une belle brosse et propose un moment lent et silencieux, longtemps, sans parler.",
+   "mission_madame": "Ce soir, prends soin de tes cheveux et garde un moment tranquille avant le coucher.",
+   "revelation": "Cent coups de brosse, la nuque offerte : un frisson a dit le reste.",
+   "texte": "Cent coups de brosse, la nuque offerte : un frisson a dit le reste.",
+   "moment": "nuit",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Prépare un objet doux pour ce soir.",
+   "indice_neutre_madame": "Garde un moment tranquille pour ce soir.",
+   "tags": [
+    "toucher",
+    "sensoriel",
+    "lit"
+   ]
+  },
+  {
+   "id": "dc3-047",
+   "niveau": 3,
+   "theme": "Soin du visage",
+   "mission_monsieur": "Propose-lui un masque doux pour le visage, appliqué par tes soins, avec un coton et beaucoup de douceur.",
+   "mission_madame": "Ce soir, prends un moment pour ton visage et garde-toi un moment de calme.",
+   "revelation": "Un masque, des mains attentives : on ne peut pas bouger, alors on a tout laissé faire.",
+   "texte": "Un masque, des mains attentives : on ne peut pas bouger, alors on a tout laissé faire.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Prépare une petite trousse de soin.",
+   "indice_neutre_madame": "Offre ton visage à des mains douces.",
+   "tags": [
+    "toucher",
+    "sensoriel",
+    "bain"
+   ]
+  },
+  {
+   "id": "dc3-048",
+   "niveau": 3,
+   "theme": "Cinq minutes volées",
+   "mission_monsieur": "Annonce qu'à un moment de la soirée, tu vas lui voler cinq minutes de son attention totale, sans écran ni distraction.",
+   "mission_madame": "Ce soir, à un moment de ton choix, pose ton téléphone et donne cinq minutes de ton regard à ton partenaire, sans rien dire.",
+   "revelation": "Cinq minutes de présence totale ont duré beaucoup plus longtemps que cinq minutes.",
+   "texte": "Cinq minutes de présence totale ont duré beaucoup plus longtemps que cinq minutes.",
+   "moment": "soiree",
+   "duree_prevue": "5 min",
+   "indice_neutre_monsieur": "Ce soir, le temps pourrait s'étirer.",
+   "indice_neutre_madame": "Garde du temps pour une demande.",
+   "tags": [
+    "regard",
+    "defi",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-049",
+   "niveau": 3,
+   "theme": "Lettre chronométrée",
+   "mission_monsieur": "Donne-lui trois minutes pour écrire sur un papier ce qu'elle aime chez toi, puis lis-le à voix haute devant elle.",
+   "mission_madame": "Écris en trois minutes chronométrées ce que tu aimerais vivre ce soir, sans censure, et plie le papier.",
+   "revelation": "Deux petits papiers échangés : l'un listait des qualités, l'autre des envies. Ils se sont rejoints.",
+   "texte": "Deux petits papiers échangés : l'un listait des qualités, l'autre des envies. Ils se sont rejoints.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Prévois un chronomètre.",
+   "indice_neutre_madame": "Prévois un stylo.",
+   "tags": [
+    "ecriture",
+    "defi",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-050",
+   "niveau": 3,
+   "theme": "SMS d'une pièce à l'autre",
+   "mission_monsieur": "Envoie-lui un SMS depuis la pièce voisine : « viens me retrouver, j'ai quelque chose à te dire ».",
+   "mission_madame": "Ce soir, prépare-toi comme pour un rendez-vous : un parfum, un vêtement doux, un peu de temps pour toi, juste au cas où.",
+   "revelation": "Un message, quelques minutes d'attente, la porte qui s'ouvre : la pièce voisine a servi de rendez-vous.",
+   "texte": "Un message, quelques minutes d'attente, la porte qui s'ouvre : la pièce voisine a servi de rendez-vous.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Le téléphone peut servir de messager.",
+   "indice_neutre_madame": "Ton téléphone vibrera peut-être.",
+   "tags": [
+    "ecriture",
+    "surprise",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-051",
+   "niveau": 3,
+   "theme": "Questions à l'oreille",
+   "mission_monsieur": "Prépare cinq questions intimes sur ses envies et ses rêves, à lui poser à l'oreille, une par une, dans le noir.",
+   "mission_madame": "Ce soir, repense à ce que tu aimerais confier à l'oreille d'un amoureux, et passe ton tour si tu préfères garder le secret.",
+   "revelation": "Cinq questions, dans le noir : les réponses ont beaucoup rapproché les corps.",
+   "texte": "Cinq questions, dans le noir : les réponses ont beaucoup rapproché les corps.",
+   "moment": "nuit",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Prépare des questions sincères.",
+   "indice_neutre_madame": "Tu es libre de passer une question.",
+   "tags": [
+    "mots-doux",
+    "lit",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "dc3-052",
+   "niveau": 3,
+   "theme": "Orchestre de la cuisine",
+   "mission_monsieur": "Prépare le dîner à deux en lui donnant des ordres très doux, avec un baiser à chaque étape accomplie.",
+   "mission_madame": "Obéis aux ordres du chef avec un air faussement docile, et réclame un baiser après chaque étape.",
+   "revelation": "Un dîner préparé à coups de baisers : la sauce a un peu attendu.",
+   "texte": "Un dîner préparé à coups de baisers : la sauce a un peu attendu.",
+   "moment": "soiree",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "La cuisine sera animée.",
+   "indice_neutre_madame": "Le dîner ne sera pas banal.",
+   "tags": [
+    "cuisine",
+    "humour",
+    "toucher"
+   ]
+  },
+  {
+   "id": "dc3-053",
+   "niveau": 3,
+   "theme": "Dictée amoureuse",
+   "mission_monsieur": "Dicte-lui une phrase d'amour sur une feuille, mot par mot, en effleurant son dos à chaque mot.",
+   "mission_madame": "Ce soir, écris à la main trois phrases de ton choix, sans te tromper, et glisse un mot en plus qui n'était pas prévu.",
+   "revelation": "Une dictée à haute tension : la dernière phrase de la page n'a pas été dictée.",
+   "texte": "Une dictée à haute tension : la dernière phrase de la page n'a pas été dictée.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Prends de quoi écrire.",
+   "indice_neutre_madame": "Aiguise ta concentration.",
+   "tags": [
+    "ecriture",
+    "toucher",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-054",
+   "niveau": 3,
+   "theme": "Portrait au crayon",
+   "mission_monsieur": "Dessine-la, habillée et à l'aise, même maladroitement, en lui disant ce que tu regardes en dessinant.",
+   "mission_madame": "Pose pour un portrait sans bouger, en laissant ton regard dire tout ce que tu veux.",
+   "revelation": "Un portrait imparfait mais très attentif : le dessinateur a regardé plus qu'il n'a dessiné.",
+   "texte": "Un portrait imparfait mais très attentif : le dessinateur a regardé plus qu'il n'a dessiné.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Un crayon peut être un compliment.",
+   "indice_neutre_madame": "Prépare-toi à poser.",
+   "tags": [
+    "regard",
+    "ecriture",
+    "humour"
+   ]
+  },
+  {
+   "id": "dc3-055",
+   "niveau": 3,
+   "theme": "Lit refait",
+   "mission_monsieur": "Change les draps pendant qu'elle est dans la douche et mets un parfum de linge sur l'oreiller.",
+   "mission_madame": "En entrant dans la chambre, glisse-toi dans le lit en prenant ton temps, et dis simplement « merci ».",
+   "revelation": "Des draps frais, une odeur de lessive, un merci qui valait mieux que mille mots.",
+   "texte": "Des draps frais, une odeur de lessive, un merci qui valait mieux que mille mots.",
+   "moment": "nuit",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Une attention discrète se prépare.",
+   "indice_neutre_madame": "Savoure un lit fraîchement fait.",
+   "tags": [
+    "lit",
+    "surprise",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "dc3-056",
+   "niveau": 3,
+   "theme": "Peignoir",
+   "mission_monsieur": "Prépare deux peignoirs bien chauds sur le radiateur, et tends-lui le sien à la sortie de la douche.",
+   "mission_madame": "Après ta douche, prends ton temps et ne t'habille pas tout de suite : profite de la chaleur et de la douceur du tissu.",
+   "revelation": "Un peignoir chaud, un nœud lent, un baiser : la sortie de douche est devenue une cérémonie.",
+   "texte": "Un peignoir chaud, un nœud lent, un baiser : la sortie de douche est devenue une cérémonie.",
+   "moment": "soiree",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Fais chauffer quelque chose.",
+   "indice_neutre_madame": "Savoure la sortie du bain.",
+   "tags": [
+    "bain",
+    "toucher",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "dc3-057",
+   "niveau": 3,
+   "theme": "Premier rendez-vous",
+   "mission_monsieur": "Rejoue votre premier rendez-vous, tenue et musique comprises, et ne parle que de ce que vous disiez à l'époque.",
+   "mission_madame": "Ressors la tenue ou le parfum du premier rendez-vous et reçois-le comme si c'était la première fois.",
+   "revelation": "Un premier rendez-vous rejoué dans le salon : l'émotion a eu quelques années de bonus.",
+   "texte": "Un premier rendez-vous rejoué dans le salon : l'émotion a eu quelques années de bonus.",
+   "moment": "week-end",
+   "duree_prevue": "2 h",
+   "indice_neutre_monsieur": "Replonge dans tes souvenirs.",
+   "indice_neutre_madame": "Ressors un vieux souvenir.",
+   "tags": [
+    "souvenirs",
+    "jeu-de-role",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-058",
+   "niveau": 3,
+   "theme": "Réveil en douceur",
+   "mission_monsieur": "Réveille-la par des baisers sur l'épaule, très lentement, dans un silence complet.",
+   "mission_madame": "Ce matin, quand tu te réveilles, ne te lève pas tout de suite : garde les yeux fermés encore une minute.",
+   "revelation": "Un réveil tout en lenteur, sans un mot : le matin a commencé par un sourire partagé.",
+   "texte": "Un réveil tout en lenteur, sans un mot : le matin a commencé par un sourire partagé.",
+   "moment": "week-end",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Ce matin, garde le sommeil léger.",
+   "indice_neutre_madame": "Ce matin, ne mets pas de réveil.",
+   "tags": [
+    "lit",
+    "toucher",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-059",
+   "niveau": 3,
+   "theme": "Week-end sans écrans",
+   "mission_monsieur": "Annonce à ton partenaire : plus d'écran dès ce soir et jusqu'à demain, toute attention sera pour vous.",
+   "mission_madame": "Dépose ton téléphone dans un tiroir sans rechigner, et décide ce que tu fais de ces heures libérées.",
+   "revelation": "Un week-end sans écrans : le temps a changé de vitesse.",
+   "texte": "Un week-end sans écrans : le temps a changé de vitesse.",
+   "moment": "week-end",
+   "duree_prevue": "tout le week-end",
+   "indice_neutre_monsieur": "Prépare-toi à décrocher.",
+   "indice_neutre_madame": "Prépare-toi à lâcher ton téléphone.",
+   "tags": [
+    "defi",
+    "soiree",
+    "regard"
+   ]
+  },
+  {
+   "id": "dc3-060",
+   "niveau": 3,
+   "theme": "Menu du week-end",
+   "mission_monsieur": "Écris un menu sensuel pour le week-end avec trois plats et des noms évocateurs, pose-le sur la table sans commentaire.",
+   "mission_madame": "Choisis dans le menu ce qui te tente et passe ta commande par un mot doux écrit, sans le dire à voix haute.",
+   "revelation": "Un menu aux noms suggestifs, une commande passée par écrit : le week-end a été servi.",
+   "texte": "Un menu aux noms suggestifs, une commande passée par écrit : le week-end a été servi.",
+   "moment": "week-end",
+   "duree_prevue": "1 week-end",
+   "indice_neutre_monsieur": "Un menu se prépare.",
+   "indice_neutre_madame": "Prépare ton appétit.",
+   "tags": [
+    "cuisine",
+    "ecriture",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "dc3-061",
+   "niveau": 3,
+   "theme": "Brunch léger",
+   "mission_monsieur": "Prépare un brunch et sers-le en tenue légère, comme si de rien n'était.",
+   "mission_madame": "Viens à table en peignoir ou chemise et ne t'habille pas avant la dernière bouchée.",
+   "revelation": "Un brunch en tenue légère, une lenteur assumée : le dimanche matin a pris son temps.",
+   "texte": "Un brunch en tenue légère, une lenteur assumée : le dimanche matin a pris son temps.",
+   "moment": "week-end",
+   "duree_prevue": "2 h",
+   "indice_neutre_monsieur": "Dimanche s'annonce tranquille.",
+   "indice_neutre_madame": "Prévois de rester longtemps en pyjama.",
+   "tags": [
+    "cuisine",
+    "tenue",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-062",
+   "niveau": 3,
+   "theme": "Chasse aux indices",
+   "mission_monsieur": "Prépare cinq indices écrits qui conduisent d'une pièce à l'autre, le dernier menant à toi dans la chambre.",
+   "mission_madame": "Ce soir, prends ton temps et garde l'œil ouvert : tu pourrais avoir une énigme à résoudre.",
+   "revelation": "Cinq énigmes, cinq pièces : la dernière porte s'est ouverte sur des bras grands ouverts.",
+   "texte": "Cinq énigmes, cinq pièces : la dernière porte s'est ouverte sur des bras grands ouverts.",
+   "moment": "week-end",
+   "duree_prevue": "45 min",
+   "indice_neutre_monsieur": "Une chasse au trésor se prépare.",
+   "indice_neutre_madame": "Ouvre l'œil et l'esprit ce soir.",
+   "tags": [
+    "jeu-de-role",
+    "ecriture",
+    "surprise"
+   ]
+  },
+  {
+   "id": "dc3-063",
+   "niveau": 3,
+   "theme": "Bulle de bain",
+   "mission_monsieur": "Prépare un bain moussant, glisse-toi dedans en premier et invite-la à te rejoindre d'un geste de la main.",
+   "mission_madame": "Ce soir, réserve-toi un moment pour toi, au chaud, à ton rythme, sans te justifier.",
+   "revelation": "Un bain à deux, une mousse trop haute et des rires : la mousse a tout caché sauf les sourires.",
+   "texte": "Un bain à deux, une mousse trop haute et des rires : la mousse a tout caché sauf les sourires.",
+   "moment": "soiree",
+   "duree_prevue": "45 min",
+   "indice_neutre_monsieur": "Un bain pourrait s'inviter.",
+   "indice_neutre_madame": "Garde du temps pour toi, au chaud.",
+   "tags": [
+    "bain",
+    "sensoriel",
+    "humour"
+   ]
+  },
+  {
+   "id": "dc3-064",
+   "niveau": 3,
+   "theme": "Amants secrets",
+   "mission_monsieur": "Joue l'amant qui n'a le droit de la voir que dans la chambre, à voix basse, avec un baiser pour tout bonjour.",
+   "mission_madame": "Joue l'amante secrète qui arrive en retard, essoufflée, et qui dit « on ne doit pas nous voir ».",
+   "revelation": "Des amants secrets dans leur propre chambre : l'interdit n'était qu'un jeu, et l'amour bien réel.",
+   "texte": "Des amants secrets dans leur propre chambre : l'interdit n'était qu'un jeu, et l'amour bien réel.",
+   "moment": "nuit",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Ce soir, tu joues un rôle.",
+   "indice_neutre_madame": "Ce soir, tu joues un rôle aussi.",
+   "tags": [
+    "jeu-de-role",
+    "lit",
+    "regard"
+   ]
+  },
+  {
+   "id": "dc3-065",
+   "niveau": 3,
+   "theme": "Lecture à voix haute",
+   "mission_monsieur": "Choisis un poème sensuel et lis-le-lui à voix haute, en laissant des silences à chaque vers.",
+   "mission_madame": "Garde ta soirée libre et ton téléphone à distance, pour un moment sans interruption.",
+   "revelation": "Un poème, des silences, une main sur le cœur : la dernière strophe a été murmurée à deux voix.",
+   "texte": "Un poème, des silences, une main sur le cœur : la dernière strophe a été murmurée à deux voix.",
+   "moment": "nuit",
+   "duree_prevue": "15 min",
+   "indice_neutre_monsieur": "Une voix pourrait te bercer.",
+   "indice_neutre_madame": "Écoute en gardant les yeux fermés.",
+   "tags": [
+    "ecriture",
+    "lit",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-066",
+   "niveau": 3,
+   "theme": "Défi du silence",
+   "mission_monsieur": "Lance un défi : pendant dix minutes, plus de mots, seulement gestes, regards et caresses.",
+   "mission_madame": "Ce soir, observe les gestes et les regards plus que les mots, et laisse-toi surprendre.",
+   "revelation": "Dix minutes sans un mot : on s'est dit plus qu'en des heures de conversation.",
+   "texte": "Dix minutes sans un mot : on s'est dit plus qu'en des heures de conversation.",
+   "moment": "soiree",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Prépare un défi pour ce soir.",
+   "indice_neutre_madame": "Reste attentive aux petits signes.",
+   "tags": [
+    "defi",
+    "regard",
+    "toucher"
+   ]
+  },
+  {
+   "id": "dc3-067",
+   "niveau": 3,
+   "theme": "Interview intime",
+   "mission_monsieur": "Interroge-la comme un journaliste sur ce qu'elle aime le plus dans vos moments à deux, micro imaginaire en main.",
+   "mission_madame": "Ce soir, sois d'humeur à parler de vous deux, avec sincérité et un brin de théâtre.",
+   "revelation": "Un micro imaginaire, des confidences très vraies : l'entretien s'est poursuivi dans la chambre.",
+   "texte": "Un micro imaginaire, des confidences très vraies : l'entretien s'est poursuivi dans la chambre.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Une interview approche.",
+   "indice_neutre_madame": "Prépare tes réponses de star.",
+   "tags": [
+    "jeu-de-role",
+    "souvenirs",
+    "humour"
+   ]
+  },
+  {
+   "id": "dc3-068",
+   "niveau": 3,
+   "theme": "Sieste coquine",
+   "mission_monsieur": "Propose une sieste du dimanche à deux, volets tirés, avec une seule consigne : se coller l'un à l'autre.",
+   "mission_madame": "Garde une heure libre dimanche ou ce soir pour te poser, sans écran, avec le sourire.",
+   "revelation": "Une sieste qui n'en était pas une : on a dormi un peu, après.",
+   "texte": "Une sieste qui n'en était pas une : on a dormi un peu, après.",
+   "moment": "week-end",
+   "duree_prevue": "1 h 30",
+   "indice_neutre_monsieur": "Prévois un après-midi calme.",
+   "indice_neutre_madame": "Garde du temps libre dimanche.",
+   "tags": [
+    "lit",
+    "toucher",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-069",
+   "niveau": 3,
+   "theme": "Ombres chinoises",
+   "mission_monsieur": "Éteins les lumières et projette avec une lampe des ombres sur le mur, dont la sienne, que tu dessines du bout du doigt.",
+   "mission_madame": "Ce soir, éteins la lumière et amuse-toi à imaginer des formes avec tes mains, comme un petit théâtre d'ombres.",
+   "revelation": "Deux ombres sur le mur qui se sont rapprochées jusqu'à n'en faire qu'une.",
+   "texte": "Deux ombres sur le mur qui se sont rapprochées jusqu'à n'en faire qu'une.",
+   "moment": "nuit",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Une lampe peut raconter beaucoup.",
+   "indice_neutre_madame": "Joue avec la lumière.",
+   "tags": [
+    "jeu-de-role",
+    "sensoriel",
+    "regard"
+   ]
+  },
+  {
+   "id": "dc3-070",
+   "niveau": 3,
+   "theme": "Thermomètre du désir",
+   "mission_monsieur": "Propose un jeu : chacun donne une note de 1 à 10 à son envie de la soirée, sans justifier, puis annonce la sienne en premier.",
+   "mission_madame": "Ce soir, réfléchis à ton envie du moment, avec honnêteté, sans avoir à te justifier.",
+   "revelation": "Deux notes proches de 10 : le thermomètre n'a pas résisté.",
+   "texte": "Deux notes proches de 10 : le thermomètre n'a pas résisté.",
+   "moment": "soiree",
+   "duree_prevue": "5 min",
+   "indice_neutre_monsieur": "Un chiffre pourrait te servir.",
+   "indice_neutre_madame": "Une note sincère suffit.",
+   "tags": [
+    "defi",
+    "mots-doux",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-071",
+   "niveau": 3,
+   "theme": "Dix baisers",
+   "mission_monsieur": "Distribue-lui dix baisers un par un, chacun sur une zone différente et chacun annoncé à voix basse.",
+   "mission_madame": "Ce soir, sois à l'écoute de tes sensations et garde une pensée pour ce que tu préfères.",
+   "revelation": "Dix baisers, dix zones, un favori : le palmarès a été long à départager.",
+   "texte": "Dix baisers, dix zones, un favori : le palmarès a été long à départager.",
+   "moment": "nuit",
+   "duree_prevue": "20 min",
+   "indice_neutre_monsieur": "Une liste se prépare discrètement.",
+   "indice_neutre_madame": "Garde en mémoire ce que tu ressens.",
+   "tags": [
+    "toucher",
+    "mots-doux",
+    "defi"
+   ]
+  },
+  {
+   "id": "dc3-072",
+   "niveau": 3,
+   "theme": "Tailleur",
+   "mission_monsieur": "Prends son tour de taille avec un mètre ruban pour une prétendue commande, en notant chaque mesure avec sérieux.",
+   "mission_madame": "Mets ce soir une tenue dans laquelle tu te sens particulièrement élégante.",
+   "revelation": "Une commande de vêtement transformée en commande d'autre chose : le mètre ruban est resté sur le lit.",
+   "texte": "Une commande de vêtement transformée en commande d'autre chose : le mètre ruban est resté sur le lit.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Un ruban de mesure traîne dans un tiroir.",
+   "indice_neutre_madame": "Une séance d'essayage approche.",
+   "tags": [
+    "jeu-de-role",
+    "toucher",
+    "tenue"
+   ]
+  },
+  {
+   "id": "dc3-073",
+   "niveau": 3,
+   "theme": "Escalier",
+   "mission_monsieur": "Reste au pied de l'escalier ou du couloir et applaudis doucement quand elle descend, comme à une première de théâtre.",
+   "mission_madame": "Descends l'escalier ou traverse le couloir comme une star sur un tapis rouge, en prenant tout ton temps.",
+   "revelation": "Une descente d'escalier triomphale, des applaudissements ravis : la salle entière s'est levée.",
+   "texte": "Une descente d'escalier triomphale, des applaudissements ravis : la salle entière s'est levée.",
+   "moment": "soiree",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Garde de quoi applaudir.",
+   "indice_neutre_madame": "Soigne ton entrée en scène.",
+   "tags": [
+    "regard",
+    "tenue",
+    "humour"
+   ]
+  },
+  {
+   "id": "dc3-074",
+   "niveau": 3,
+   "theme": "Plafond étoilé",
+   "mission_monsieur": "Pose une lampe projetant des étoiles au plafond de la chambre et attends qu'elle s'allonge pour éteindre la lumière.",
+   "mission_madame": "Allonge-toi sans parler et nomme à voix basse les constellations imaginaires que tu vois, une par une.",
+   "revelation": "Un ciel étoilé au plafond : les constellations inventées ont fini par porter des prénoms tendres.",
+   "texte": "Un ciel étoilé au plafond : les constellations inventées ont fini par porter des prénoms tendres.",
+   "moment": "nuit",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Le plafond a peut-être des surprises.",
+   "indice_neutre_madame": "Regarde vers le haut ce soir.",
+   "tags": [
+    "sensoriel",
+    "lit",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-075",
+   "niveau": 3,
+   "theme": "Petit mot du lendemain",
+   "mission_monsieur": "Au réveil, laisse un mot sur la table du petit-déjeuner qui commence par « Hier soir, j'ai adoré... » et finit par une promesse.",
+   "mission_madame": "Ce matin, avant de partir de la maison, regarde autour de toi avec attention.",
+   "revelation": "Un mot laissé le matin, une réponse laissée le soir : la nuit continue par écrit.",
+   "texte": "Un mot laissé le matin, une réponse laissée le soir : la nuit continue par écrit.",
+   "moment": "week-end",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Un mot arrive parfois tôt.",
+   "indice_neutre_madame": "Cherche ton petit déjeuner d'un œil curieux.",
+   "tags": [
+    "ecriture",
+    "souvenirs",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "dc3-076",
+   "niveau": 3,
+   "theme": "Jeu du oui",
+   "mission_monsieur": "Pendant dix minutes ce soir, propose une petite attention douce par minute ; si on dit « passe », enchaîne sur la suivante.",
+   "mission_madame": "Pendant dix minutes ce soir, sois d'humeur à accueillir les petites attentions douces, et dis « passe » quand tu veux.",
+   "revelation": "Dix minutes de « oui » doux : des propositions de plus en plus tentantes, et un « passe » jamais utilisé.",
+   "texte": "Dix minutes de « oui » doux : des propositions de plus en plus tentantes, et un « passe » jamais utilisé.",
+   "moment": "soiree",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Prépare dix petites propositions douces.",
+   "indice_neutre_madame": "Ce soir, tu as toujours le dernier mot.",
+   "tags": [
+    "jeu-de-role",
+    "defi",
+    "humour"
+   ]
+  },
+  {
+   "id": "dc3-077",
+   "niveau": 3,
+   "theme": "Fou rire garanti",
+   "mission_monsieur": "Fais-lui perdre son sérieux avec des grimaces, puis embrasse-la sans prévenir dans le rire qui suit.",
+   "mission_madame": "Résiste à ses grimaces aussi longtemps que possible, et laisse un baiser mettre fin au fou rire quand il arrive.",
+   "revelation": "Un fou rire qui s'est terminé en baiser : le rire est un très bon préliminaire.",
+   "texte": "Un fou rire qui s'est terminé en baiser : le rire est un très bon préliminaire.",
+   "moment": "soiree",
+   "duree_prevue": "10 min",
+   "indice_neutre_monsieur": "Garde ton plus beau sourire.",
+   "indice_neutre_madame": "Ne garde pas ton sérieux trop longtemps.",
+   "tags": [
+    "humour",
+    "toucher",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-078",
+   "niveau": 3,
+   "theme": "Tente de draps",
+   "mission_monsieur": "Construis une tente avec des draps entre deux chaises, des coussins et une lampe de poche, pour deux.",
+   "mission_madame": "Rejoins la tente de draps en rampant, avec une lampe de poche allumée sous le menton.",
+   "revelation": "Une tente de draps, une lampe, deux grands enfants qui ne sont plus tout à fait sages.",
+   "texte": "Une tente de draps, une lampe, deux grands enfants qui ne sont plus tout à fait sages.",
+   "moment": "nuit",
+   "duree_prevue": "1 h",
+   "indice_neutre_monsieur": "Un chantier de draps se prépare.",
+   "indice_neutre_madame": "Cherche la lumière d'une lampe.",
+   "tags": [
+    "humour",
+    "lit",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-079",
+   "niveau": 3,
+   "theme": "Le DJ",
+   "mission_monsieur": "Annonce que tu es le DJ de la soirée et que chaque morceau est dédié à elle, avec une phrase d'introduction.",
+   "mission_madame": "Garde en tête les chansons qui te font sourire, et sois d'humeur à danser ce soir.",
+   "revelation": "Cinq morceaux dédiés, cinq réponses gestuelles : la soirée a eu son concert privé.",
+   "texte": "Cinq morceaux dédiés, cinq réponses gestuelles : la soirée a eu son concert privé.",
+   "moment": "soiree",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Une dédicace se prépare.",
+   "indice_neutre_madame": "Prépare tes gestes pour une musique.",
+   "tags": [
+    "musique",
+    "jeu-de-role",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-080",
+   "niveau": 3,
+   "theme": "Dîner à l'envers",
+   "mission_monsieur": "Commence le repas par le dessert et finis par l'entrée, avec des regards pleins de sous-entendus.",
+   "mission_madame": "Au dessert qui ouvre le repas, demande-toi à voix haute si l'on peut aussi inverser la soirée.",
+   "revelation": "Un dîner à l'envers, une soirée qui commence par la fin : le plat de résistance n'a pas résisté.",
+   "texte": "Un dîner à l'envers, une soirée qui commence par la fin : le plat de résistance n'a pas résisté.",
+   "moment": "soiree",
+   "duree_prevue": "1 h 30",
+   "indice_neutre_monsieur": "Ce soir, l'ordre des choses va bouger.",
+   "indice_neutre_madame": "Ce soir, renverse un usage.",
+   "tags": [
+    "cuisine",
+    "humour",
+    "soiree"
+   ]
+  },
+  {
+   "id": "dc3-081",
+   "niveau": 3,
+   "theme": "Heure H",
+   "mission_monsieur": "Fixe une heure précise pour un rendez-vous dans la chambre et écris-la sur un papier glissé dans sa poche.",
+   "mission_madame": "Ce soir, sois ponctuelle et prête quand l'heure sonnera : une montre à portée de main, et le reste viendra tout seul.",
+   "revelation": "Une heure sur un papier, une ponctualité parfaite : le rendez-vous a eu lieu à la seconde près.",
+   "texte": "Une heure sur un papier, une ponctualité parfaite : le rendez-vous a eu lieu à la seconde près.",
+   "moment": "nuit",
+   "duree_prevue": "30 min",
+   "indice_neutre_monsieur": "Garde un œil sur la montre.",
+   "indice_neutre_madame": "Fais attention à ta poche.",
+   "tags": [
+    "surprise",
+    "ecriture",
+    "soiree"
+   ]
+  }
+ ]
+}

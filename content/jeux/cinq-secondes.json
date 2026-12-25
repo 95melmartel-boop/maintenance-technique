@@ -1,0 +1,1387 @@
+{
+  "meta": {
+    "theme": "5 secondes",
+    "description": "Consignes à exécuter en 5 secondes chrono",
+    "prefixe": "cinq"
+  },
+  "items": [
+    {
+      "id": "cinq-001",
+      "texte": "Cite 3 choses que tu adores chez moi",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-002",
+      "texte": "Cite 3 endroits où tu veux voyager avec moi",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-003",
+      "texte": "Cite 3 chansons qui parlent de nous",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-004",
+      "texte": "Cite 3 souvenirs heureux à deux",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-005",
+      "texte": "Cite 3 plats que j'adore cuisiner ou que tu aimes que je cuisine",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-006",
+      "texte": "Cite 3 raisons de te lever avec le sourire à côté de moi",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-007",
+      "texte": "Cite 3 films à regarder blottis l'un contre l'autre",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-008",
+      "texte": "Cite 3 mots doux qui commencent par la même lettre",
+      "niveau": 1,
+      "tags": [
+        "mots-doux",
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-009",
+      "texte": "Cite 3 cadeaux simples qui te feraient plaisir",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-010",
+      "texte": "Cite 3 moments où tu as été fier(ère) de moi",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-011",
+      "texte": "Cite 3 surnoms tendres pour moi",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-012",
+      "texte": "Cite 3 petits bonheurs de notre quotidien",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-013",
+      "texte": "Cite 3 sorties romantiques à refaire",
+      "niveau": 1,
+      "tags": [
+        "souvenirs",
+        "exterieur"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-014",
+      "texte": "Cite 3 mots pour décrire mon sourire",
+      "niveau": 1,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-015",
+      "texte": "Cite 3 tenues de moi qui te plaisent",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-016",
+      "texte": "Cite 3 gestes tendres qui te font frissonner",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-017",
+      "texte": "Cite 3 endroits où tu aimerais un baiser surprise",
+      "niveau": 2,
+      "tags": [
+        "toucher",
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-018",
+      "texte": "Cite 3 parfums ou odeurs qui te font penser à moi",
+      "niveau": 2,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-019",
+      "texte": "Cite 3 chansons pour une soirée coquine",
+      "niveau": 2,
+      "tags": [
+        "musique",
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-020",
+      "texte": "Cite 3 compliments un peu osés pour moi",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-021",
+      "texte": "Cite 3 jeux de rôle rigolos pour un soir",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role",
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-022",
+      "texte": "Cite 3 façons de me séduire en moins d'une minute",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-023",
+      "texte": "Cite 3 mots doux à glisser à l'oreille",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-024",
+      "texte": "Cite 3 ambiances qui te mettent dans de bonnes dispositions",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-025",
+      "texte": "Cite 3 régions de mon corps que tu aimes caresser",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-026",
+      "texte": "Cite 3 gages tendres que tu m'infligerais",
+      "niveau": 2,
+      "tags": [
+        "defi",
+        "humour"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-027",
+      "texte": "Cite 3 films romantiques un peu chauds",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-028",
+      "texte": "Cite 3 mots qui rendent une soirée sensuelle",
+      "niveau": 2,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-029",
+      "texte": "Cite 3 endroits de la maison pour un tête-à-tête enflammé",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-030",
+      "texte": "Cite 3 mots murmurés à l'oreille qui font perdre tous ses moyens",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-031",
+      "texte": "Cite 3 tenues secrètes pour une nuit audacieuse",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-032",
+      "texte": "Cite 3 choses que tu aimerais que je fasse ce soir",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-033",
+      "texte": "Cite 3 baisers inoubliables entre nous",
+      "niveau": 3,
+      "tags": [
+        "souvenirs",
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-034",
+      "texte": "Cite 3 audaces que tu n'as jamais osé me proposer",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-035",
+      "texte": "Cite 3 sensations qui te font frissonner",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-036",
+      "texte": "Cite 3 scénarios brûlants à jouer ensemble",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-037",
+      "texte": "Cite 3 manières de réveiller l'autre en douceur",
+      "niveau": 3,
+      "tags": [
+        "lit",
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-038",
+      "texte": "Cite 3 raisons de ne pas sortir du lit demain",
+      "niveau": 3,
+      "tags": [
+        "lit",
+        "humour"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-039",
+      "texte": "Cite 3 endroits pour un massage qui finit mal (ou bien)",
+      "niveau": 3,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-040",
+      "texte": "Cite 3 souvenirs chauds de nous",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-041",
+      "texte": "Cite 3 mots qui te font fondre dans mon cou",
+      "niveau": 3,
+      "tags": [
+        "mots-doux",
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-042",
+      "texte": "Cite 3 fantasmes romantiques pour une nuit",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-043",
+      "texte": "Cite 3 films que tu veux revoir avec moi",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-044",
+      "texte": "Cite 3 plats que tu aimes que je cuisine",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-045",
+      "texte": "Cite 3 choses qui te font sourire chez moi",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-046",
+      "texte": "Cite 3 chansons de notre histoire",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-047",
+      "texte": "Cite 3 qualités que tu admires chez moi",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-048",
+      "texte": "Cite 3 endroits où nous sommes allés ensemble",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-049",
+      "texte": "Cite 3 cadeaux que tu rêves de recevoir",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-050",
+      "texte": "Cite 3 surnoms que tu m'as donnés",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-051",
+      "texte": "Cite 3 activités à faire à deux ce week-end",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-052",
+      "texte": "Cite 3 desserts préférés",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-053",
+      "texte": "Cite 3 choses que tu adores faire le dimanche",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-054",
+      "texte": "Cite 3 souvenirs heureux de nous",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-055",
+      "texte": "Cite 3 fleurs que tu aimes",
+      "niveau": 1,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-056",
+      "texte": "Cite 3 boissons chaudes pour l'hiver",
+      "niveau": 1,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-057",
+      "texte": "Cite 3 mots doux",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-058",
+      "texte": "Cite 3 films romantiques",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-059",
+      "texte": "Cite 3 endroits pour un pique-nique",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-060",
+      "texte": "Cite 3 choses que tu fais pour me faire rire",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-061",
+      "texte": "Cite 3 villes où tu aimerais vivre",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-062",
+      "texte": "Cite 3 choses qui te détendent",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-063",
+      "texte": "Cite 3 jeux de société que tu aimes",
+      "niveau": 1,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-064",
+      "texte": "Cite 3 choses que tu rêves de faire ensemble cette année",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-065",
+      "texte": "Cite 3 animaux que tu aimerais avoir",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-066",
+      "texte": "Cite 3 moments de la journée que tu préfères",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-067",
+      "texte": "Cite 3 couleurs qui me vont bien",
+      "niveau": 1,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-068",
+      "texte": "Cite 3 plats de fête",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-069",
+      "texte": "Cite 3 choses que je dis souvent",
+      "niveau": 1,
+      "tags": [
+        "humour"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-070",
+      "texte": "Cite 3 petits bonheurs du quotidien",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-071",
+      "texte": "Cite 3 endroits de la maison où tu te sens bien",
+      "niveau": 1,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-072",
+      "texte": "Cite 3 choses que tu veux me dire ce soir",
+      "niveau": 1,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-073",
+      "texte": "Cite 3 musiques qui te donnent le sourire",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-074",
+      "texte": "Cite 3 paysages que tu adores",
+      "niveau": 1,
+      "tags": [
+        "voyage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-075",
+      "texte": "Cite 3 façons de me séduire",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-076",
+      "texte": "Cite 3 tenues qui te plaisent sur moi",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-077",
+      "texte": "Cite 3 endroits où tu aimes que je t'embrasse",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-078",
+      "texte": "Cite 3 mots qui te font rougir",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-079",
+      "texte": "Cite 3 parfums qui te troublent",
+      "niveau": 2,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-080",
+      "texte": "Cite 3 idées pour un dîner aux chandelles",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-081",
+      "texte": "Cite 3 chansons sensuelles",
+      "niveau": 2,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-082",
+      "texte": "Cite 3 gestes tendres que tu aimes",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-083",
+      "texte": "Cite 3 jeux coquins à faire à deux",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-084",
+      "texte": "Cite 3 façons de se réveiller en douceur",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-085",
+      "texte": "Cite 3 idées de massages",
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-086",
+      "texte": "Cite 3 compliments que tu pourrais me faire sur mon allure",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-087",
+      "texte": "Cite 3 films pour une soirée sous la couette",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-088",
+      "texte": "Cite 3 desserts à partager au lit",
+      "niveau": 2,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-089",
+      "texte": "Cite 3 cadeaux coquins à offrir",
+      "niveau": 2,
+      "tags": [
+        "cadeau"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-090",
+      "texte": "Cite 3 boissons pour une soirée romantique",
+      "niveau": 2,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-091",
+      "texte": "Cite 3 façons élégantes de dire « j'ai envie de toi »",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-092",
+      "texte": "Cite 3 raisons de rester au lit tout le dimanche",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-093",
+      "texte": "Cite 3 défis coquins pour ce soir",
+      "niveau": 2,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-094",
+      "texte": "Cite 3 choses qui te donnent des frissons",
+      "niveau": 2,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-095",
+      "texte": "Cite 3 pièces de la maison pour un moment tendre",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-096",
+      "texte": "Cite 3 petits noms coquins",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-097",
+      "texte": "Cite 3 tenues de nuit",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-098",
+      "texte": "Cite 3 moments où tu as eu envie de moi",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-099",
+      "texte": "Cite 3 idées pour pimenter une soirée",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-100",
+      "texte": "Cite 3 musiques pour danser collés",
+      "niveau": 2,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-101",
+      "texte": "Cite 3 façons de me dire bonjour au réveil",
+      "niveau": 2,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-102",
+      "texte": "Cite 3 choses que je fais et qui te troublent",
+      "niveau": 2,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-103",
+      "texte": "Cite 3 idées de jeux de rôle légers",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-104",
+      "texte": "Cite 3 rendez-vous romantiques insolites",
+      "niveau": 2,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-105",
+      "texte": "Cite 3 choses que tu aimerais que je te murmure",
+      "niveau": 2,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-106",
+      "texte": "Cite 3 souvenirs de nos premiers baisers",
+      "niveau": 2,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-107",
+      "texte": "Cite 3 idées de bains à deux",
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-108",
+      "texte": "Cite 3 zones que tu aimes que je caresse",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-109",
+      "texte": "Cite 3 mots très doux à murmurer",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-110",
+      "texte": "Cite 3 idées pour une nuit torride",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-111",
+      "texte": "Cite 3 tenues qui t'affolent",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-112",
+      "texte": "Cite 3 sensations que tu adorerais essayer",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-113",
+      "texte": "Cite 3 moments sensuels de notre histoire",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-114",
+      "texte": "Cite 3 endroits de la maison pour un moment brûlant",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-115",
+      "texte": "Cite 3 façons de me faire fondre",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-116",
+      "texte": "Cite 3 massages sensuels",
+      "niveau": 3,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-117",
+      "texte": "Cite 3 envies pour ce week-end",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-118",
+      "texte": "Cite 3 baisers que tu me réclames",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-119",
+      "texte": "Cite 3 jeux de rôle audacieux",
+      "niveau": 3,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-120",
+      "texte": "Cite 3 mots qui te font monter la température",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-121",
+      "texte": "Cite 3 ambiances pour une nuit torride",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-122",
+      "texte": "Cite 3 façons de commencer une soirée torride",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-123",
+      "texte": "Cite 3 choses que tu aimes que je fasse sans que tu le demandes",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-124",
+      "texte": "Cite 3 caresses douces",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-125",
+      "texte": "Cite 3 idées de préliminaires",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-126",
+      "texte": "Cite 3 accessoires sensuels doux : plume, huile, bougie",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-127",
+      "texte": "Cite 3 phrases à glisser à l'oreille",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-128",
+      "texte": "Cite 3 souvenirs brûlants de nous",
+      "niveau": 3,
+      "tags": [
+        "souvenirs"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-129",
+      "texte": "Cite 3 façons de finir une soirée en beauté",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-130",
+      "texte": "Cite 3 façons de réveiller l'autre avec sensualité",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-131",
+      "texte": "Cite 3 défis sensuels",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-132",
+      "texte": "Cite 3 lumières idéales pour une nuit intime",
+      "niveau": 3,
+      "tags": [
+        "soiree"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-133",
+      "texte": "Cite 3 musiques sensuelles",
+      "niveau": 3,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-134",
+      "texte": "Cite 3 raisons de rester au lit toute la journée",
+      "niveau": 3,
+      "tags": [
+        "lit"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-135",
+      "texte": "Cite 3 choses que tu voudrais que je te chuchote",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-136",
+      "texte": "Cite 3 audaces que tu aimerais tenter",
+      "niveau": 3,
+      "tags": [
+        "defi"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-137",
+      "texte": "Cite 3 surprises sensuelles à préparer",
+      "niveau": 3,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-138",
+      "texte": "Cite 3 regards qui te font fondre",
+      "niveau": 3,
+      "tags": [
+        "regard"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-139",
+      "texte": "Cite 3 tenues de nuit en dentelle ou en soie",
+      "niveau": 3,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-140",
+      "texte": "Cite 3 façons de me dire que tu as envie de moi",
+      "niveau": 3,
+      "tags": [
+        "mots-doux"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-141",
+      "texte": "Cite 3 endroits de mon corps que tu aimes embrasser",
+      "niveau": 3,
+      "tags": [
+        "toucher"
+      ],
+      "ambiance": "hot"
+    },
+    {
+      "id": "cinq-142",
+      "texte": "Cite 3 plats qui te rappellent ton enfance",
+      "niveau": 1,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-143",
+      "texte": "Cite 3 endroits où tu aimerais que je commence un massage",
+      "niveau": 2,
+      "tags": [
+        "massage"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-144",
+      "texte": "Cite 3 sensations que tu aimerais ressentir ce soir",
+      "niveau": 3,
+      "tags": [
+        "sensoriel"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-145",
+      "texte": "Cite 3 personnages que tu aimerais qu'on incarne",
+      "niveau": 2,
+      "tags": [
+        "jeu-de-role"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-146",
+      "texte": "Cite 3 ingrédients qui te mettent dans l'ambiance",
+      "niveau": 2,
+      "tags": [
+        "cuisine"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-147",
+      "texte": "Cite 3 boissons qui pourraient accompagner un moment à deux",
+      "niveau": 1,
+      "tags": [
+        "boisson"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-148",
+      "texte": "Cite 3 chansons qui te donnent envie de te rapprocher",
+      "niveau": 1,
+      "tags": [
+        "musique"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-149",
+      "texte": "Cite 3 façons de danser qui te plairaient ce soir",
+      "niveau": 1,
+      "tags": [
+        "danse"
+      ],
+      "ambiance": "romantique"
+    },
+    {
+      "id": "cinq-150",
+      "texte": "Cite 3 détails qui rendraient un bain inoubliable",
+      "niveau": 2,
+      "tags": [
+        "bain"
+      ],
+      "ambiance": "coquine"
+    },
+    {
+      "id": "cinq-151",
+      "texte": "Cite 3 tenues que tu aimerais me voir porter",
+      "niveau": 2,
+      "tags": [
+        "tenue"
+      ],
+      "ambiance": "love"
+    },
+    {
+      "id": "cinq-152",
+      "texte": "Cite 3 surprises que tu aimerais recevoir ce soir",
+      "niveau": 2,
+      "tags": [
+        "surprise"
+      ],
+      "ambiance": "coquine"
+    }
+  ]
+}

@@ -1,0 +1,3322 @@
+{
+ "meta": {
+  "theme": "Question ou action — sans limite",
+  "prefixe": "qoa-sl",
+  "ambiances": [
+   "sans-limite"
+  ],
+  "niveau": 4,
+  "note": "Niveau 4, jamais proposé par défaut : chaque personne l'active elle-même. Entre les deux partenaires, en lieu privé (jamais visible ni accessible à d'autres). Chaque élément peut être passé sans justification ; les actions forment un parcours (champ etape, 1 à 100)."
+ },
+ "items": [
+  {
+   "id": "qoa-sl-001",
+   "texte": "Quelle est la chose que je fais au lit qui te fait le plus perdre le contrôle ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-002",
+   "texte": "Quand as-tu eu envie de moi à en avoir mal au ventre, et où étions-nous ?",
+   "niveau": 4,
+   "tags": [
+    "souvenirs",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-003",
+   "texte": "Qu'est-ce qui te donne instantanément envie de me baiser : un regard, une odeur, une tenue, un mot ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-004",
+   "texte": "Quel souvenir de nous deux te fait encore de l'effet quand tu y repenses, seul(e) dans ta tête ?",
+   "niveau": 4,
+   "tags": [
+    "souvenirs",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-005",
+   "texte": "À quel moment de la journée as-tu le plus envie de moi, et comment fais-tu pour le cacher ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-006",
+   "texte": "Quel mot cru, murmuré à ton oreille, te fait frissonner de la tête aux pieds ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-007",
+   "texte": "La dernière fois que tu t'es donné du plaisir en pensant à moi, comment ça s'est passé ? Raconte-moi la scène.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-008",
+   "texte": "Quel endroit de mon corps aimerais-tu embrasser pendant une heure sans t'arrêter ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-009",
+   "texte": "Quelle a été notre nuit la plus intense, et qu'est-ce qui l'a rendue si forte ?",
+   "niveau": 4,
+   "tags": [
+    "souvenirs",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-010",
+   "texte": "Qu'est-ce que tu meurs d'envie de me demander au lit, sans jamais l'avoir osé ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-011",
+   "texte": "Quelle partie de ton corps voudrais-tu que je touche plus souvent ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-012",
+   "texte": "Qu'est-ce que tu préfères regarder quand je me déshabille ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "tenue"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-013",
+   "texte": "Quelle partie de moi aimes-tu sentir contre toi quand on fait l'amour ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-014",
+   "texte": "Si je glissais la main sur toi maintenant, dans quel état me trouverais-tu ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-015",
+   "texte": "Quel bruit fais-je au lit qui t'excite le plus ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-016",
+   "texte": "Quelle odeur de ma peau te rend dingue ?",
+   "niveau": 4,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-017",
+   "texte": "Qu'est-ce que tu ressens exactement juste avant de jouir avec moi ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-018",
+   "texte": "Qu'aimerais-tu que je te dise, à voix haute, pendant qu'on fait l'amour ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-019",
+   "texte": "Quel moment des préliminaires est ton préféré, et lequel trouves-tu trop court ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-020",
+   "texte": "Quelle tenue, à moi, te donne envie de me l'enlever aussitôt ?",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-021",
+   "texte": "Préfères-tu donner ou recevoir du plaisir avec la bouche ? Et pourquoi ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-022",
+   "texte": "Qu'est-ce que je fais avec ma langue qui te rend fou/folle ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-023",
+   "texte": "À quel rythme veux-tu que ma bouche te prenne : lent et profond, ou vif et gourmand ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-024",
+   "texte": "Quel mouvement de ma bouche sur ton sexe te fait fermer les yeux ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-025",
+   "texte": "Combien de temps arrives-tu à te retenir quand je te fais du sexe oral ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-026",
+   "texte": "Aimes-tu que je te regarde dans les yeux pendant que ma bouche est sur toi ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-027",
+   "texte": "Que voudrais-tu que je fasse de mes doigts pendant que je te prends en bouche ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-028",
+   "texte": "Préfères-tu jouir dans ma bouche, sur moi ou contre moi ? Dis-le sans détour.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-029",
+   "texte": "Quel est ton souvenir le plus fort de sexe oral entre nous ?",
+   "niveau": 4,
+   "tags": [
+    "souvenirs",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-030",
+   "texte": "Y a-t-il un détail du sexe oral qui te gêne un peu, et qu'on pourrait arranger ensemble ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-031",
+   "texte": "Quel est le baiser le plus excitant qu'on ait échangé ?",
+   "niveau": 4,
+   "tags": [
+    "souvenirs",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-032",
+   "texte": "Quel endroit de ma peau a pour toi le meilleur goût ?",
+   "niveau": 4,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-033",
+   "texte": "Préfères-tu mes baisers dans le cou, le long du ventre ou à l'intérieur des cuisses ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-034",
+   "texte": "Que ressens-tu quand je te lèche très lentement, sans me presser ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-035",
+   "texte": "Quelle partie de ton corps voudrais-tu que je lèche davantage ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-036",
+   "texte": "Aimes-tu quand je te mords doucement ? Où, exactement ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-037",
+   "texte": "Un 69 : irrésistible ou trop compliqué ? Qu'est-ce qui le rendrait parfait ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-038",
+   "texte": "Aimerais-tu que je te fasse jouir uniquement avec la bouche, pendant que tu restes immobile et que tu te laisses faire ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-039",
+   "texte": "Que te dis-tu dans ta tête quand ma bouche te fait du bien ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-040",
+   "texte": "Quelle est la plus belle surprise que ma bouche t'ait faite ?",
+   "niveau": 4,
+   "tags": [
+    "souvenirs"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-041",
+   "texte": "Quelle est ta position préférée pour la pénétration, et pourquoi ?",
+   "niveau": 4,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-042",
+   "texte": "Préfères-tu une pénétration lente et profonde, ou rapide et puissante ? Ou un mélange des deux ?",
+   "niveau": 4,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-043",
+   "texte": "Dans quelle position as-tu la sensation d'être le plus proche de moi ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-044",
+   "texte": "Quelle position n'avons-nous jamais tentée et te donne envie d'essayer ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-045",
+   "texte": "Tu préfères être au-dessus, en dessous ou sur le côté ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-046",
+   "texte": "Qu'est-ce que tu aimes que je fasse de mes mains pendant la pénétration ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-047",
+   "texte": "Que se passe-t-il dans ton corps quand on fait l'amour face à face, front contre front ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-048",
+   "texte": "Dans quelle position jouis-tu le plus vite avec moi ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-049",
+   "texte": "Dans quelle position arrives-tu à tenir le plus longtemps ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-050",
+   "texte": "Que ressens-tu quand je ralentis presque à l'arrêt, juste au bord ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-051",
+   "texte": "Aimes-tu qu'on s'arrête un instant, au milieu, pour se regarder ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-052",
+   "texte": "À quelle vitesse et à quelle profondeur voudrais-tu que je te prenne ce soir ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-053",
+   "texte": "Au lit, tu préfères qu'on se parle ou qu'on n'entende que nos souffles ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-054",
+   "texte": "Dans quelle pièce de la maison aimerais-tu qu'on fasse l'amour, que nous n'avons pas encore essayée ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-055",
+   "texte": "Qu'aimerais-tu que je fasse juste après la pénétration, quand on reprend son souffle ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-056",
+   "texte": "Tendre ou sauvage : quelle est ta proportion idéale pour ce soir ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-057",
+   "texte": "Quelle sensation te fait dire « encore » ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-058",
+   "texte": "Y a-t-il une position que tu trouves inconfortable et que tu n'as jamais osé me dire ?",
+   "niveau": 4,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-059",
+   "texte": "Aimerais-tu qu'on inverse nos habitudes : que celui qui mène d'habitude se laisse mener ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-060",
+   "texte": "Quel est, selon toi, le moment parfait pour jouir ensemble ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-061",
+   "texte": "À quels signes sais-tu que tu vas jouir ? Décris-les-moi.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-062",
+   "texte": "Aimes-tu que je te regarde jouir ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-063",
+   "texte": "Jouir plusieurs fois dans la même nuit : ça te tente ? Comment t'y prendrais-tu ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-064",
+   "texte": "Qu'est-ce qui rend ton orgasme plus fort : l'attente, les mots, le rythme, un geste précis ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-065",
+   "texte": "Qu'est-ce que je pourrais faire de plus pour t'emmener plus loin ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-066",
+   "texte": "Qu'aimes-tu le plus juste après l'orgasme : un câlin, un baiser, ou qu'on continue ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-067",
+   "texte": "À quel point aimes-tu que je prenne le contrôle de ton plaisir ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-068",
+   "texte": "Aimerais-tu qu'on se caresse chacun devant l'autre, face à face, sans se toucher ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-069",
+   "texte": "Retarder l'orgasme le plus longtemps possible, avec des pauses : ça te tente ?",
+   "niveau": 4,
+   "tags": [
+    "defi",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-070",
+   "texte": "Quelle caresse te fait jouir le plus vite ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-071",
+   "texte": "Qu'est-ce qui t'excite le plus quand tu me sens jouir ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-072",
+   "texte": "Quel est le plus long moment d'excitation que tu aies vécu avec moi ?",
+   "niveau": 4,
+   "tags": [
+    "souvenirs",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-073",
+   "texte": "Y a-t-il une façon de te toucher que je n'ai pas encore trouvée ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-074",
+   "texte": "Aimerais-tu me guider la main sur toi, pour me montrer exactement comment tu aimes ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-075",
+   "texte": "Comment imagines-tu le plus bel orgasme que je pourrais te donner ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-076",
+   "texte": "Un sextoy à deux : tentant ou intimidant ? Lequel aimerais-tu choisir ensemble ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-077",
+   "texte": "Aimerais-tu que je te bande les yeux, avec un mot d'arrêt choisi à l'avance ?",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "jeu-de-role"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-078",
+   "texte": "Aimerais-tu me nouer les poignets avec une écharpe lâche, avec un mot d'arrêt convenu ?",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "jeu-de-role"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-079",
+   "texte": "Quel jeu de domination douce aimerais-tu essayer, toujours avec un mot d'arrêt ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-080",
+   "texte": "Quel rôle aimerais-tu jouer au lit entre nous deux, rien que pour le plaisir de jouer ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-081",
+   "texte": "Une claque sur les fesses : tendre ou ardente ? Où est ta limite ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-082",
+   "texte": "Parler très cru au lit : fantasme ou tabou ? Quels mots t'excitent, lesquels te refroidissent ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-083",
+   "texte": "Un massage à l'huile qui finit mal : par où commences-tu ?",
+   "niveau": 4,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-084",
+   "texte": "Qu'aimerais-tu que je te fasse avec un glaçon ou une plume ?",
+   "niveau": 4,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-085",
+   "texte": "Qu'aimerais-tu qu'on fasse sous la douche ou dans le bain, rien que nous deux ?",
+   "niveau": 4,
+   "tags": [
+    "bain",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-086",
+   "texte": "Aimerais-tu qu'on se déshabille l'un l'autre très lentement, vêtement par vêtement ? Lequel en premier ?",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-087",
+   "texte": "Anal : curiosité, envie ou frontière ? Parlons-en sans pression, et sans obligation.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-088",
+   "texte": "Qu'est-ce qui est « interdit » entre nous alors qu'il ne l'est pas du tout, et que tu aimerais tester ?",
+   "niveau": 4,
+   "tags": [
+    "defi",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-089",
+   "texte": "Quel fantasme sur nous deux, rien que nous deux, gardes-tu depuis longtemps ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "jeu-de-role"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-090",
+   "texte": "Que ferais-tu d'une nuit entière sans montre ni téléphone, rien que toi et moi ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "soiree"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-091",
+   "texte": "Que dirais-tu d'une nuit où l'un guide tout et l'autre ne fait que recevoir ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-092",
+   "texte": "Quelle musique mettrais-tu pour une nuit où l'on ne se retient plus ?",
+   "niveau": 4,
+   "tags": [
+    "musique",
+    "soiree"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-093",
+   "texte": "Quel mot d'arrêt aimerais-tu choisir pour nos soirées les plus osées ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-094",
+   "texte": "Qu'est-ce qui te fait te sentir le plus en confiance quand on va loin ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-095",
+   "texte": "Quelles limites veux-tu qu'on garde, même dans les nuits sans limite ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-096",
+   "texte": "Pour toi, qu'est-ce qui rend une nuit « sans limite » vraiment réussie ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "soiree"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-097",
+   "texte": "Quel compliment sur ton corps aimerais-tu m'entendre dire, avec mes mots les plus crus ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-098",
+   "texte": "Qu'est-ce que tu préfères dans ton corps, au lit, et qu'aimerais-tu que je remarque davantage ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-099",
+   "texte": "Qu'est-ce que tu voudrais que nous fassions demain matin, après une nuit pareille ?",
+   "niveau": 4,
+   "tags": [
+    "soiree",
+    "souvenirs"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-100",
+   "texte": "Si cette nuit durait trois heures de plus, par quoi voudrais-tu commencer ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "soiree"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-101",
+   "texte": "Dans quelle pièce de la maison aimerais-tu que je te plaque contre le mur, là, tout de suite ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-102",
+   "texte": "Le canapé du salon : tu préfères que je te prenne dessus, ou que je m'agenouille devant toi ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "soiree"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-103",
+   "texte": "Sur la table de la cuisine : fantasme réalisable ou courbature garantie ? Que ferais-tu ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-104",
+   "texte": "Sous la douche, avec la vapeur et l'eau chaude : que voudrais-tu que ma bouche te fasse ?",
+   "niveau": 4,
+   "tags": [
+    "bain",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-105",
+   "texte": "Dans le bain, les corps glissants : quelle position te tente ?",
+   "niveau": 4,
+   "tags": [
+    "bain",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-106",
+   "texte": "Dans l'escalier de la maison, un soir où l'on est seuls : jusqu'où aurais-tu envie d'aller ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-107",
+   "texte": "Sur le bureau, quand on est sûrs d'être tranquilles : quel jeu aimerais-tu essayer ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-108",
+   "texte": "Dans l'entrée, dès la porte refermée à clé, sans même retirer nos manteaux : tu me sauterais dessus ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-109",
+   "texte": "La buanderie, la machine qui vibre : ça te donne des idées ? Lesquelles ?",
+   "niveau": 4,
+   "tags": [
+    "humour",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-110",
+   "texte": "Par terre, sur un tapis épais, volets fermés : que me ferais-tu ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-111",
+   "texte": "Une chambre d'hôtel, juste nous deux : quelle est la première chose que tu ferais de moi ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "soiree"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-112",
+   "texte": "Dans une location de vacances, volets fermés : quel premier matin imagines-tu ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "souvenirs"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-113",
+   "texte": "Sous une tente dans un jardin clos que personne ne voit : tu oserais ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-114",
+   "texte": "Debout contre la porte de la chambre : tu préfères me plaquer, ou être plaqué(e) ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-115",
+   "texte": "Au bord du lit, toi debout et moi à genoux : ça t'excite ? Pourquoi ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-116",
+   "texte": "Dans quelle pièce n'avons-nous jamais fait l'amour, alors que tu en meurs d'envie ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-117",
+   "texte": "Quel meuble de la maison trouves-tu le plus excitant pour nous deux ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-118",
+   "texte": "Où voudrais-tu que je me place pour te faire jouir avec ma bouche : à genoux devant toi, ou allongé(e) entre tes jambes ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-119",
+   "texte": "Pour recevoir du sexe oral, dans quelle position te sens-tu le mieux : debout, assis(e) ou allongé(e) ?",
+   "niveau": 4,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-120",
+   "texte": "Qu'est-ce qui te fait le plus d'effet : que je te regarde en te prenant en bouche, ou que je ferme les yeux pour mieux me concentrer ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-121",
+   "texte": "Quel bruit veux-tu que je fasse pendant que je te fais du sexe oral ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-122",
+   "texte": "Quel est le sexe oral le plus long que tu aies reçu de moi, et qu'en gardes-tu ?",
+   "niveau": 4,
+   "tags": [
+    "souvenirs",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-123",
+   "texte": "Pour un 69, préfères-tu que je commence, que tu commences, ou qu'on se lance ensemble ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-124",
+   "texte": "Mes doigts et ma bouche en même temps : quel rythme veux-tu pour chacun ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-125",
+   "texte": "Où veux-tu que je te lèche d'abord : le ventre, l'aine, l'intérieur des cuisses, les fesses ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-126",
+   "texte": "Que veux-tu m'entendre dire juste avant que je descende sur toi ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-127",
+   "texte": "Jouir pendant un sexe oral : tu préfères me prévenir, ou que je devine ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-128",
+   "texte": "Aimerais-tu me guider la tête pendant que je te prends en bouche ? Jusqu'où, et avec quel signe pour dire stop ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-129",
+   "texte": "À quel moment de la journée aimerais-tu un sexe oral surprise, rien que chez nous ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "soiree"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-130",
+   "texte": "Quelle partie de moi aimes-tu le plus prendre en bouche ou lécher ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-131",
+   "texte": "Dans quel ordre classerais-tu ton menu idéal : préliminaires, sexe oral, pénétration, câlin ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-132",
+   "texte": "Aimerais-tu qu'on se fasse jouir chacun son tour, sans se presser ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-133",
+   "texte": "Si je te laissais décider de tout pendant une heure, que ferais-tu de moi ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-134",
+   "texte": "Quelle demande, formulée comme un ordre doux et joueur, aimerais-tu me faire au lit ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-135",
+   "texte": "Quelle partie de mon corps aimerais-tu serrer fort pendant l'amour ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-136",
+   "texte": "Quel vêtement aimerais-tu que je garde pendant qu'on fait l'amour ?",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-137",
+   "texte": "Quelle tenue de moi te donne envie de la retirer avec les dents ?",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-138",
+   "texte": "Aimerais-tu essayer un sextoy sur moi pendant que ma bouche travaille sur toi ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-139",
+   "texte": "Préfères-tu un long jeu avant l'amour, ou un coup de désir direct ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-140",
+   "texte": "Quel fantasme pourrions-nous réaliser dès ce week-end, à la maison ?",
+   "niveau": 4,
+   "tags": [
+    "defi",
+    "soiree"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-141",
+   "texte": "Comment imagines-tu un « premier soir » entre nous, comme si nous venions de nous rencontrer ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-142",
+   "texte": "Quelle scène d'un livre érotique aimerais-tu rejouer avec moi ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "souvenirs"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-143",
+   "texte": "Quelle position te donne l'impression que je te dévore ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-144",
+   "texte": "Quelle partie de moi aimerais-tu me voir laisser caresser pendant que tu me fais jouir ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-145",
+   "texte": "Une fessée tendre, à la main et rien d'autre : combien de claques, et où ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-146",
+   "texte": "Qu'est-ce qui te fait basculer d'un câlin à une envie de sexe ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-147",
+   "texte": "À quel signe sais-tu que tu veux que je te prenne, tout de suite ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-148",
+   "texte": "Le matin, tous les deux bien réveillés : tu préfères une caresse lente ou un baiser direct ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "soiree"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-149",
+   "texte": "Quelle chose que tu trouves « trop » aimerais-tu quand même essayer, si on y allait doucement ?",
+   "niveau": 4,
+   "tags": [
+    "defi",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-150",
+   "texte": "Quel mot veux-tu que je te dise pendant que tu jouis ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-151",
+   "texte": "Aimes-tu que je te dise « regarde-moi » au moment de l'orgasme ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-152",
+   "texte": "Quelle est la fois où tu as le plus ri pendant l'amour avec moi ?",
+   "niveau": 4,
+   "tags": [
+    "souvenirs",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-153",
+   "texte": "Quelle position un peu acrobatique aimerais-tu tenter, sans risque de crampe ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-154",
+   "texte": "Préfères-tu qu'on garde la lumière allumée ou qu'on joue dans la pénombre ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-155",
+   "texte": "Quelle musique couvrirait le mieux nos souffles ?",
+   "niveau": 4,
+   "tags": [
+    "musique",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-156",
+   "texte": "Quels gestes de mes mains te donnent des frissons ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-157",
+   "texte": "Quel est, pour toi, le plus beau moment juste avant la pénétration ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-158",
+   "texte": "Qu'aimerais-tu me demander de faire pendant qu'on fait l'amour ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-159",
+   "texte": "Un orgasme sans pénétration, un autre avec : lequel est le plus fort pour toi ?",
+   "niveau": 4,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-160",
+   "texte": "Voir mon plaisir, c'est de la fierté, de l'émotion ou de l'excitation pour toi ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-161",
+   "texte": "Quelle caresse te fait dire « surtout, n'arrête pas » ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-162",
+   "texte": "Aimerais-tu que je te masse avec une huile chaude avant de te prendre ?",
+   "niveau": 4,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-163",
+   "texte": "Dans une boutique pour adultes, qu'est-ce qui t'a déjà intrigué(e) ?",
+   "niveau": 4,
+   "tags": [
+    "humour",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-164",
+   "texte": "À « qui craquera le premier », quels gestes me réserverais-tu ?",
+   "niveau": 4,
+   "tags": [
+    "defi",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-165",
+   "texte": "Qu'aimerais-tu qu'on se promette de faire plus souvent au lit ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-166",
+   "texte": "Quelle partie de ton corps aimerais-tu que je regarde plus longtemps pendant qu'on fait l'amour ?",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-167",
+   "texte": "Faire l'amour très lentement pendant une heure entière, sans chercher à jouir : tu en dis quoi ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-168",
+   "texte": "Un baiser en bas du ventre : léger comme une plume, ou appuyé et gourmand ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-169",
+   "texte": "Après un sexe oral parfait, que me murmures-tu ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-170",
+   "texte": "Quel geste de ma part, dans la cuisine ou au salon, te donne envie de tout abandonner pour me sauter dessus ?",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-171",
+   "texte": "Placez-vous face à face. Trente secondes de silence, les yeux dans les yeux. Puis un premier baiser lent, rien que les lèvres.",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 1,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-172",
+   "texte": "Embrasse le cou de l'autre, juste sous l'oreille, pendant une minute. Écoute comment sa respiration change.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 2,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-173",
+   "texte": "Prends son visage entre tes mains et donne-lui un vrai baiser profond, avec la langue, sans te presser.",
+   "niveau": 4,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 3,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-174",
+   "texte": "Murmure à son oreille, en une phrase bien crue, ce que tu as envie de lui faire ce soir.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 4,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-175",
+   "texte": "Collez vos corps l'un contre l'autre, hanches contre hanches, et embrassez-vous longtemps.",
+   "niveau": 4,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 5,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-176",
+   "texte": "Glisse les mains sous ses vêtements, dans le dos, et laisse-les remonter très lentement pendant que vous vous embrassez.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 6,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-177",
+   "texte": "Mordille doucement sa lèvre, puis son menton, puis son cou. Dis-lui ce que ça te fait de l'avoir si près.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 7,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-178",
+   "texte": "Assieds-toi sur ses genoux, face à lui, et embrassez-vous comme si la nuit n'avait pas de fin.",
+   "niveau": 4,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 8,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-179",
+   "texte": "Plaque-le contre un mur de la pièce et embrasse-le avec toute l'envie accumulée depuis ce matin.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 9,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-180",
+   "texte": "Embrasse chaque doigt de sa main, puis l'intérieur du poignet, puis remonte le long du bras.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 10,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-181",
+   "texte": "Dis-lui à voix basse, les lèvres contre sa peau, trois choses que tu aimes dans son corps.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 11,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-182",
+   "texte": "Un baiser très long, très lent. Celui qui l'a commencé ne l'arrête que lorsqu'il n'en peut vraiment plus de désir.",
+   "niveau": 4,
+   "tags": [
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 12,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-183",
+   "texte": "Déboutonne un seul vêtement de l'autre, en l'embrassant pendant que tu le fais.",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 13,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-184",
+   "texte": "Laisse l'autre te retirer un vêtement de son choix. Ne l'aide pas, regarde-le faire.",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 14,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-185",
+   "texte": "Retire ton haut devant lui, lentement, sans le quitter des yeux.",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 15,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-186",
+   "texte": "Défais très lentement la ceinture ou la fermeture de son bas, puis arrête-toi et embrasse-le.",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 16,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-187",
+   "texte": "Retirez-vous, chacun votre tour, un vêtement à la fois, jusqu'aux sous-vêtements.",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 17,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-188",
+   "texte": "Fais-le tourner dos à toi. Embrasse sa nuque, ses épaules, le creux de ses reins.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 18,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-189",
+   "texte": "En sous-vêtements, regarde l'autre de la tête aux pieds et dis-lui ce que tu vois, sans filtre.",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 19,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-190",
+   "texte": "Caresse-le par-dessus le tissu qui lui reste, doucement, et sens l'effet que ça produit.",
+   "niveau": 4,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 20,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-191",
+   "texte": "Fais glisser lentement le dernier vêtement de l'autre. Prends une seconde pour le regarder avant de faire autre chose.",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 21,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-192",
+   "texte": "Retire à ton tour le dernier tissu qui te couvre. Laisse-le te regarder trente secondes, sans toucher.",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 22,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-193",
+   "texte": "Allongez-vous sans rien sur vous, peau contre peau, immobiles, une minute entière. Sentez le contact.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 23,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-194",
+   "texte": "Dis-lui à l'oreille ce que ça te fait de sentir son corps nu contre le tien.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 24,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-195",
+   "texte": "Caresse-lui le dos du bout des doigts, de la nuque jusqu'aux fesses, très lentement.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 25,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-196",
+   "texte": "Masse-lui les épaules et le bas du dos avec de l'huile ou de la crème, et laisse tes mains descendre un peu plus bas.",
+   "niveau": 4,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 26,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-197",
+   "texte": "Caresse l'intérieur de ses cuisses, du genou vers le haut, sans arriver tout à fait jusqu'au sexe. Reviens en arrière. Recommence.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 27,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-198",
+   "texte": "Pose la paume à plat sur son sexe, sans bouger, dix secondes. Observe sa réaction.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 28,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-199",
+   "texte": "Caresse ses seins ou son torse avec la pulpe des doigts, puis avec la langue.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 29,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-200",
+   "texte": "Prends ses tétons entre tes lèvres et joue avec, doucement, jusqu'à ce que sa respiration s'accélère.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 30,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-201",
+   "texte": "Caresse son sexe avec la main, lentement, en l'embrassant pour que l'autre n'ait pas le temps de réfléchir.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 31,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-202",
+   "texte": "Demande à l'autre comment il ou elle aime être touché, puis fais exactement ce qui t'est indiqué, ni plus, ni moins.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 32,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-203",
+   "texte": "Glisse un doigt entre ses jambes, juste assez pour taquiner, et retire-le avant que l'autre ne le réclame.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 33,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-204",
+   "texte": "Caresse-le lentement, en alternant doux et ferme, jusqu'à ce que sa respiration se fasse plus profonde.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 34,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-205",
+   "texte": "Convenez d'un mot d'arrêt, que chacun peut dire à n'importe quel moment. Puis bande les yeux de l'autre avec un foulard et touche-le où tu veux, doucement.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "jeu-de-role"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 35,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-206",
+   "texte": "Toujours les yeux bandés : trace-lui un chemin sur la peau avec tes lèvres, et fais-lui deviner où tu t'arrêtes.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 36,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-207",
+   "texte": "Laisse tomber un glaçon ou une plume sur sa peau, de la poitrine vers le ventre, et regarde-la frissonner.",
+   "niveau": 4,
+   "tags": [
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 37,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-208",
+   "texte": "Les yeux de nouveau libres, regardez-vous un instant. Dis-lui ce que tu as envie qu'on fasse maintenant.",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 38,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-209",
+   "texte": "Masse-lui doucement les fesses, en alternant pétrissage lent et caresses légères.",
+   "niveau": 4,
+   "tags": [
+    "massage",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 39,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-210",
+   "texte": "Caresse son sexe avec ton sexe, sans pénétration, en te frottant doucement contre l'autre.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 40,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-211",
+   "texte": "Place-toi derrière lui, colle ton corps au sien et caresse-le de tes deux mains, du torse jusqu'au sexe.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 41,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-212",
+   "texte": "Demande-lui de te guider la main pour te montrer ce qui lui plaît le plus. Écoute-le et reproduis-le.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 42,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-213",
+   "texte": "Caresse-le avec ta bouche partout où tu n'as pas encore osé : l'intérieur des cuisses, le pli de l'aine, le bas du ventre.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 43,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-214",
+   "texte": "Une minute de caresses, sans un seul mot, juste le bruit de vos souffles. Celui ou celle qui reçoit dit seulement « encore » ou « doucement ».",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 44,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-215",
+   "texte": "Descends lentement le long de son ventre avec ta bouche, en t'arrêtant à chaque endroit qui le fait réagir.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 45,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-216",
+   "texte": "Embrasse l'intérieur de ses cuisses, de plus en plus haut, jusqu'à ce que sa respiration devienne irrégulière.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 46,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-217",
+   "texte": "Passe ta langue, très lentement, sur son sexe, une seule fois, puis attends de voir ce que l'autre dit.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 47,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-218",
+   "texte": "Prends son sexe en bouche, à ton rythme, en le regardant dans les yeux si tu en as envie.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 48,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-219",
+   "texte": "Alterne langue et lèvres, lent puis plus vif, et demande-lui ce qui lui plaît le plus.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 49,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-220",
+   "texte": "Utilise ta main et ta bouche ensemble, sans te presser. Si tu sens l'autre au bord, ralentis, puis reprends.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 50,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-221",
+   "texte": "Allonge-toi pendant que l'autre t'embrasse, te lèche et te prend en bouche aussi longtemps que l'autre en a envie. Ta seule tâche : dire ce que tu ressens.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 51,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-222",
+   "texte": "Garde les mains posées sur ses hanches ou dans ses cheveux, sans jamais le forcer, et laisse-le choisir la profondeur et le rythme.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 52,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-223",
+   "texte": "Fais ce que tu veux avec ta langue, mais pendant une minute entière, sans jamais t'arrêter, sans accélérer.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 53,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-224",
+   "texte": "Demande à l'autre le mot qu'il ou elle veut entendre pendant que ta bouche travaille, puis dis-le.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 54,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-225",
+   "texte": "Écarte doucement ses jambes et pose un long baiser très lent sur son sexe, comme sur ses lèvres.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 55,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-226",
+   "texte": "Lèche-le très lentement, de bas en haut, en variant la pression, et demande-lui « comme ça ? »",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 56,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-227",
+   "texte": "Ajoute un doigt, doucement, seulement si l'autre en a envie : demande, attends la réponse, puis continue de la bouche.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 57,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-228",
+   "texte": "Plus doucement, plus lentement : attends que l'autre soit à deux doigts de jouir et arrête-toi trois secondes. Reprends. Recommence une fois.",
+   "niveau": 4,
+   "tags": [
+    "defi",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 58,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-229",
+   "texte": "Si l'autre le souhaite, continue jusqu'à ce que l'autre jouisse dans ta bouche. Sinon, change de geste : tout est permis, rien n'est obligatoire.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 59,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-230",
+   "texte": "Reprenez votre souffle, puis changez de rôle : celui qui a reçu prend sa revanche, avec sa bouche, en prenant tout son temps.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 60,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-231",
+   "texte": "Inversez : c'est l'autre qui reçoit maintenant. Mêmes règles : douceur, rythme choisi par celui qui reçoit.",
+   "niveau": 4,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 61,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-232",
+   "texte": "Mettez-vous en 69, seulement si c'est confortable pour vous deux. Sinon, faites-le chacun votre tour, côte à côte.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 62,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-233",
+   "texte": "Pendant le 69 ou à tour de rôle, murmurez ce que vous ressentez, entre deux gorgées de souffle.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 63,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-234",
+   "texte": "Fais jouir l'autre avec ta bouche et tes mains, au rythme qui t'est indiqué. Dis à l'autre qu'il ou elle peut se laisser aller.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 64,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-235",
+   "texte": "Si l'autre a joui : embrasse son ventre, remonte tranquillement vers sa bouche, et prends-le dans tes bras.",
+   "niveau": 4,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 65,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-236",
+   "texte": "Embrassez-vous, avec tout le goût de l'autre sur les lèvres, et dites-vous ce que vous avez adoré.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 66,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-237",
+   "texte": "Allongez-vous face à face, jambes mêlées, et frottez-vous lentement, sexe contre sexe, sans pénétration. Une minute.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 67,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-238",
+   "texte": "Demande à l'autre s'il ou elle a envie de la pénétration maintenant. Si oui, mettez de quoi vous protéger à portée de main et prenez le temps de bien vous préparer.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 68,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-239",
+   "texte": "Prépare l'autre avec les doigts ou la bouche, doucement, jusqu'à ce que tout soit prêt, et demande-lui « maintenant ? »",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 69,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-240",
+   "texte": "Commencez la pénétration très lentement, face à face, les yeux dans les yeux. Aucun mouvement brusque, juste la sensation.",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 70,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-241",
+   "texte": "Restez immobiles, unis, une dizaine de secondes. Dites-vous ce que vous ressentez.",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 71,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-242",
+   "texte": "Bougez doucement, en rythme, en gardant le visage de l'autre entre vos mains.",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 72,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-243",
+   "texte": "Accélère un peu, puis ralentis, puis accélère : joue avec le rythme jusqu'à ce que l'autre te dise « comme ça ».",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 73,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-244",
+   "texte": "Changez de position : l'autre passe au-dessus. Celui qui est dessus règle la vitesse et la profondeur.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 74,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-245",
+   "texte": "Retourne-toi et mets-toi à quatre pattes si tu en as envie. L'autre te prend alors par derrière, en allant à ton rythme.",
+   "niveau": 4,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 75,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-246",
+   "texte": "Pendant la pénétration, caresse en même temps le sexe, la poitrine ou le dos de l'autre, selon ce qui lui fait le plus d'effet.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 76,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-247",
+   "texte": "Allongez-vous sur le côté, collés l'un à l'autre, et continuez lentement, très proches, sans bouger beaucoup.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 77,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-248",
+   "texte": "Murmure-lui ce que tu ressens en ce moment, avec tes mots les plus crus, ceux que l'autre aime entendre.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 78,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-249",
+   "texte": "Dis exactement comment tu veux que l'autre te prenne maintenant : plus fort, plus doux, plus profond, plus lent. L'autre suit.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 79,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-250",
+   "texte": "Assieds-toi au bord du lit ou sur une chaise solide, et reprenez la pénétration, l'un sur l'autre, tout contre.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 80,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-251",
+   "texte": "Faites l'amour debout, adossés à un mur, uniquement si vous vous sentez stables. Sinon, restez au lit.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 81,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-252",
+   "texte": "Prenez un instant pour vous regarder dans les yeux, sans bouger. Dis-lui ce qui t'excite le plus chez lui, maintenant.",
+   "niveau": 4,
+   "tags": [
+    "regard",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 82,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-253",
+   "texte": "Retourne à ta position préférée, celle qui te donne le plus de plaisir. L'autre la connaît, et l'accompagne.",
+   "niveau": 4,
+   "tags": [
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 83,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-254",
+   "texte": "Fais durer : ralentis presque jusqu'à l'arrêt, recommence, et recommence encore, jusqu'à ce que l'un de vous demande plus.",
+   "niveau": 4,
+   "tags": [
+    "defi",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 84,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-255",
+   "texte": "Laisse venir l'orgasme comme il vient. Ne vous retenez plus : jouissez, ensemble ou chacun votre tour.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 85,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-256",
+   "texte": "Après la jouissance, restez l'un dans l'autre, ou serrés l'un contre l'autre, sans parler, jusqu'à ce que vos souffles se calment.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 86,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-257",
+   "texte": "Embrasse son front, ses joues, ses paupières. Rien d'autre qu'un grand moment de tendresse.",
+   "niveau": 4,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 87,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-258",
+   "texte": "Dis-lui ce que tu as préféré dans ces dernières minutes, avec des détails.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "souvenirs"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 88,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-259",
+   "texte": "Apportez-vous un verre d'eau l'un à l'autre. Buvez en silence, en vous regardant, avec un sourire complice.",
+   "niveau": 4,
+   "tags": [
+    "humour",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 89,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-260",
+   "texte": "Prends-le dans tes bras et caresse son dos, longtemps, sans rien attendre.",
+   "niveau": 4,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 90,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-261",
+   "texte": "Demande à l'autre ce qu'il ou elle a adoré et aimerait refaire cette nuit.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 91,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-262",
+   "texte": "Racontez-vous, chacun, un moment de la soirée qui vous a surpris.",
+   "niveau": 4,
+   "tags": [
+    "souvenirs",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 92,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-263",
+   "texte": "Massez-vous les pieds ou les épaules, en vous remerciant à voix basse de cette soirée.",
+   "niveau": 4,
+   "tags": [
+    "massage",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 93,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-264",
+   "texte": "Faites un compte rapide de la soirée : qu'est-ce qu'on garde, qu'est-ce qu'on recommence ?",
+   "niveau": 4,
+   "tags": [
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 94,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-265",
+   "texte": "Reste allongé(e) contre lui, la tête sur sa poitrine, et écoute son cœur ralentir.",
+   "niveau": 4,
+   "tags": [
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 95,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-266",
+   "texte": "Écrivez, chacun de votre côté, un mot sur ce que vous avez ressenti. Lisez-vous ensuite à voix haute, ou gardez-le pour plus tard.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "souvenirs"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 96,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-267",
+   "texte": "Si l'envie revient : embrasse-le lentement, pour voir si le désir revient aussi pour lui.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 97,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-268",
+   "texte": "Réveille le désir de l'autre avec une caresse, un seul geste, au choix. S'il revient, laissez-le vous guider.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 98,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-269",
+   "texte": "Laisse-le choisir la suite : un autre jeu, une autre caresse, un autre baiser, ou un long câlin.",
+   "niveau": 4,
+   "tags": [
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 99,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-sl-270",
+   "texte": "On continue à jouer, ou on recommence ? Choisissez ensemble : d'autres cartes, un nouveau parcours, ou un long câlin sous les draps.",
+   "niveau": 4,
+   "tags": [
+    "defi",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "etape": 100,
+   "lieu_prive": true
+  }
+ ]
+}

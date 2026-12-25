@@ -1,0 +1,658 @@
+{
+ "meta": {
+  "theme": "Lieux audacieux",
+  "prefixe": "qoa-la",
+  "niveau": 4,
+  "note": "Réglage « Lieux audacieux » (désactivé par défaut, à activer par chacun). Questions : fantasmes et récits, en paroles seulement, jamais une consigne d'agir. Actions : uniquement en lieu privé, à l'abri de tous les regards. Chaque élément peut être passé."
+ },
+ "items": [
+  {
+   "id": "qoa-la-001",
+   "texte": "Dans ta tête, quel endroit « interdit » t'a déjà traversé l'esprit pour nous deux ? Raconte seulement, sans rien faire de tel.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-002",
+   "texte": "Où as-tu déjà imaginé qu'on se jette l'un sur l'autre, comme si le monde autour n'existait plus ? Raconte la scène.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-003",
+   "texte": "Un ascenseur, une plage déserte, une forêt : lequel nourrit le plus ton imagination ? Rien qu'en paroles.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-004",
+   "texte": "Quel lieu public te donne un frisson quand tu y repenses, en fantasme seulement ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-005",
+   "texte": "Quel lieu risqué te rend curieux ou curieuse, en rêve seulement ? Raconte-moi ce que tu y imagines.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-006",
+   "texte": "Dans un fantasme de lieu, qu'est-ce que je porte et où sommes-nous ?",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-007",
+   "texte": "Quel fantasme imagines-tu dans une chambre d'hôtel qui serait la nôtre ?",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-008",
+   "texte": "Quel décor choisirais-tu pour un scénario imaginaire entre nous : un train de nuit, un palace, une cabane ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-009",
+   "texte": "Quel fantasme de lieu n'oserais-tu jamais réaliser, mais adores-tu raconter ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-010",
+   "texte": "Dans ton imagination, où ferions-nous l'amour pour la première fois d'une autre vie ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "souvenirs"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-011",
+   "texte": "Quelle scène te vient à l'esprit quand tu passes devant un lieu précis de ta ville, en fantasme seulement ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "souvenirs"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-012",
+   "texte": "Dans un fantasme de voiture, que se passerait-il, la voiture n'existant que dans ta tête ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-013",
+   "texte": "Un balcon avec vue sur la mer, imaginé sans aucun regard autour : que s'y passerait-il ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-014",
+   "texte": "Sous la pluie, sur un toit, dans un champ de blé : quel cliché érotique te fait sourire en rêve ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-015",
+   "texte": "Quel lieu insolite imagines-tu, au hasard dans ta tête, qui te donne un frisson ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-016",
+   "texte": "Si tu pouvais imaginer un fantasme dans n'importe quel décor, lequel choisirais-tu ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "jeu-de-role"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-017",
+   "texte": "Dans ton fantasme, quel endroit serait le plus risqué, et qu'est-ce qui te plaît dans ce frisson ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-018",
+   "texte": "Quel lieu de nos souvenirs aimerais-tu revisiter en imagination, avec des variantes bien plus chaudes ?",
+   "niveau": 4,
+   "tags": [
+    "souvenirs",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-019",
+   "texte": "Une plage la nuit, un parc, un chemin de campagne : qu'inventerais-tu dans un scénario entièrement imaginaire ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "jeu-de-role"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-020",
+   "texte": "Quel fantasme de lieu aimerais-tu me raconter à l'oreille, sans jamais le faire ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-021",
+   "texte": "Où as-tu déjà fantasmé de me prendre dans la maison, sans que personne ne soit là pour nous voir ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-022",
+   "texte": "Quel rêve érotique impliquant un lieu étrange t'a laissé un souvenir fort ?",
+   "niveau": 4,
+   "tags": [
+    "souvenirs",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-023",
+   "texte": "Quel endroit imaginaire te donnerait le plus d'audace, si rien ne pouvait mal tourner ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-024",
+   "texte": "Dans un fantasme, quel lieu public servirait de décor, et quelle règle ajouterais-tu pour que tout reste imaginaire ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-025",
+   "texte": "Quel est le lieu de fantasme que tu n'as jamais avoué à personne ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-026",
+   "texte": "Qu'est-ce qui t'attire dans l'idée du risque, en imagination ? Raconte sans rien promettre.",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-027",
+   "texte": "Dans un fantasme à la campagne, que se passerait-il et qui mènerait le jeu ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "jeu-de-role"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-028",
+   "texte": "Quel lieu de vacances imagines-tu rien que pour nous, avec des volets bien fermés ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "souvenirs"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-029",
+   "texte": "Quel lieu de ton quotidien imagines-tu comme décor d'un fantasme très chaud avec moi ?",
+   "niveau": 4,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-030",
+   "texte": "Quel scénario de fantasme aimerais-tu écrire à deux, puis ne garder que pour nous ?",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "ecriture"
+   ],
+   "ambiance": "sans-limite",
+   "type": "question",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-031",
+   "texte": "Sur un balcon à l'abri de tous les regards (vraiment aucune vue sur vous), embrassez-vous longuement, collés l'un à l'autre. Si ce n'est pas totalement privé, passez.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-032",
+   "texte": "Dans un jardin clos, à l'abri des regards, étendez une couverture et déshabillez-vous mutuellement, lentement.",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-033",
+   "texte": "Sous une tente montée dans le jardin clos, sans personne autour, prends l'autre en bouche, doucement, à son rythme.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-034",
+   "texte": "Dans une voiture à l'arrêt, garée dans le garage fermé de la maison, moteur éteint et clés rangées, embrassez-vous comme des fous et laissez les mains voyager.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-035",
+   "texte": "Dans une voiture à l'arrêt, dans une allée privée fermée, moteur éteint et clés rangées, caresse l'autre en lui murmurant ce que tu veux lui faire.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-036",
+   "texte": "Dans la chambre d'hôtel, rideaux tirés, laisse l'autre te retirer un vêtement, puis rends-lui la pareille, en prenant ton temps.",
+   "niveau": 4,
+   "tags": [
+    "tenue",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-037",
+   "texte": "Sur la terrasse close d'une location de vacances, sans aucune vue, serre l'autre contre toi et embrasse son cou, ses épaules, ses seins ou son torse.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-038",
+   "texte": "Dans la douche à deux, porte verrouillée, fais couler l'eau chaude, savonne l'autre lentement, puis prends-le ou prends-la en bouche, à tour de rôle.",
+   "niveau": 4,
+   "tags": [
+    "bain",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-039",
+   "texte": "Dans la cuisine, volets fermés, assieds l'autre sur la table et embrasse-le de haut en bas, avec ta bouche sur son sexe si l'envie vous prend.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-040",
+   "texte": "Dans l'escalier de la maison, porte fermée à clé, arrête-toi à mi-chemin pour embrasser l'autre, puis descends avec ta bouche.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-041",
+   "texte": "Contre la porte d'entrée verrouillée, plaque l'autre doucement et embrasse-le à perdre haleine, une main sous ses vêtements.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "defi"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-042",
+   "texte": "Dans la buanderie, porte verrouillée, adosse l'autre à la machine, mets-toi à genoux ou assieds-le, et fais-lui du sexe oral jusqu'à ce qu'il le demande.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-043",
+   "texte": "Sur le tapis du salon, rideaux tirés et portes verrouillées, mettez-vous en 69, ou chacun son tour, au rythme qui vous convient.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "humour"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-044",
+   "texte": "Sur le bureau, à la maison, porte verrouillée, assieds l'autre au bord, écarte doucement ses jambes et prends ton temps avec ta bouche.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-045",
+   "texte": "Au bord du bain, porte verrouillée, l'autre assis sur le rebord, fais couler de l'eau tiède sur sa peau, puis embrasse-le de haut en bas.",
+   "niveau": 4,
+   "tags": [
+    "bain",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-046",
+   "texte": "Dans le garage fermé à clé, sur une couverture épaisse, faites l'amour lentement en vous regardant dans les yeux.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-047",
+   "texte": "Dans une chambre d'hôtel, verrouillée de l'intérieur, au pied du lit, mets-toi à genoux ou fais-le s'agenouiller, et jouez à celui qui mène.",
+   "niveau": 4,
+   "tags": [
+    "jeu-de-role",
+    "lit"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-048",
+   "texte": "Dans le jardin clos, après la tombée de la nuit et à l'abri des regards, allongez-vous sous une couverture et caressez-vous comme on explore un territoire.",
+   "niveau": 4,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-049",
+   "texte": "Sur le canapé du salon, rideaux tirés, l'un s'assied, l'autre se place au-dessus, et faites l'amour face à face, très lentement.",
+   "niveau": 4,
+   "tags": [
+    "lit",
+    "regard"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  },
+  {
+   "id": "qoa-la-050",
+   "texte": "Dans un chalet ou une cabane loués rien que pour vous, allumez le feu, éteignez les téléphones et commencez par un long baiser.",
+   "niveau": 4,
+   "tags": [
+    "soiree",
+    "toucher"
+   ],
+   "ambiance": "sans-limite",
+   "type": "action",
+   "audacieux": true,
+   "lieu_prive": true
+  }
+ ]
+}

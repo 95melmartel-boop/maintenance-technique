@@ -1,0 +1,497 @@
+{
+ "meta": {
+  "theme": "roue des sorties"
+ },
+ "items": [
+  {
+   "id": "roue-001",
+   "texte": "Pique-nique au parc avec un plaid et des fruits",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "petit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-002",
+   "texte": "Balade au coucher du soleil sans téléphone",
+   "niveau": 1,
+   "tags": [],
+   "budget": "gratuit",
+   "duree": "1h"
+  },
+  {
+   "id": "roue-003",
+   "texte": "Soirée jeux de société, gage doux pour le perdant",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "gratuit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-004",
+   "texte": "Cinéma, avec choix du film à tour de rôle",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "moyen",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-005",
+   "texte": "Dîner aux chandelles préparé à la maison",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "petit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-006",
+   "texte": "Marché du dimanche : on compose un repas ensemble",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "budget": "petit",
+   "duree": "journee"
+  },
+  {
+   "id": "roue-007",
+   "texte": "Visite d'un musée que vous ne connaissez pas",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "budget": "moyen",
+   "duree": "journee"
+  },
+  {
+   "id": "roue-008",
+   "texte": "Cours de cuisine ou atelier pâtisserie à deux",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "moyen",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-009",
+   "texte": "Randonnée facile avec sandwichs surprises",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "budget": "petit",
+   "duree": "journee"
+  },
+  {
+   "id": "roue-010",
+   "texte": "Soirée étoiles : couverture et chocolat chaud dans le jardin ou au parc",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "petit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-011",
+   "texte": "Bar à cocktails sans alcool : testez des créations",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "petit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-012",
+   "texte": "Nuit dans un petit hôtel proche de chez vous",
+   "niveau": 2,
+   "tags": [],
+   "budget": "moyen",
+   "duree": "week-end"
+  },
+  {
+   "id": "roue-013",
+   "texte": "Spa ou hammam à deux",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "moyen",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-014",
+   "texte": "Cours de danse, salsa ou valse, à deux",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "moyen",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-015",
+   "texte": "Séance photo souvenir dans un lieu symbolique",
+   "niveau": 1,
+   "tags": [],
+   "budget": "gratuit",
+   "duree": "1h"
+  },
+  {
+   "id": "roue-016",
+   "texte": "Dégustation de fromages et de pains au marché",
+   "niveau": 1,
+   "tags": [],
+   "budget": "petit",
+   "duree": "1h"
+  },
+  {
+   "id": "roue-017",
+   "texte": "Brocante : chacun choisit un objet pour l'autre",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "budget": "petit",
+   "duree": "journee"
+  },
+  {
+   "id": "roue-018",
+   "texte": "Trajet en train vers une ville inconnue, retour le soir",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "budget": "moyen",
+   "duree": "journee"
+  },
+  {
+   "id": "roue-019",
+   "texte": "Concert ou spectacle surprise réservé par l'un des deux",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "moyen",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-020",
+   "texte": "Soirée karaoké maison avec duos obligatoires",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "gratuit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-021",
+   "texte": "Atelier poterie ou peinture à deux",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "moyen",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-022",
+   "texte": "Rendez-vous comme au premier jour dans le même café",
+   "niveau": 1,
+   "tags": [],
+   "budget": "petit",
+   "duree": "1h"
+  },
+  {
+   "id": "roue-023",
+   "texte": "Petit-déjeuner au lit puis grasse matinée",
+   "niveau": 1,
+   "tags": [],
+   "budget": "petit",
+   "duree": "1h"
+  },
+  {
+   "id": "roue-024",
+   "texte": "Week-end improvisé : on choisit la destination à pile ou face",
+   "niveau": 2,
+   "tags": [],
+   "budget": "moyen",
+   "duree": "week-end"
+  },
+  {
+   "id": "roue-025",
+   "texte": "Balade en bord de mer ou de rivière",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "budget": "gratuit",
+   "duree": "journee"
+  },
+  {
+   "id": "roue-026",
+   "texte": "Soirée cinéma maison avec popcorn et couvertures",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "gratuit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-027",
+   "texte": "Jeu de piste dans la ville avec des indices écrits par l'autre",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "budget": "gratuit",
+   "duree": "journee"
+  },
+  {
+   "id": "roue-028",
+   "texte": "Dîner dans un restaurant d'une cuisine que vous n'avez jamais goûtée",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "moyen",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-029",
+   "texte": "Séance de ciné-club : un classique en noir et blanc",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "petit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-030",
+   "texte": "Visite d'un jardin ou d'une serre",
+   "niveau": 1,
+   "tags": [],
+   "budget": "petit",
+   "duree": "1h"
+  },
+  {
+   "id": "roue-031",
+   "texte": "Bain chaud à deux avec musique douce",
+   "niveau": 2,
+   "tags": [],
+   "budget": "gratuit",
+   "duree": "1h"
+  },
+  {
+   "id": "roue-032",
+   "texte": "Soirée dégustation de chocolats ou de thés",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "petit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-033",
+   "texte": "Cabane ou gîte nature pour une nuit",
+   "niveau": 2,
+   "tags": [],
+   "budget": "moyen",
+   "duree": "week-end"
+  },
+  {
+   "id": "roue-034",
+   "texte": "Atelier de fabrication de parfum ou de savon",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "moyen",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-035",
+   "texte": "Vélo à deux sur une piste tranquille",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "budget": "gratuit",
+   "duree": "journee"
+  },
+  {
+   "id": "roue-036",
+   "texte": "Soirée lettres : s'écrire puis se lire à voix haute",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "gratuit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-037",
+   "texte": "Brunch en terrasse un matin de semaine",
+   "niveau": 1,
+   "tags": [],
+   "budget": "petit",
+   "duree": "1h"
+  },
+  {
+   "id": "roue-038",
+   "texte": "Escapade surprise : l'un organise tout, l'autre ne sait rien",
+   "niveau": 2,
+   "tags": [],
+   "budget": "moyen",
+   "duree": "week-end"
+  },
+  {
+   "id": "roue-039",
+   "texte": "Soirée bougies, playlist et danse lente dans le salon",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "gratuit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-040",
+   "texte": "Cueillette de fruits ou de fleurs en saison",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "budget": "petit",
+   "duree": "journee"
+  },
+  {
+   "id": "roue-041",
+   "texte": "Visite d'un village de charme avec glace en chemin",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "budget": "petit",
+   "duree": "journee"
+  },
+  {
+   "id": "roue-042",
+   "texte": "Soirée « souvenirs » : photos, vieux billets, premiers messages",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "gratuit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-043",
+   "texte": "Cours de cuisine du monde en ligne, chacun son plat",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "petit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-044",
+   "texte": "Observation des étoiles depuis un point haut",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "gratuit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-045",
+   "texte": "Massage à deux à la maison, avec huiles parfumées",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "petit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-046",
+   "texte": "Soirée fondue ou raclette entre vous deux",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "petit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-047",
+   "texte": "Pause tendresse : une heure de sieste enlacés",
+   "niveau": 2,
+   "tags": [],
+   "budget": "gratuit",
+   "duree": "1h"
+  },
+  {
+   "id": "roue-048",
+   "texte": "Thermes ou bains chauds pour un week-end",
+   "niveau": 2,
+   "tags": [],
+   "budget": "moyen",
+   "duree": "week-end"
+  },
+  {
+   "id": "roue-049",
+   "texte": "Retrouvailles dans une ville où vous avez voyagé",
+   "niveau": 1,
+   "tags": [
+    "exterieur"
+   ],
+   "budget": "moyen",
+   "duree": "journee"
+  },
+  {
+   "id": "roue-050",
+   "texte": "Soirée jeux vidéo ou cartes avec un gage tendre à la clef",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "gratuit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-051",
+   "texte": "Dîner-surprise : l'un cuisine, l'autre devine chaque plat les yeux bandés",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "budget": "petit",
+   "duree": "soiree"
+  },
+  {
+   "id": "roue-052",
+   "texte": "Séance de lecture à deux dans une librairie ou une bibliothèque",
+   "niveau": 1,
+   "tags": [],
+   "budget": "gratuit",
+   "duree": "1h"
+  }
+ ]
+}

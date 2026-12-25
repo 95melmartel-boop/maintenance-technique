@@ -1,0 +1,782 @@
+{
+ "meta": {
+  "theme": "dés coquins",
+  "note": "items regroupe les 4 listes (groupe : action, lieu, duree, partie)"
+ },
+ "items": [
+  {
+   "id": "de-a-001",
+   "texte": "Embrasser",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-002",
+   "texte": "Caresser doucement",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-003",
+   "texte": "Masser",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-004",
+   "texte": "Souffler tendrement sur",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-005",
+   "texte": "Chuchoter un mot doux sur",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-006",
+   "texte": "Effleurer du bout des doigts",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-007",
+   "texte": "Câliner longuement",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-008",
+   "texte": "Compter des baisers sur",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-009",
+   "texte": "Dessiner un cœur sur",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-010",
+   "texte": "Réchauffer avec les mains",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-011",
+   "texte": "Bercer contre soi",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-012",
+   "texte": "Offrir un regard tendre vers",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-013",
+   "texte": "Mordiller doucement",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-014",
+   "texte": "Parsemer de baisers",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-015",
+   "texte": "Glisser un souffle chaud sur",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-016",
+   "texte": "Tracer un chemin de baisers sur",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-017",
+   "texte": "Promener une plume sur",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-018",
+   "texte": "Faire frissonner du bout des lèvres",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-019",
+   "texte": "Masser avec de l'huile tiède",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-020",
+   "texte": "Enlacer avec lenteur",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-021",
+   "texte": "Murmurer une promesse à l'oreille près de",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-022",
+   "texte": "Taquiner avec un glaçon",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-023",
+   "texte": "Savourer lentement",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-024",
+   "texte": "Explorer sans se presser",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-025",
+   "texte": "Embrasser avec gourmandise",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-026",
+   "texte": "Faire durer le plaisir sur",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-027",
+   "texte": "Caresser en silence, yeux fermés",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-028",
+   "texte": "Dévorer de baisers",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-029",
+   "texte": "Envelopper de sa chaleur",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-030",
+   "texte": "Parcourir lentement, du bout des lèvres",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-a-031",
+   "texte": "Murmurer tout bas ce qui nous plaît sur",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "action"
+  },
+  {
+   "id": "de-l-001",
+   "texte": "le canapé",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-002",
+   "texte": "la cuisine",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-003",
+   "texte": "le lit",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-004",
+   "texte": "le salon, près de la lumière douce",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-005",
+   "texte": "le couloir, sous une lampe tamisée",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-006",
+   "texte": "la salle de bain, après une douche chaude",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-007",
+   "texte": "le fauteuil le plus confortable",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-008",
+   "texte": "le tapis, avec des coussins",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-009",
+   "texte": "la table de la salle à manger",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-010",
+   "texte": "le bord de la baignoire",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-011",
+   "texte": "le balcon ou la fenêtre ouverte, à l'abri des regards",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-012",
+   "texte": "l'entrée, juste après le retour",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-013",
+   "texte": "le bureau, après les heures de travail",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-014",
+   "texte": "la chambre, bougies allumées",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-015",
+   "texte": "le plan de travail de la cuisine",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-016",
+   "texte": "l'escalier, à mi-chemin",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-017",
+   "texte": "le canapé, sous une couverture",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-018",
+   "texte": "la douche, chaude et fumante",
+   "niveau": 3,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-019",
+   "texte": "le lit, volets fermés",
+   "niveau": 3,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-020",
+   "texte": "la chambre, lumière éteinte",
+   "niveau": 3,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-l-021",
+   "texte": "le salon, sur le tapis, avec une playlist",
+   "niveau": 2,
+   "tags": [
+    "soiree"
+   ],
+   "groupe": "lieu"
+  },
+  {
+   "id": "de-d-001",
+   "texte": "30 secondes",
+   "niveau": 1,
+   "tags": [
+    "defi"
+   ],
+   "groupe": "duree"
+  },
+  {
+   "id": "de-d-002",
+   "texte": "1 minute",
+   "niveau": 1,
+   "tags": [
+    "defi"
+   ],
+   "groupe": "duree"
+  },
+  {
+   "id": "de-d-003",
+   "texte": "2 minutes",
+   "niveau": 1,
+   "tags": [
+    "defi"
+   ],
+   "groupe": "duree"
+  },
+  {
+   "id": "de-d-004",
+   "texte": "3 minutes",
+   "niveau": 2,
+   "tags": [
+    "defi"
+   ],
+   "groupe": "duree"
+  },
+  {
+   "id": "de-d-005",
+   "texte": "5 minutes",
+   "niveau": 2,
+   "tags": [
+    "defi"
+   ],
+   "groupe": "duree"
+  },
+  {
+   "id": "de-d-006",
+   "texte": "10 minutes",
+   "niveau": 2,
+   "tags": [
+    "defi"
+   ],
+   "groupe": "duree"
+  },
+  {
+   "id": "de-d-007",
+   "texte": "le temps d'une chanson",
+   "niveau": 1,
+   "tags": [
+    "defi"
+   ],
+   "groupe": "duree"
+  },
+  {
+   "id": "de-d-008",
+   "texte": "jusqu'à ce que l'un des deux sourie",
+   "niveau": 1,
+   "tags": [
+    "defi"
+   ],
+   "groupe": "duree"
+  },
+  {
+   "id": "de-d-009",
+   "texte": "jusqu'à la fin de la bougie",
+   "niveau": 3,
+   "tags": [
+    "defi"
+   ],
+   "groupe": "duree"
+  },
+  {
+   "id": "de-d-010",
+   "texte": "aussi longtemps que tu en as envie",
+   "niveau": 3,
+   "tags": [
+    "defi"
+   ],
+   "groupe": "duree"
+  },
+  {
+   "id": "de-p-001",
+   "texte": "la nuque",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-002",
+   "texte": "le creux du cou",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-003",
+   "texte": "les mains",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-004",
+   "texte": "les doigts",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-005",
+   "texte": "le front",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-006",
+   "texte": "les épaules",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-007",
+   "texte": "le dos",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-008",
+   "texte": "le creux de la main",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-009",
+   "texte": "les poignets",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-010",
+   "texte": "le lobe de l'oreille",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-011",
+   "texte": "la base de la nuque",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-012",
+   "texte": "le creux des reins",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-013",
+   "texte": "l'intérieur du poignet",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-014",
+   "texte": "les cheveux",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-015",
+   "texte": "le bas du dos",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-016",
+   "texte": "les omoplates",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-017",
+   "texte": "la ligne de la mâchoire",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-018",
+   "texte": "l'arrière du genou",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-019",
+   "texte": "la clavicule",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-020",
+   "texte": "les pieds",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-021",
+   "texte": "les chevilles",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-022",
+   "texte": "le ventre, avec tendresse",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-023",
+   "texte": "l'intérieur du bras",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  },
+  {
+   "id": "de-p-024",
+   "texte": "les hanches, avec lenteur",
+   "niveau": 3,
+   "tags": [
+    "toucher"
+   ],
+   "groupe": "partie"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "calendrier-boudoir",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx scripts/dev.ts",
+    "build": "tsx scripts/build.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo:generate": "tsx scripts/gen-demo.ts",
+    "icons:generate": "tsx scripts/gen-icons.ts",
+    "verify": "tsx src/verify/checks.ts",
+    "budget": "tsx scripts/budget.ts",
+    "seed": "tsx scripts/seed.ts",
+    "test:e2e": "tsx tests/e2e/defis.e2e.ts && tsx tests/e2e/idees.e2e.ts && tsx tests/e2e/import.e2e.ts && tsx tests/e2e/reel.e2e.ts && tsx tests/e2e/month.e2e.ts && tsx tests/e2e/light.e2e.ts && tsx tests/e2e/opening-bounds.e2e.ts && tsx tests/e2e/lock.e2e.ts && tsx tests/e2e/share.e2e.ts && tsx tests/e2e/couple.e2e.ts && tsx tests/e2e/jeux.e2e.ts && tsx tests/e2e/sanslimite.e2e.ts && tsx tests/e2e/gouts.e2e.ts && tsx tests/e2e/lot1.e2e.ts && tsx tests/e2e/jouets.e2e.ts",
+    "test:e2e:reel": "tsx tests/e2e/reel.e2e.ts",
+    "test:e2e:month": "tsx tests/e2e/month.e2e.ts && tsx tests/e2e/light.e2e.ts && tsx tests/e2e/opening-bounds.e2e.ts && tsx tests/e2e/lock.e2e.ts && tsx tests/e2e/share.e2e.ts && tsx tests/e2e/couple.e2e.ts && tsx tests/e2e/jeux.e2e.ts && tsx tests/e2e/sanslimite.e2e.ts && tsx tests/e2e/gouts.e2e.ts && tsx tests/e2e/lot1.e2e.ts && tsx tests/e2e/jouets.e2e.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "fake-indexeddb": "^6.2.9",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}

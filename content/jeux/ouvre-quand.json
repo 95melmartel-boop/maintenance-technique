@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "theme": "ouvre-quand",
+  "description": "Modèles de lettres Ouvre quand",
+  "total": 23
+ },
+ "items": [
+  {
+   "id": "oq-001",
+   "texte": "Ouvre quand tu doutes",
+   "quand": "tu doutes",
+   "debut_de_lettre": "Je sais que tes doutes pèsent parfois lourd. Mais je veux que tu saches une chose avant tout : je crois en toi, depuis le premier jour. Laisse-moi te rappeler pourquoi…",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "oq-002",
+   "texte": "Ouvre quand tu me manques",
+   "quand": "tu me manques",
+   "debut_de_lettre": "Si tu ouvres cette lettre, c'est que la distance se fait sentir. Moi aussi, tu me manques, plus que les mots ne peuvent le dire. Alors voilà ce que je voudrais te souffler…",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "oq-003",
+   "texte": "Ouvre quand tu as eu une journée difficile",
+   "quand": "tu as eu une journée difficile",
+   "debut_de_lettre": "Respire, pose tout, et lis-moi quelques instants. Je suis fier ou fière de toi, même quand la journée n'a pas été tendre. Ce soir, je voudrais te dire…",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "oq-004",
+   "texte": "Ouvre quand tu veux sourire",
+   "quand": "tu veux sourire",
+   "debut_de_lettre": "Un sourire, c'est tout ce que je cherche en t'écrivant. Alors rappelle-toi la fois où nous avons ri comme des enfants, quand…",
+   "niveau": 1,
+   "tags": [
+    "humour",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "oq-005",
+   "texte": "Ouvre quand tu te sens fatigué(e)",
+   "quand": "tu te sens fatigué(e)",
+   "debut_de_lettre": "Tu en fais toujours beaucoup, et tu as le droit de t'arrêter. Voici la permission que je te donne officiellement : ne rien faire, et laisser ce mot te bercer. Je voulais te dire…",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "oq-006",
+   "texte": "Ouvre quand tu n'arrives pas à dormir",
+   "quand": "tu n'arrives pas à dormir",
+   "debut_de_lettre": "Il est tard, et je voudrais être là pour te bercer. À défaut, laisse-moi te raconter un souvenir tout doux, de ceux qui apaisent. C'était un soir où…",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "lit"
+   ]
+  },
+  {
+   "id": "oq-007",
+   "texte": "Ouvre quand tu fêtes quelque chose",
+   "quand": "tu fêtes quelque chose",
+   "debut_de_lettre": "Félicitations, mon amour. Je voulais que ce moment soit marqué par un mot rien qu'à toi. Ce que tu as accompli me touche, parce que…",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "oq-008",
+   "texte": "Ouvre quand tu te sens seul(e)",
+   "quand": "tu te sens seul(e)",
+   "debut_de_lettre": "Tu n'es pas seul(e), même quand je ne suis pas à côté de toi. Chaque pensée que j'ai pour toi est une main posée sur ton épaule. Je voudrais que tu te souviennes que…",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "oq-009",
+   "texte": "Ouvre quand tu as besoin de courage",
+   "quand": "tu as besoin de courage",
+   "debut_de_lettre": "Tu as déjà traversé plus que tu ne crois. Ce courage, je l'ai vu, de près. Avant de te lancer, souviens-toi de la fois où tu as…",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "oq-010",
+   "texte": "Ouvre quand tu es en colère contre moi",
+   "quand": "tu es en colère contre moi",
+   "debut_de_lettre": "Si tu lis ceci, c'est qu'on s'est mal compris, et je m'en veux. Je ne cherche pas à avoir raison, seulement à te retrouver. Voici ce que j'aimerais te dire…",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "oq-011",
+   "texte": "Ouvre quand tu veux te souvenir de nous",
+   "quand": "tu veux te souvenir de nous",
+   "debut_de_lettre": "Reviens avec moi en arrière, à nos débuts, à la première fois où nos regards se sont accrochés. Ce jour-là, j'ai compris que…",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "regard"
+   ]
+  },
+  {
+   "id": "oq-012",
+   "texte": "Ouvre quand tu as peur de l'avenir",
+   "quand": "tu as peur de l'avenir",
+   "debut_de_lettre": "L'avenir me fait moins peur quand je l'imagine avec toi. Je n'ai pas toutes les réponses, mais j'ai une promesse à te faire : …",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "oq-013",
+   "texte": "Ouvre quand tu pars en voyage",
+   "quand": "tu pars en voyage",
+   "debut_de_lettre": "Bon voyage, mon amour. Je glisse ces mots dans ta valise pour que tu ne partes pas tout à fait sans moi. J'espère que là-bas tu penseras à…",
+   "niveau": 1,
+   "tags": [
+    "voyage",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "oq-014",
+   "texte": "Ouvre quand tu es fier ou fière de toi",
+   "quand": "tu es fier ou fière de toi",
+   "debut_de_lettre": "Prends un instant pour savourer ce que tu viens d'accomplir. Je veux être le premier ou la première à te le dire : bravo. J'ai toujours su que…",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "oq-015",
+   "texte": "Ouvre quand tu as envie de moi",
+   "quand": "tu as envie de moi",
+   "debut_de_lettre": "Je sais que ce soir tes pensées s'égarent, et que les miennes ne valent pas mieux. Je voudrais te dire à l'oreille, par écrit, ce que j'imagine pour nous…",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "oq-016",
+   "texte": "Ouvre quand tu veux être gâté(e) ce soir",
+   "quand": "tu veux être gâté(e) ce soir",
+   "debut_de_lettre": "Ce soir, tu n'as rien à faire. Pas un geste, pas une décision. Je m'occupe de tout, selon un programme que j'ai concocté pour toi. Il commence par…",
+   "niveau": 2,
+   "tags": [
+    "soiree",
+    "surprise"
+   ]
+  },
+  {
+   "id": "oq-017",
+   "texte": "Ouvre quand tu veux sentir mes bras",
+   "quand": "tu veux sentir mes bras",
+   "debut_de_lettre": "Ferme les yeux et imagine mes bras autour de toi, mon souffle dans ton cou. Reste là, immobile, quelques instants. Moi, en t'écrivant, je pense à…",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "oq-018",
+   "texte": "Ouvre quand tu veux jouer",
+   "quand": "tu veux jouer",
+   "debut_de_lettre": "Il y a des soirs où l'on a envie d'être un peu insolents. Voici un défi en trois étapes, à relever ce soir. D'abord…",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "defi"
+   ]
+  },
+  {
+   "id": "oq-019",
+   "texte": "Ouvre quand tu veux savoir ce que j'aime en toi, physiquement",
+   "quand": "tu veux savoir ce que j'aime en toi, physiquement",
+   "debut_de_lettre": "Je ne te le dis pas assez, mais j'adore tes mains, ton sourire, ta façon de te tenir. Si je devais te décrire ce qui me trouble en secret, je commencerais par…",
+   "niveau": 2,
+   "tags": [
+    "regard",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "oq-020",
+   "texte": "Ouvre quand tu as besoin d'un câlin",
+   "quand": "tu as besoin d'un câlin",
+   "debut_de_lettre": "Je ne peux pas te serrer maintenant, alors lis cette lettre en te serrant toi-même un peu fort. Moi, de mon côté, je compte les heures avant de te retrouver, parce que…",
+   "niveau": 1,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "oq-021",
+   "texte": "Ouvre quand tu doutes de mon amour",
+   "quand": "tu doutes de mon amour",
+   "debut_de_lettre": "Si jamais tu en doutes, c'est que je n'ai pas été assez clair ou claire. Alors laisse-moi écrire noir sur blanc ce que je ressens, sans détour. Voici…",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "oq-022",
+   "texte": "Ouvre quand tu veux un moment rien que pour nous",
+   "quand": "tu veux un moment rien que pour nous",
+   "debut_de_lettre": "Prends cette lettre comme une invitation. Un rendez-vous pour nous deux, sans autres invités que nos envies. Je propose qu'on commence par…",
+   "niveau": 2,
+   "tags": [
+    "soiree",
+    "surprise"
+   ]
+  },
+  {
+   "id": "oq-023",
+   "texte": "Ouvre quand c'est notre anniversaire",
+   "quand": "c'est notre anniversaire",
+   "debut_de_lettre": "Un an de plus, et pourtant chaque jour ressemble à un premier jour. Pour marquer le coup, je voulais te dire ce que je retiens de cette année…",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "mots-doux"
+   ]
+  }
+ ]
+}

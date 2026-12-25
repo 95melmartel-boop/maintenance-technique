@@ -1,0 +1,15 @@
+{
+  "instance": "demo-instance",
+  "couple": "demo",
+  "edition": "madame",
+  "year": 2027,
+  "appName": "Calendrier 2027",
+  "theme": {
+    "background": "#0e0709",
+    "surface": "#1f1a17",
+    "text": "#f4ede4",
+    "accent": "#c9a46a",
+    "holiday": "#e08a7a"
+  },
+  "pin": "1234"
+}

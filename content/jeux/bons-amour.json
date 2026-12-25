@@ -1,0 +1,380 @@
+{
+ "meta": {
+  "theme": "bons-amour",
+  "description": "Bons d'amour à offrir",
+  "total": 34
+ },
+ "items": [
+  {
+   "id": "bon-001",
+   "titre": "Massage 30 minutes",
+   "texte": "À échanger contre trente minutes de massage, huile tiède, musique douce, aucune pause.",
+   "validite_jours": 60,
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "bon-002",
+   "titre": "Soirée sans téléphone",
+   "texte": "Une soirée entière sans écran : on se regarde, on parle, on se retrouve.",
+   "validite_jours": 90,
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ]
+  },
+  {
+   "id": "bon-003",
+   "titre": "Joker petit-déjeuner au lit",
+   "texte": "Un petit-déjeuner complet apporté au lit, croissants et sourire compris.",
+   "validite_jours": 60,
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "lit"
+   ]
+  },
+  {
+   "id": "bon-004",
+   "titre": "Câlin illimité",
+   "texte": "Un câlin d'au moins cinq minutes, à utiliser n'importe où, n'importe quand.",
+   "validite_jours": 90,
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "bon-005",
+   "titre": "Bain à deux",
+   "texte": "Un bain préparé pour vous deux, bougies et mousse offertes.",
+   "validite_jours": 60,
+   "niveau": 2,
+   "tags": [
+    "bain",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "bon-006",
+   "titre": "Soirée à ton rythme",
+   "texte": "Toute la soirée, tu décides de tout : film, plat, ambiance.",
+   "validite_jours": 60,
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ]
+  },
+  {
+   "id": "bon-007",
+   "titre": "Danse dans le salon",
+   "texte": "Une danse lente, lumières tamisées, juste pour vous.",
+   "validite_jours": 90,
+   "niveau": 1,
+   "tags": [
+    "danse",
+    "musique"
+   ]
+  },
+  {
+   "id": "bon-008",
+   "titre": "Mot d'amour à voix haute",
+   "texte": "Une lettre ou un poème lu pour toi, les yeux dans les yeux.",
+   "validite_jours": 120,
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "bon-009",
+   "titre": "Dîner aux chandelles maison",
+   "texte": "Un dîner préparé avec soin, bougies, musique, et le téléphone loin.",
+   "validite_jours": 60,
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "soiree"
+   ]
+  },
+  {
+   "id": "bon-010",
+   "titre": "Massage des pieds",
+   "texte": "Un massage des pieds de vingt minutes, crème douce, sans rien demander.",
+   "validite_jours": 90,
+   "niveau": 1,
+   "tags": [
+    "massage",
+    "toucher"
+   ]
+  },
+  {
+   "id": "bon-011",
+   "titre": "Jour de paresse",
+   "texte": "Une matinée au lit, repas et boissons servis, zéro corvée.",
+   "validite_jours": 60,
+   "niveau": 1,
+   "tags": [
+    "lit",
+    "cuisine"
+   ]
+  },
+  {
+   "id": "bon-012",
+   "titre": "Jeu du silence",
+   "texte": "Une heure sans parole, rien que des gestes et des regards.",
+   "validite_jours": 60,
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "regard"
+   ]
+  },
+  {
+   "id": "bon-013",
+   "titre": "Vœu de ton choix",
+   "texte": "Un souhait raisonnable que je m'engage à exaucer sans discuter.",
+   "validite_jours": 90,
+   "niveau": 2,
+   "tags": [
+    "defi",
+    "surprise"
+   ]
+  },
+  {
+   "id": "bon-014",
+   "titre": "Soirée « comme au début »",
+   "texte": "On rejoue notre premier rendez-vous, avec les mêmes manières et la même timidité.",
+   "validite_jours": 90,
+   "niveau": 2,
+   "tags": [
+    "souvenirs",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "bon-015",
+   "titre": "Séance de coiffure sensuelle",
+   "texte": "Je te brosse ou te caresse les cheveux, lentement, aussi longtemps que tu veux.",
+   "validite_jours": 90,
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "bon-016",
+   "titre": "Tenue de ton choix",
+   "texte": "Ce soir, tu choisis ma tenue, et je la porte avec un sourire.",
+   "validite_jours": 60,
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "bon-017",
+   "titre": "Soirée massage croisé",
+   "texte": "Chacun son tour pendant vingt minutes, sans rien précipiter.",
+   "validite_jours": 60,
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "toucher"
+   ]
+  },
+  {
+   "id": "bon-018",
+   "titre": "Dessert surprise",
+   "texte": "Un dessert que tu aimes, préparé en secret et servi avec un baiser.",
+   "validite_jours": 60,
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "surprise"
+   ]
+  },
+  {
+   "id": "bon-019",
+   "titre": "Nuit à la bougie",
+   "texte": "Une nuit éclairée aux bougies, musique choisie, tout le temps devant nous.",
+   "validite_jours": 90,
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "lit",
+    "soiree"
+   ]
+  },
+  {
+   "id": "bon-020",
+   "titre": "Bandeau de confiance",
+   "texte": "Un moment les yeux bandés, uniquement caresses et surprises tendres.",
+   "validite_jours": 60,
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "bon-021",
+   "titre": "Soirée « je m'occupe de tout »",
+   "texte": "Ménage, repas, bain, massage : tu n'as rien à faire.",
+   "validite_jours": 60,
+   "niveau": 2,
+   "tags": [
+    "soiree",
+    "massage"
+   ]
+  },
+  {
+   "id": "bon-022",
+   "titre": "Rendez-vous dehors",
+   "texte": "Une balade, un café, une main dans la sienne, rien que pour vous deux.",
+   "validite_jours": 90,
+   "niveau": 1,
+   "tags": [
+    "exterieur",
+    "toucher"
+   ]
+  },
+  {
+   "id": "bon-023",
+   "titre": "Baisers sur commande",
+   "texte": "Dix baisers à distribuer sur la partie de ton choix, au moment où tu le dis.",
+   "validite_jours": 60,
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "defi"
+   ]
+  },
+  {
+   "id": "bon-024",
+   "titre": "Lecture à voix basse",
+   "texte": "Un chapitre d'un livre qui te plaît, lu doucement, collés l'un à l'autre.",
+   "validite_jours": 90,
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "bon-025",
+   "titre": "Cadeau-souvenir",
+   "texte": "Un petit objet lié à l'un de nos souvenirs, offert avec une carte.",
+   "validite_jours": 120,
+   "niveau": 1,
+   "tags": [
+    "cadeau",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "bon-026",
+   "titre": "Défi du soir à toi",
+   "texte": "Tu proposes un défi tendre ou coquin, et j'y réponds de bon cœur.",
+   "validite_jours": 60,
+   "niveau": 2,
+   "tags": [
+    "defi",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "bon-027",
+   "titre": "Massage du dos à l'huile",
+   "texte": "Une demi-heure de massage du dos et des épaules, huile chaude, silence complice.",
+   "validite_jours": 60,
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "bon-028",
+   "titre": "Soirée musique et slow",
+   "texte": "Playlist choisie par toi, slows en cuisine, et pas de pause.",
+   "validite_jours": 90,
+   "niveau": 1,
+   "tags": [
+    "musique",
+    "danse"
+   ]
+  },
+  {
+   "id": "bon-029",
+   "titre": "Heure d'attention totale",
+   "texte": "Une heure rien que pour toi : écoute, regards, caresses, pas d'écran.",
+   "validite_jours": 60,
+   "niveau": 2,
+   "tags": [
+    "regard",
+    "toucher"
+   ]
+  },
+  {
+   "id": "bon-030",
+   "titre": "Bon pour une nuit sans réveil",
+   "texte": "Je prends le réveil du matin, tu dors aussi longtemps que tu veux.",
+   "validite_jours": 60,
+   "niveau": 1,
+   "tags": [
+    "lit",
+    "surprise"
+   ]
+  },
+  {
+   "id": "bon-031",
+   "titre": "Fantasme doux à raconter",
+   "texte": "Tu me confies une idée, je te réponds par une mise en scène de ton choix, en douceur.",
+   "validite_jours": 90,
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "bon-032",
+   "titre": "Soirée brûlante, au choix",
+   "texte": "Ce soir, tu fixes les règles et je les suis, du début à la fin.",
+   "validite_jours": 60,
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "soiree"
+   ]
+  },
+  {
+   "id": "bon-033",
+   "titre": "Massage à la carte",
+   "texte": "Tu choisis : dos, épaules, mains ou pieds, et je m'applique.",
+   "validite_jours": 60,
+   "niveau": 2,
+   "tags": [
+    "massage"
+   ]
+  },
+  {
+   "id": "bon-034",
+   "titre": "Matin tout en lenteur",
+   "texte": "Un réveil sans hâte, avec baisers, caresses et café servi après.",
+   "validite_jours": 60,
+   "niveau": 3,
+   "tags": [
+    "lit",
+    "toucher"
+   ]
+  }
+ ]
+}

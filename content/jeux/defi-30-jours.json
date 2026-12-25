@@ -1,0 +1,305 @@
+{
+ "meta": {
+  "theme": "defi-30-jours",
+  "description": "Défi 30 jours progressif",
+  "total": 30
+ },
+ "items": [
+  {
+   "id": "d30-001",
+   "texte": "Jour 1 : dis « je t'aime » en regardant ton partenaire dans les yeux.",
+   "jour": 1,
+   "niveau": 1,
+   "tags": [
+    "regard",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "d30-002",
+   "texte": "Jour 2 : écris un mot doux et glisse-le dans son manteau.",
+   "jour": 2,
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ]
+  },
+  {
+   "id": "d30-003",
+   "texte": "Jour 3 : prends-le ou prends-la dans tes bras dix secondes en rentrant.",
+   "jour": 3,
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "d30-004",
+   "texte": "Jour 4 : prépare son repas préféré.",
+   "jour": 4,
+   "niveau": 1,
+   "tags": [
+    "cuisine"
+   ]
+  },
+  {
+   "id": "d30-005",
+   "texte": "Jour 5 : fais trois compliments sincères dans la journée.",
+   "jour": 5,
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ]
+  },
+  {
+   "id": "d30-006",
+   "texte": "Jour 6 : soirée sans écran, bougies et conversation.",
+   "jour": 6,
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ]
+  },
+  {
+   "id": "d30-007",
+   "texte": "Jour 7 : masse ses épaules cinq minutes.",
+   "jour": 7,
+   "niveau": 1,
+   "tags": [
+    "massage"
+   ]
+  },
+  {
+   "id": "d30-008",
+   "texte": "Jour 8 : cherche une vieille photo de vous et raconte son histoire.",
+   "jour": 8,
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "photo"
+   ]
+  },
+  {
+   "id": "d30-009",
+   "texte": "Jour 9 : propose une promenade main dans la main.",
+   "jour": 9,
+   "niveau": 1,
+   "tags": [
+    "exterieur",
+    "toucher"
+   ]
+  },
+  {
+   "id": "d30-010",
+   "texte": "Jour 10 : écris trois qualités de lui ou elle et lis-les à voix haute.",
+   "jour": 10,
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "d30-011",
+   "texte": "Jour 11 : prépare une playlist « pour nous » et écoutez-la ensemble.",
+   "jour": 11,
+   "niveau": 1,
+   "tags": [
+    "musique",
+    "soiree"
+   ]
+  },
+  {
+   "id": "d30-012",
+   "texte": "Jour 12 : dis bonne nuit avec un long baiser et un mot tendre.",
+   "jour": 12,
+   "niveau": 1,
+   "tags": [
+    "lit",
+    "toucher"
+   ]
+  },
+  {
+   "id": "d30-013",
+   "texte": "Jour 13 : réveille-le ou réveille-la avec un café et un baiser.",
+   "jour": 13,
+   "niveau": 1,
+   "tags": [
+    "boisson",
+    "surprise"
+   ]
+  },
+  {
+   "id": "d30-014",
+   "texte": "Jour 14 : écrivez chacun un souvenir préféré et échangez-les.",
+   "jour": 14,
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "d30-015",
+   "texte": "Jour 15 : danse lentement une chanson dans le salon.",
+   "jour": 15,
+   "niveau": 2,
+   "tags": [
+    "danse",
+    "musique"
+   ]
+  },
+  {
+   "id": "d30-016",
+   "texte": "Jour 16 : envoie un message légèrement coquin dans l'après-midi.",
+   "jour": 16,
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "d30-017",
+   "texte": "Jour 17 : offre un massage du dos de vingt minutes.",
+   "jour": 17,
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "d30-018",
+   "texte": "Jour 18 : prépare un bain pour deux.",
+   "jour": 18,
+   "niveau": 2,
+   "tags": [
+    "bain"
+   ]
+  },
+  {
+   "id": "d30-019",
+   "texte": "Jour 19 : chuchote ce que tu aimes chez lui ou elle, physiquement.",
+   "jour": 19,
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ]
+  },
+  {
+   "id": "d30-020",
+   "texte": "Jour 20 : joue au jeu du regard : trente secondes sans rire.",
+   "jour": 20,
+   "niveau": 2,
+   "tags": [
+    "regard",
+    "defi",
+    "humour"
+   ]
+  },
+  {
+   "id": "d30-021",
+   "texte": "Jour 21 : cuisinez ensemble en vous frôlant autant que possible.",
+   "jour": 21,
+   "niveau": 2,
+   "tags": [
+    "cuisine",
+    "toucher"
+   ]
+  },
+  {
+   "id": "d30-022",
+   "texte": "Jour 22 : habille-toi pour lui ou pour elle, comme pour un rendez-vous.",
+   "jour": 22,
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "regard"
+   ]
+  },
+  {
+   "id": "d30-023",
+   "texte": "Jour 23 : une soirée de baisers sans aller plus loin avant minuit.",
+   "jour": 23,
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "defi"
+   ]
+  },
+  {
+   "id": "d30-024",
+   "texte": "Jour 24 : lis-lui un passage sensuel d'un livre, en le ou la regardant.",
+   "jour": 24,
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "d30-025",
+   "texte": "Jour 25 : dis ce que tu aimerais vivre cette semaine avec lui ou elle.",
+   "jour": 25,
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "d30-026",
+   "texte": "Jour 26 : soirée « c'est toi qui décides », jusqu'au matin.",
+   "jour": 26,
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "soiree"
+   ]
+  },
+  {
+   "id": "d30-027",
+   "texte": "Jour 27 : massage complet à l'huile, en prenant tout ton temps.",
+   "jour": 27,
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "d30-028",
+   "texte": "Jour 28 : yeux bandés, caresses et surprises tendres.",
+   "jour": 28,
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "d30-029",
+   "texte": "Jour 29 : une nuit à la bougie, sans écran, sans montre.",
+   "jour": 29,
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "lit"
+   ]
+  },
+  {
+   "id": "d30-030",
+   "texte": "Jour 30 : remerciez-vous mutuellement et fixez une promesse pour la suite.",
+   "jour": 30,
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "souvenirs"
+   ]
+  }
+ ]
+}

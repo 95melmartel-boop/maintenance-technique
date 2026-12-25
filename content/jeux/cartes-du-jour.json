@@ -1,0 +1,1644 @@
+{
+ "meta": {
+  "theme": "cartes-du-jour",
+  "description": "Défi ou attention du jour",
+  "total": 180
+ },
+ "items": [
+  {
+   "id": "cdj-001",
+   "texte": "Glisse un mot doux caché dans sa poche avant qu'il ou elle ne parte.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-002",
+   "texte": "Prépare son petit-déjeuner préféré sans qu'on te l'ait demandé.",
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-003",
+   "texte": "Dis-lui trois choses que tu admires chez lui ou elle, les yeux dans les yeux.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ]
+  },
+  {
+   "id": "cdj-004",
+   "texte": "Envoie un message vers midi : « Je pensais à ton sourire. »",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-005",
+   "texte": "Offre un câlin de dix secondes, sans rien dire, sans lâcher.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-006",
+   "texte": "Réchauffe sa serviette de bain sur le radiateur avant sa douche.",
+   "niveau": 1,
+   "tags": [
+    "bain",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-007",
+   "texte": "Note sur un post-it un souvenir de vous deux et colle-le sur le miroir.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "cdj-008",
+   "texte": "Prépare une tisane ou un café, apporte-le avec un baiser.",
+   "niveau": 1,
+   "tags": [
+    "boisson",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-009",
+   "texte": "Demande « Comment tu te sens vraiment ? » et écoute jusqu'au bout.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-010",
+   "texte": "Mets la chanson qui vous rappelle votre début et danse trois minutes.",
+   "niveau": 1,
+   "tags": [
+    "musique",
+    "danse",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "cdj-011",
+   "texte": "Fais-lui couler un bain tiède avant son retour.",
+   "niveau": 1,
+   "tags": [
+    "bain",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-012",
+   "texte": "Laisse un dessin maladroit sur l'oreiller.",
+   "niveau": 1,
+   "tags": [
+    "surprise",
+    "humour"
+   ]
+  },
+  {
+   "id": "cdj-013",
+   "texte": "Embrasse-le ou embrasse-la sur le front en passant, sans raison.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-014",
+   "texte": "Raconte le moment où tu as su que c'était lui ou elle.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-015",
+   "texte": "Prends sa main pendant tout le trajet, quel qu'il soit.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-016",
+   "texte": "Écris trois lignes sur ce que tu aimes dans votre quotidien.",
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-017",
+   "texte": "Prépare un plaid et une boisson chaude pour une soirée canapé.",
+   "niveau": 1,
+   "tags": [
+    "soiree",
+    "boisson"
+   ]
+  },
+  {
+   "id": "cdj-018",
+   "texte": "Dis « merci » pour un petit geste qu'on ne remarque jamais.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-019",
+   "texte": "Fais-lui un compliment sincère sur son regard.",
+   "niveau": 1,
+   "tags": [
+    "regard",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-020",
+   "texte": "Cache un bonbon ou un chocolat dans son sac avec un petit mot.",
+   "niveau": 1,
+   "tags": [
+    "surprise",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-021",
+   "texte": "Regardez le ciel ensemble cinq minutes, serrés l'un contre l'autre.",
+   "niveau": 1,
+   "tags": [
+    "soiree",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-022",
+   "texte": "Fais le lit avec soin et pose un petit mot sur l'oreiller.",
+   "niveau": 1,
+   "tags": [
+    "lit",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-023",
+   "texte": "Propose une promenade main dans la main après le dîner.",
+   "niveau": 1,
+   "tags": [
+    "exterieur",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-024",
+   "texte": "Retrouve une vieille photo de vous et glisse-la dans son agenda.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "photo",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-025",
+   "texte": "Prépare le dîner pendant qu'il ou elle se repose.",
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-026",
+   "texte": "Chuchote un « je suis content(e) que tu sois là » à son oreille.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-027",
+   "texte": "Remplace le téléphone par un vrai regard pendant le repas.",
+   "niveau": 1,
+   "tags": [
+    "regard",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-028",
+   "texte": "Offre-lui une fleur, une seule, choisie pour une raison précise.",
+   "niveau": 1,
+   "tags": [
+    "cadeau",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-029",
+   "texte": "Lis-lui à voix haute un passage d'un livre que tu aimes.",
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-030",
+   "texte": "Écris « je t'aime » à la buée du miroir de la salle de bain.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-031",
+   "texte": "Demande-lui quel est son rêve du moment, puis encourage-le ou la.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-032",
+   "texte": "Masse doucement sa nuque pendant qu'il ou elle cuisine ou travaille.",
+   "niveau": 1,
+   "tags": [
+    "massage",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-033",
+   "texte": "Prépare un petit pique-nique improvisé sur le tapis du salon.",
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-034",
+   "texte": "Appelle en pleine journée juste pour dire une phrase tendre.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-035",
+   "texte": "Fais-lui écouter une chanson qui te fait penser à lui ou elle.",
+   "niveau": 1,
+   "tags": [
+    "musique",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-036",
+   "texte": "Range quelque chose dont il ou elle se plaint, discrètement.",
+   "niveau": 1,
+   "tags": [
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-037",
+   "texte": "Prends dix minutes pour demander comment s'est passée sa journée, vraiment.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-038",
+   "texte": "Propose de vous endormir enlacés, sans écran.",
+   "niveau": 1,
+   "tags": [
+    "lit",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-039",
+   "texte": "Glisse un petit mot dans son livre à la page où il ou elle s'est arrêté(e).",
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-040",
+   "texte": "Souris-lui en croisant son regard, à chaque fois aujourd'hui.",
+   "niveau": 1,
+   "tags": [
+    "regard"
+   ]
+  },
+  {
+   "id": "cdj-041",
+   "texte": "Cuisine un plat de votre premier voyage.",
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "voyage",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "cdj-042",
+   "texte": "Offre-lui la meilleure place du canapé et un coussin en plus.",
+   "niveau": 1,
+   "tags": [
+    "soiree",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-043",
+   "texte": "Prépare une liste de cinq choses qui te font rire chez lui ou elle.",
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "humour"
+   ]
+  },
+  {
+   "id": "cdj-044",
+   "texte": "Embrasse-le ou embrasse-la lentement avant de partir, comme au début.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-045",
+   "texte": "Fais une playlist de dix titres pour votre soirée et lance-la.",
+   "niveau": 1,
+   "tags": [
+    "musique",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-046",
+   "texte": "Écris une phrase d'amour sur un ticket de caisse et glisse-le dans sa veste.",
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-047",
+   "texte": "Prends-le ou prends-la dans tes bras dès qu'il ou elle rentre.",
+   "niveau": 1,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-048",
+   "texte": "Dis à voix haute une qualité que tu n'as jamais mentionnée.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-049",
+   "texte": "Propose un soir sans écran : bougies, musique douce et conversation.",
+   "niveau": 1,
+   "tags": [
+    "soiree",
+    "musique"
+   ]
+  },
+  {
+   "id": "cdj-050",
+   "texte": "Remplis sa gourde ou sa tasse préférée et ajoute un petit mot.",
+   "niveau": 1,
+   "tags": [
+    "boisson",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-051",
+   "texte": "Revivez ensemble un souvenir en regardant de vieilles photos.",
+   "niveau": 1,
+   "tags": [
+    "souvenirs",
+    "photo"
+   ]
+  },
+  {
+   "id": "cdj-052",
+   "texte": "Offre un massage des mains de cinq minutes avec une crème douce.",
+   "niveau": 1,
+   "tags": [
+    "massage",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-053",
+   "texte": "Garde-lui une part de dessert, bien en évidence.",
+   "niveau": 1,
+   "tags": [
+    "cuisine",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-054",
+   "texte": "Murmure « tu es beau » ou « tu es belle » quand il ou elle ne s'y attend pas.",
+   "niveau": 1,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ]
+  },
+  {
+   "id": "cdj-055",
+   "texte": "Choisis un film qu'il ou elle aime, sans râler.",
+   "niveau": 1,
+   "tags": [
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-056",
+   "texte": "Écris le début d'une histoire d'amour imaginaire sur vous deux.",
+   "niveau": 1,
+   "tags": [
+    "ecriture",
+    "souvenirs"
+   ]
+  },
+  {
+   "id": "cdj-057",
+   "texte": "Prépare le matin sa tenue préférée de toi, pliée sur la chaise.",
+   "niveau": 1,
+   "tags": [
+    "tenue",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-058",
+   "texte": "Regarde-le ou regarde-la dormir une minute, puis dis-lui demain ce que tu as ressenti.",
+   "niveau": 1,
+   "tags": [
+    "regard",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-059",
+   "texte": "Dîner à la bougie, même pour des pâtes.",
+   "niveau": 1,
+   "tags": [
+    "soiree",
+    "cuisine"
+   ]
+  },
+  {
+   "id": "cdj-060",
+   "texte": "Danse lentement dans la cuisine, sans musique si besoin.",
+   "niveau": 1,
+   "tags": [
+    "danse",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-061",
+   "texte": "Laisse-lui un billet : « Ce soir, prépare-toi à être gâté(e). »",
+   "niveau": 2,
+   "tags": [
+    "surprise",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-062",
+   "texte": "Frôle sa main, sa nuque, son dos, au détour d'un couloir, avec un sourire complice.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "regard"
+   ]
+  },
+  {
+   "id": "cdj-063",
+   "texte": "Envoie un message vers 15 h : « J'ai une idée pour ce soir. »",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-064",
+   "texte": "Habille-toi aujourd'hui avec ce qu'il ou elle préfère sur toi, et laisse-le remarquer.",
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "regard"
+   ]
+  },
+  {
+   "id": "cdj-065",
+   "texte": "Embrasse-le ou embrasse-la dans le cou lorsqu'il ou elle fait la vaisselle.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-066",
+   "texte": "Propose un massage du dos de dix minutes, huile tiède à l'appui.",
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "cdj-067",
+   "texte": "Chuchote à son oreille ce que tu aimerais faire de la soirée.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-068",
+   "texte": "Garde un regard appuyé pendant le dîner, sans un mot, un long moment.",
+   "niveau": 2,
+   "tags": [
+    "regard",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-069",
+   "texte": "Prépare un cocktail sans alcool et sers-le avec un clin d'œil.",
+   "niveau": 2,
+   "tags": [
+    "boisson",
+    "humour"
+   ]
+  },
+  {
+   "id": "cdj-070",
+   "texte": "Écris un mot coquin et glisse-le dans son agenda à demain.",
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-071",
+   "texte": "Joue à « chaud-froid » dans l'appartement pour retrouver un petit cadeau.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "cadeau"
+   ]
+  },
+  {
+   "id": "cdj-072",
+   "texte": "Fais jouer une chanson lente et propose un slow, bien serrés.",
+   "niveau": 2,
+   "tags": [
+    "danse",
+    "musique",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-073",
+   "texte": "Prends sa main et pose-la un instant sur ton cœur qui bat.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "regard"
+   ]
+  },
+  {
+   "id": "cdj-074",
+   "texte": "Lance un défi : qui tiendra le plus longtemps sans sourire en se fixant ?",
+   "niveau": 2,
+   "tags": [
+    "defi",
+    "regard",
+    "humour"
+   ]
+  },
+  {
+   "id": "cdj-075",
+   "texte": "Dépose un baiser dans sa paume, referme sa main dessus.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-076",
+   "texte": "Annonce : « Ce soir, je m'occupe de tout. » Et tiens parole.",
+   "niveau": 2,
+   "tags": [
+    "surprise",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-077",
+   "texte": "Compose-lui un petit poème à deux vers qui fait rougir.",
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-078",
+   "texte": "Mets une bougie parfumée dans la chambre avant qu'il ou elle n'arrive.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "lit",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-079",
+   "texte": "Fais semblant de vous rencontrer pour la première fois ce soir.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "cdj-080",
+   "texte": "Demande-lui de te dessiner du doigt un mot sur le dos : devine lequel.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "cdj-081",
+   "texte": "Prépare une boisson chaude et apporte-la au lit avec un baiser.",
+   "niveau": 2,
+   "tags": [
+    "boisson",
+    "lit"
+   ]
+  },
+  {
+   "id": "cdj-082",
+   "texte": "Dis-lui ce que tu as remarqué de beau en lui ou elle aujourd'hui.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ]
+  },
+  {
+   "id": "cdj-083",
+   "texte": "Offre un petit cadeau dans un emballage trop soigné pour être honnête.",
+   "niveau": 2,
+   "tags": [
+    "cadeau",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-084",
+   "texte": "Débarrasse la table, puis tire-le ou tire-la vers toi pour un baiser.",
+   "niveau": 2,
+   "tags": [
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-085",
+   "texte": "Fais un lent massage des pieds pendant que vous regardez un film.",
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-086",
+   "texte": "Propose de vous raconter chacun votre fantasme de vacances, version douce.",
+   "niveau": 2,
+   "tags": [
+    "voyage",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-087",
+   "texte": "Mets de la musique qui donne envie de bouger et entraîne-le ou entraîne-la.",
+   "niveau": 2,
+   "tags": [
+    "musique",
+    "danse"
+   ]
+  },
+  {
+   "id": "cdj-088",
+   "texte": "Joue la carte du compliment : trois en une heure, au naturel.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ]
+  },
+  {
+   "id": "cdj-089",
+   "texte": "Viens l'embrasser par surprise, de dos, pendant qu'il ou elle se prépare.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-090",
+   "texte": "Laisse traîner un vêtement à toi qui sent bon, avec un mot dessus.",
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "sensoriel",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-091",
+   "texte": "Demande : « Quelle caresse tu préfères ? » Et prends la réponse très au sérieux.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-092",
+   "texte": "Offre une pause câline de quinze minutes en pleine journée.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "lit"
+   ]
+  },
+  {
+   "id": "cdj-093",
+   "texte": "Cuisinez à deux, en vous frôlant autant que possible.",
+   "niveau": 2,
+   "tags": [
+    "cuisine",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-094",
+   "texte": "Choisis une chanson, dis « C'est pour toi », puis ne dis plus rien.",
+   "niveau": 2,
+   "tags": [
+    "musique",
+    "regard"
+   ]
+  },
+  {
+   "id": "cdj-095",
+   "texte": "Coiffe-le ou coiffe-la avec tes doigts, lentement, en silence.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "cdj-096",
+   "texte": "Fais un jeu de piste de trois petits mots menant à un baiser.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "surprise",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "cdj-097",
+   "texte": "Mets des bougies dans la salle de bain et propose un bain à deux.",
+   "niveau": 2,
+   "tags": [
+    "bain",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-098",
+   "texte": "Prépare un dessert à partager à la cuillère, les yeux dans les yeux.",
+   "niveau": 2,
+   "tags": [
+    "cuisine",
+    "regard"
+   ]
+  },
+  {
+   "id": "cdj-099",
+   "texte": "Envoie un message : « Je compte les heures. » Rien de plus.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-100",
+   "texte": "Mets-toi près de lui ou d'elle sur le canapé, un peu plus près que nécessaire.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-101",
+   "texte": "Glisse un « tu me plais » dans une conversation banale.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "humour"
+   ]
+  },
+  {
+   "id": "cdj-102",
+   "texte": "Demande une danse dans le salon, juste une, mais lente.",
+   "niveau": 2,
+   "tags": [
+    "danse",
+    "musique"
+   ]
+  },
+  {
+   "id": "cdj-103",
+   "texte": "Dessine un petit cœur au dos de sa main avec un stylo.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-104",
+   "texte": "Sers le dîner avec un tablier, un sourire et beaucoup de malice.",
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "humour",
+    "cuisine"
+   ]
+  },
+  {
+   "id": "cdj-105",
+   "texte": "Lance un jeu des questions coquines mais tendres au dessert.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-106",
+   "texte": "Chuchote : « Tu vas me rendre fou / folle ce soir. » Puis change de sujet.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "humour"
+   ]
+  },
+  {
+   "id": "cdj-107",
+   "texte": "Offre-lui un baiser-surprise dans l'ascenseur, la voiture ou le couloir à la maison.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-108",
+   "texte": "Invente un surnom tendre et utilise-le toute la soirée.",
+   "niveau": 2,
+   "tags": [
+    "humour",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-109",
+   "texte": "Passe tes doigts dans ses cheveux pendant qu'il ou elle te parle.",
+   "niveau": 2,
+   "tags": [
+    "toucher",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "cdj-110",
+   "texte": "Prépare une petite mise en scène : lumière tamisée, musique, un verre d'eau fraîche.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "soiree",
+    "musique"
+   ]
+  },
+  {
+   "id": "cdj-111",
+   "texte": "Fais-lui découvrir un parfum que tu viens d'acheter, sur ton poignet.",
+   "niveau": 2,
+   "tags": [
+    "sensoriel",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-112",
+   "texte": "Envoie une photo de ton sourire du jour avec « pour toi ».",
+   "niveau": 2,
+   "tags": [
+    "photo",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-113",
+   "texte": "Joue à « vérité » : pose-lui une question amoureuse, réponds à la sienne.",
+   "niveau": 2,
+   "tags": [
+    "jeu-de-role",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-114",
+   "texte": "Prépare un massage du cuir chevelu avant le coucher.",
+   "niveau": 2,
+   "tags": [
+    "massage",
+    "lit"
+   ]
+  },
+  {
+   "id": "cdj-115",
+   "texte": "Prends ton temps pour dire bonne nuit : baisers, mots, caresses.",
+   "niveau": 2,
+   "tags": [
+    "lit",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-116",
+   "texte": "Organise un petit rendez-vous « comme au début » dans ton salon.",
+   "niveau": 2,
+   "tags": [
+    "soiree",
+    "souvenirs",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "cdj-117",
+   "texte": "Écris sur un papier ce que tu veux qu'il ou elle te fasse ce soir, et plie-le.",
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-118",
+   "texte": "Donne rendez-vous dans la chambre à 21 h, dans la tenue de ton choix.",
+   "niveau": 2,
+   "tags": [
+    "tenue",
+    "surprise",
+    "lit"
+   ]
+  },
+  {
+   "id": "cdj-119",
+   "texte": "Lis-lui un extrait sensuel de roman, voix basse, sans te presser.",
+   "niveau": 2,
+   "tags": [
+    "ecriture",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "cdj-120",
+   "texte": "Chuchote-lui une phrase qui commence par « J'ai remarqué que… » et finit en baiser.",
+   "niveau": 2,
+   "tags": [
+    "mots-doux",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-121",
+   "texte": "Laisse-lui un billet : « Ce soir, je ne veux plus rien entre nous. »",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-122",
+   "texte": "Envoie un message au milieu de la journée : « Je pense à tes mains sur moi. »",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-123",
+   "texte": "Choisis ta plus belle tenue de nuit et ne dis rien : laisse-le ou laisse-la découvrir.",
+   "niveau": 3,
+   "tags": [
+    "tenue",
+    "surprise",
+    "lit"
+   ]
+  },
+  {
+   "id": "cdj-124",
+   "texte": "Chuchote à son oreille tout ce que tu veux lui faire dès que vous serez seuls.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-125",
+   "texte": "Propose un massage complet à l'huile, avec le temps qu'il faut.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "cdj-126",
+   "texte": "Fais durer un baiser plus longtemps qu'il ou elle ne l'espérait.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "regard"
+   ]
+  },
+  {
+   "id": "cdj-127",
+   "texte": "Prépare la chambre : bougies, draps frais, musique lente, puis viens le ou la chercher.",
+   "niveau": 3,
+   "tags": [
+    "lit",
+    "sensoriel",
+    "musique"
+   ]
+  },
+  {
+   "id": "cdj-128",
+   "texte": "Dis-lui exactement ce qui te fait vibrer chez lui ou elle, sans détour.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "regard"
+   ]
+  },
+  {
+   "id": "cdj-129",
+   "texte": "Offre un effeuillage lent, rien que pour ses yeux.",
+   "niveau": 3,
+   "tags": [
+    "danse",
+    "tenue",
+    "musique"
+   ]
+  },
+  {
+   "id": "cdj-130",
+   "texte": "Bande-lui les yeux avec une écharpe douce et fais-lui deviner tes caresses.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "jeu-de-role",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-131",
+   "texte": "Enchaîne une soirée de baisers dans le cou, sans aller plus loin avant minuit.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "defi",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-132",
+   "texte": "Écris un petit mot torride et glisse-le dans la poche de son manteau.",
+   "niveau": 3,
+   "tags": [
+    "ecriture",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-133",
+   "texte": "Appelle-le ou appelle-la pour murmurer deux phrases brûlantes, puis raccroche.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-134",
+   "texte": "Annonce un jeu : chaque vêtement ôté gagne un baiser.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "tenue"
+   ]
+  },
+  {
+   "id": "cdj-135",
+   "texte": "Fais-lui sentir à quel point tu as envie de lui ou d'elle, par un regard, sans un mot.",
+   "niveau": 3,
+   "tags": [
+    "regard",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-136",
+   "texte": "Prépare un bain à deux, mousse, bougies, et un long moment pour vous.",
+   "niveau": 3,
+   "tags": [
+    "bain",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "cdj-137",
+   "texte": "Pose la question : « Quelle est ta plus grande envie de ce soir ? » et réalise-la.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-138",
+   "texte": "Glisse un bout de tissu parfumé de ton parfum dans son sac.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "surprise",
+    "tenue"
+   ]
+  },
+  {
+   "id": "cdj-139",
+   "texte": "Effleure-le ou effleure-la à peine, partout où tu peux, pendant une heure.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "defi",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "cdj-140",
+   "texte": "Laisse un mot sur l'oreiller : « Tu ne dormiras pas tout de suite. »",
+   "niveau": 3,
+   "tags": [
+    "lit",
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-141",
+   "texte": "Propose un duel de caresses : trois minutes chacun, juste avec les doigts.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "defi",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "cdj-142",
+   "texte": "Choisis un morceau lent, mets-le, et danse tout contre lui ou elle.",
+   "niveau": 3,
+   "tags": [
+    "danse",
+    "musique",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-143",
+   "texte": "Fais goûter quelque chose de sucré directement de ta bouche à la sienne.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "cuisine",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-144",
+   "texte": "Dis à voix basse ce que tu fantasmes de vivre avec lui ou elle cette semaine.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "cdj-145",
+   "texte": "Reçois-le ou reçois-la à la porte avec un seul vêtement qui lui plaît.",
+   "niveau": 3,
+   "tags": [
+    "tenue",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-146",
+   "texte": "Embrasse chaque centimètre de sa nuque et de ses épaules, lentement.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "massage"
+   ]
+  },
+  {
+   "id": "cdj-147",
+   "texte": "Raconte un souvenir intime de vous deux, avec tous les détails qui font frémir.",
+   "niveau": 3,
+   "tags": [
+    "souvenirs",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-148",
+   "texte": "Lance : « Ce soir, c'est toi qui décides de tout. » Et obéis avec le sourire.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "soiree"
+   ]
+  },
+  {
+   "id": "cdj-149",
+   "texte": "Fais monter la température avec une petite playlist sensuelle dans la chambre.",
+   "niveau": 3,
+   "tags": [
+    "musique",
+    "lit",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "cdj-150",
+   "texte": "Offre-lui un glaçon et un défi : le promener sur sa peau au rythme de ton choix.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "defi"
+   ]
+  },
+  {
+   "id": "cdj-151",
+   "texte": "Écris-lui trois lignes d'un poème audacieux et lis-les en le ou la regardant.",
+   "niveau": 3,
+   "tags": [
+    "ecriture",
+    "regard",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-152",
+   "texte": "Dis « viens » d'une voix douce et prends ta main dans la sienne vers la chambre.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "lit"
+   ]
+  },
+  {
+   "id": "cdj-153",
+   "texte": "Surprends-le ou surprends-la par une étreinte qui ne finit pas.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-154",
+   "texte": "Murmure un compte à rebours : « Dans une heure, tu es à moi. »",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "cdj-155",
+   "texte": "Demande à être guidé(e) : où, comment, à quel rythme, et suis les consignes.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "toucher",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-156",
+   "texte": "Prépare un petit coin douillet au salon avec couvertures et lumière douce, pour une soirée sans pause.",
+   "niveau": 3,
+   "tags": [
+    "soiree",
+    "sensoriel",
+    "lit"
+   ]
+  },
+  {
+   "id": "cdj-157",
+   "texte": "Fais un massage des cuisses et du bas du dos, en prenant tout ton temps.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-158",
+   "texte": "Laisse-le ou laisse-la choisir ta tenue ce soir, pour toi seul(e).",
+   "niveau": 3,
+   "tags": [
+    "tenue",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "cdj-159",
+   "texte": "Envoie un message court : « Rentre vite. » Rien d'autre.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-160",
+   "texte": "Joue au jeu du silence : une heure sans parler, rien que les gestes.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "regard",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-161",
+   "texte": "Éteins la lumière, allume une bougie et approche-toi sans bruit.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "surprise",
+    "lit"
+   ]
+  },
+  {
+   "id": "cdj-162",
+   "texte": "Dis comment tu aimes qu'on te touche, et montre-le sur lui ou elle.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-163",
+   "texte": "Offre-toi une demi-heure de baisers sans autre but que le plaisir.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "lit"
+   ]
+  },
+  {
+   "id": "cdj-164",
+   "texte": "Écris sur un papier trois envies et laisse-le ou laisse-la piocher.",
+   "niveau": 3,
+   "tags": [
+    "jeu-de-role",
+    "ecriture",
+    "defi"
+   ]
+  },
+  {
+   "id": "cdj-165",
+   "texte": "Prépare un petit dîner dont chaque bouchée est un prétexte à un baiser.",
+   "niveau": 3,
+   "tags": [
+    "cuisine",
+    "soiree",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-166",
+   "texte": "Fais-lui sentir son effet sur toi, d'un souffle ou d'un regard qui s'attarde.",
+   "niveau": 3,
+   "tags": [
+    "regard",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-167",
+   "texte": "Habille-le ou habille-la toi-même ce soir, lentement, puis déshabille-le ou déshabille-la.",
+   "niveau": 3,
+   "tags": [
+    "tenue",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "cdj-168",
+   "texte": "Propose de ne rien faire d'autre ce soir que vous retrouver.",
+   "niveau": 3,
+   "tags": [
+    "soiree",
+    "lit"
+   ]
+  },
+  {
+   "id": "cdj-169",
+   "texte": "Fais-lui goûter un parfum ou une huile sur ta peau et laisse-le ou laisse-la deviner où.",
+   "niveau": 3,
+   "tags": [
+    "sensoriel",
+    "jeu-de-role"
+   ]
+  },
+  {
+   "id": "cdj-170",
+   "texte": "Dis « Ce soir, je veux que tu me fasses perdre la tête. »",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "humour"
+   ]
+  },
+  {
+   "id": "cdj-171",
+   "texte": "Offre une caresse lente le long de la colonne, de la nuque au creux des reins.",
+   "niveau": 3,
+   "tags": [
+    "massage",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-172",
+   "texte": "Prépare un cadeau coquin à ouvrir ce soir : emballage soigné, carte brûlante.",
+   "niveau": 3,
+   "tags": [
+    "cadeau",
+    "surprise",
+    "mots-doux"
+   ]
+  },
+  {
+   "id": "cdj-173",
+   "texte": "Chuchote chaque heure un mot qui fait monter l'attente.",
+   "niveau": 3,
+   "tags": [
+    "mots-doux",
+    "defi"
+   ]
+  },
+  {
+   "id": "cdj-174",
+   "texte": "Prends l'initiative d'un slow torride, dans le noir, sans musique.",
+   "niveau": 3,
+   "tags": [
+    "danse",
+    "sensoriel"
+   ]
+  },
+  {
+   "id": "cdj-175",
+   "texte": "Fais-lui comprendre qu'il ou elle te manque physiquement, mais sans le dire.",
+   "niveau": 3,
+   "tags": [
+    "regard",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-176",
+   "texte": "Lance un défi : une heure de caresses avec interdiction de se dévêtir complètement.",
+   "niveau": 3,
+   "tags": [
+    "defi",
+    "toucher"
+   ]
+  },
+  {
+   "id": "cdj-177",
+   "texte": "Dessine du doigt une promesse sur sa peau et lis-la à voix haute.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "mots-doux",
+    "ecriture"
+   ]
+  },
+  {
+   "id": "cdj-178",
+   "texte": "Prépare une soirée entière tournée vers lui ou elle, de l'arrivée au matin.",
+   "niveau": 3,
+   "tags": [
+    "soiree",
+    "lit",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-179",
+   "texte": "Laisse la nuit s'étirer : dis-lui d'avance que tu as pris ta matinée de demain.",
+   "niveau": 3,
+   "tags": [
+    "lit",
+    "surprise"
+   ]
+  },
+  {
+   "id": "cdj-180",
+   "texte": "Finis la soirée par un baiser qui promet le lendemain.",
+   "niveau": 3,
+   "tags": [
+    "toucher",
+    "lit"
+   ]
+  }
+ ]
+}
